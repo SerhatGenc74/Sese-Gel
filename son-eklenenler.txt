@@ -1,3 +1,13 @@
+[v0.9.0] - 2026-11-29 | Salon Tasarimi, 3 Yeni Tema ve Yerel Motorda Kesintisiz Ses
+- [Tasarim] Kullanicilardan gelen geri bildirimle Discord benzeri kalici sol panel ve notr gri gorunum kaldirildi; uygulama sicak, kendine ozgu "Salon" tasarimina geri dondu.
+- [Yeni] Tema secimi eklendi: Ayarlar > Gorunum altindan Kahvehane (sicak kahve tonlari), Logo Turkuazi (gece mavisi ve nane yesili) ve Gece Mercani (mor gece, mercan ve turkuaz) temalari arasinda gecis yapilabilir. Her temanin kendi yazi tipi uygulamaya gomuludur, internet gerektirmez; secilen tema profilde saklanir.
+- [Yeni] Salon ana ekrani yenilendi: "Kanallarim" ve "Canli Odalar" artik kart izgarasi olarak gosteriliyor, kod ile katilma alani ana ekranda ve bulundugun oda "Buradasin" olarak isaretleniyor.
+- [Yeni] Ust cubuk ve profil menusu eklendi: profil, ayarlar ve guncelleme bildirimi sag ustteki avatar menusunde toplandi.
+- [Yeni] Salondayken sesli baglanti suruyorsa altta yuzen mini arama seridi gosteriliyor: oda adi, mikrofon ve ses kontrolu, odaya donme ve ayrilma tek yerde.
+- [Tasarim] Oda ekrani yenilendi: ust cubukta "Salona don", oda adi, sifreli baglanti isareti, gorusme suresi ve her zaman gorunen "Davet et" dugmesi; alt kontroller ses, paylasim, oda ve ayril olarak gruplu bir kontrol adasinda toplandi.
+- [Duzeltme] Yerel Rust ses motorunda karsi tarafin sesinin kisik, citirtili veya kopuk gelmesi sorunu giderildi: oynatmaya kaynak basina jitter tamponu, kayip paketler icin Opus PLC/FEC kayip gizleme, gec paket ayiklama ve tampon bosaldiginda yumusak sonumleme eklendi; gecikmenin sismesi de engellendi.
+- [Performans] Belgeler guncellendi: README bastan yazildi, eski TODO listesi kaldirildi; tema altyapisi icin yeni birim testleri eklendi.
+
 [v0.8.5] - 2026-11-28 | Yeni Arayuz: Kalici Sol Panel, Sade Lobi, Yenilenen Oda Ekrani ve Ayarlar
 - [Tasarim] Uygulama Discord benzeri notr bir renk paletine gecirildi; neon parlamalar, gradyan arka planlar ve asiri yuvarlak koseler kaldirilarak daha sade ve okunakli bir gorunum elde edildi.
 - [Yeni] Kalici sol panel eklendi: sabit kanallar, canli odalar, aktif ses baglantisi durumu ve kullanici seridi artik her ekranda tek yerden erisilebilir.

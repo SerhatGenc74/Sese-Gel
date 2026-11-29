@@ -1,9 +1,48 @@
 {
-  "version": "0.8.5",
-  "publishedAt": "2026-11-28T09:35:59.593Z",
-  "notes": "Yeni Arayuz: Kalici Sol Panel, Sade Lobi, Yenilenen Oda Ekrani ve Ayarlar\n• [Tasarim] Uygulama Discord benzeri notr bir renk paletine gecirildi; neon parlamalar, gradyan arka planlar ve asiri yuvarlak koseler kaldirilarak daha sade ve okunakli bir gorunum elde edildi.\n• [Yeni] Kalici sol panel eklendi: sabit kanallar, canli odalar, aktif ses baglantisi durumu ve kullanici seridi artik her ekranda tek yerden erisilebilir.\n• [Yeni] Lobi sadelestirildi: yeni karsilama ekrani, ayri \"Oda Olustur\" penceresi ve sabit kanal ekleme/duzenleme penceresi eklendi.\n• [Tasarim] Oda ekrani sadelestirildi: yeni ust baslik, oda bilgi paneli, 6 kontrollu alt cubuk (mikrofon, ses, kamera, ekran paylasimi, sohbet ve \"Daha Fazla\" menusu) ile kontroller tek yerde toplandi.\n• [Yeni] Ayarlar penceresi bastan duzenlendi: Hesap, Ses, Kisayollar, Gorunum, Gelismis (TURN relay dahil) ve Hakkinda sekmeleri eklendi; mikrofon testi ve ses tanilama ekranlari yenilendi.\n• [Tasarim] Tum butonlar, pencereler (modal), rozetler, acilir menuler, metin/secim kutulari ve anahtarlar ortak bilesenlere tasindi; uygulama genelinde gorunum ve davranis tutarli hale geldi.\n• [Yeni] Together bildirimleri \"Etkinlik baslatti / Etkinlik sona erdi\" olarak sadelestirildi.\n• [Duzeltme] Yerel Rust motorunda Windows kamera kodlayici cagrisi yeni imzaya uyarlanarak kamera yayininin derlenmeme sorunu giderildi.\n• [Yeni] Yayin akisi yenilendi: kurulum dosyalari ve indirme sitesi artik herkese acik Sese-Gel deposundan yayinlaniyor; dosya adlarindaki bosluklar nedeniyle kirilan indirme linkleri duzeltildi ve surum notlari otomatik olarak yayina ekleniyor.\n• [Yeni] yayinla.sh / yayinla.bat araclarina tek adimda yayin (surum artir + commit + tag push) ve basarisiz build sonrasi ayni surumu tekrar deneme secenekleri eklendi; surum artirma artik kilit dosyalarini (package-lock.json, Cargo.lock) da guncelliyor.\n• [Performans] Ic mimari temizlendi: dosya adlandirmalari ozellik klasorlerine gore duzenlendi, sabit renkler tasarim tokenlarina cevrildi, pano/tam ekran ve global kisayol dinleyicileri uygulama katmaninin arkasina alindi ve yeni birim testleri eklendi.",
+  "version": "0.9.0",
+  "publishedAt": "2026-11-29T19:01:40.410Z",
+  "notes": "Salon Tasarimi, 3 Yeni Tema ve Yerel Motorda Kesintisiz Ses\n• [Tasarim] Kullanicilardan gelen geri bildirimle Discord benzeri kalici sol panel ve notr gri gorunum kaldirildi; uygulama sicak, kendine ozgu \"Salon\" tasarimina geri dondu.\n• [Yeni] Tema secimi eklendi: Ayarlar > Gorunum altindan Kahvehane (sicak kahve tonlari), Logo Turkuazi (gece mavisi ve nane yesili) ve Gece Mercani (mor gece, mercan ve turkuaz) temalari arasinda gecis yapilabilir. Her temanin kendi yazi tipi uygulamaya gomuludur, internet gerektirmez; secilen tema profilde saklanir.\n• [Yeni] Salon ana ekrani yenilendi: \"Kanallarim\" ve \"Canli Odalar\" artik kart izgarasi olarak gosteriliyor, kod ile katilma alani ana ekranda ve bulundugun oda \"Buradasin\" olarak isaretleniyor.\n• [Yeni] Ust cubuk ve profil menusu eklendi: profil, ayarlar ve guncelleme bildirimi sag ustteki avatar menusunde toplandi.\n• [Yeni] Salondayken sesli baglanti suruyorsa altta yuzen mini arama seridi gosteriliyor: oda adi, mikrofon ve ses kontrolu, odaya donme ve ayrilma tek yerde.\n• [Tasarim] Oda ekrani yenilendi: ust cubukta \"Salona don\", oda adi, sifreli baglanti isareti, gorusme suresi ve her zaman gorunen \"Davet et\" dugmesi; alt kontroller ses, paylasim, oda ve ayril olarak gruplu bir kontrol adasinda toplandi.\n• [Duzeltme] Yerel Rust ses motorunda karsi tarafin sesinin kisik, citirtili veya kopuk gelmesi sorunu giderildi: oynatmaya kaynak basina jitter tamponu, kayip paketler icin Opus PLC/FEC kayip gizleme, gec paket ayiklama ve tampon bosaldiginda yumusak sonumleme eklendi; gecikmenin sismesi de engellendi.\n• [Performans] Belgeler guncellendi: README bastan yazildi, eski TODO listesi kaldirildi; tema altyapisi icin yeni birim testleri eklendi.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
+    {
+      "version": "0.9.0",
+      "date": "2026-11-29",
+      "title": "Salon Tasarimi, 3 Yeni Tema ve Yerel Motorda Kesintisiz Ses",
+      "items": [
+        {
+          "tag": "Tasarim",
+          "text": "Kullanicilardan gelen geri bildirimle Discord benzeri kalici sol panel ve notr gri gorunum kaldirildi; uygulama sicak, kendine ozgu \"Salon\" tasarimina geri dondu."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Tema secimi eklendi: Ayarlar > Gorunum altindan Kahvehane (sicak kahve tonlari), Logo Turkuazi (gece mavisi ve nane yesili) ve Gece Mercani (mor gece, mercan ve turkuaz) temalari arasinda gecis yapilabilir. Her temanin kendi yazi tipi uygulamaya gomuludur, internet gerektirmez; secilen tema profilde saklanir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Salon ana ekrani yenilendi: \"Kanallarim\" ve \"Canli Odalar\" artik kart izgarasi olarak gosteriliyor, kod ile katilma alani ana ekranda ve bulundugun oda \"Buradasin\" olarak isaretleniyor."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Ust cubuk ve profil menusu eklendi: profil, ayarlar ve guncelleme bildirimi sag ustteki avatar menusunde toplandi."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Salondayken sesli baglanti suruyorsa altta yuzen mini arama seridi gosteriliyor: oda adi, mikrofon ve ses kontrolu, odaya donme ve ayrilma tek yerde."
+        },
+        {
+          "tag": "Tasarim",
+          "text": "Oda ekrani yenilendi: ust cubukta \"Salona don\", oda adi, sifreli baglanti isareti, gorusme suresi ve her zaman gorunen \"Davet et\" dugmesi; alt kontroller ses, paylasim, oda ve ayril olarak gruplu bir kontrol adasinda toplandi."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Yerel Rust ses motorunda karsi tarafin sesinin kisik, citirtili veya kopuk gelmesi sorunu giderildi: oynatmaya kaynak basina jitter tamponu, kayip paketler icin Opus PLC/FEC kayip gizleme, gec paket ayiklama ve tampon bosaldiginda yumusak sonumleme eklendi; gecikmenin sismesi de engellendi."
+        },
+        {
+          "tag": "Performans",
+          "text": "Belgeler guncellendi: README bastan yazildi, eski TODO listesi kaldirildi; tema altyapisi icin yeni birim testleri eklendi."
+        }
+      ]
+    },
     {
       "version": "0.8.5",
       "date": "2026-11-28",
@@ -268,38 +307,38 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.8.5_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.8.5/Sese-Gel_0.8.5_x64-setup.exe",
-      "sha256": "f4a0e64cc847312ab31ebbae396939466b547ef67e2d4b4a51bf558829393c6e",
-      "sizeBytes": 6648276
+      "fileName": "Sese-Gel_0.9.0_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/Sese-Gel_0.9.0_x64-setup.exe",
+      "sha256": "8c490780d51fd1bed8857db4855a7d21c671f46143d913df61be773859824705",
+      "sizeBytes": 6990912
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.8.5_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.8.5/Sese-Gel_0.8.5_x64_en-US.msi",
-      "sha256": "ec90fc74547426ab3eec5b4d95d9e1e6ab7915d6a076c6e253fc7b0c17693c69",
-      "sizeBytes": 9310208
+      "fileName": "Sese-Gel_0.9.0_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/Sese-Gel_0.9.0_x64_en-US.msi",
+      "sha256": "b650d92d264faa12f3164c608e66b299e0017a9a4fa46fdb8d205609355e197e",
+      "sizeBytes": 9654272
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.8.5/sesli-sohbet-app.exe",
-      "sha256": "458d7472a035a407084fb9e26f18b44af89ee94687bfc5d83c4ed1088c073102",
-      "sizeBytes": 23575040
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/sesli-sohbet-app.exe",
+      "sha256": "d181daa1d697e2f3684e4e21274c1ac6d8060e72a480a8efa117421da0e04297",
+      "sizeBytes": 23922176
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.8.5_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.8.5/Sese-Gel_0.8.5_amd64.AppImage",
-      "sha256": "9d485c68d182465da0ae58c2397e5078c0604355f1c5cfb6e7e8df11e860d1b1",
-      "sizeBytes": 87267832
+      "fileName": "Sese-Gel_0.9.0_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/Sese-Gel_0.9.0_amd64.AppImage",
+      "sha256": "fe80f30b2037fc77177779fab9cb47a70c70a12d2f79ac8197081018d59cbd4d",
+      "sizeBytes": 87648760
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.8.5_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.8.5/Sese-Gel_0.8.5_amd64.deb",
-      "sha256": "53cceeb67f74ef637c78c72be8338bc453b8fd57b491072c5f3258e3ecd665f0",
-      "sizeBytes": 9563992
+      "fileName": "Sese-Gel_0.9.0_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/Sese-Gel_0.9.0_amd64.deb",
+      "sha256": "e45e8ce3cfd516bb66e0f4dc737a30afb8e4551c18120faf42917e2bc40286bd",
+      "sizeBytes": 9905532
     }
   }
 }
