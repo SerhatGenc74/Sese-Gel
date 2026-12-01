@@ -1,9 +1,56 @@
 {
-  "version": "0.9.0",
-  "publishedAt": "2026-11-29T19:01:40.410Z",
-  "notes": "Salon Tasarimi, 3 Yeni Tema ve Yerel Motorda Kesintisiz Ses\n• [Tasarim] Kullanicilardan gelen geri bildirimle Discord benzeri kalici sol panel ve notr gri gorunum kaldirildi; uygulama sicak, kendine ozgu \"Salon\" tasarimina geri dondu.\n• [Yeni] Tema secimi eklendi: Ayarlar > Gorunum altindan Kahvehane (sicak kahve tonlari), Logo Turkuazi (gece mavisi ve nane yesili) ve Gece Mercani (mor gece, mercan ve turkuaz) temalari arasinda gecis yapilabilir. Her temanin kendi yazi tipi uygulamaya gomuludur, internet gerektirmez; secilen tema profilde saklanir.\n• [Yeni] Salon ana ekrani yenilendi: \"Kanallarim\" ve \"Canli Odalar\" artik kart izgarasi olarak gosteriliyor, kod ile katilma alani ana ekranda ve bulundugun oda \"Buradasin\" olarak isaretleniyor.\n• [Yeni] Ust cubuk ve profil menusu eklendi: profil, ayarlar ve guncelleme bildirimi sag ustteki avatar menusunde toplandi.\n• [Yeni] Salondayken sesli baglanti suruyorsa altta yuzen mini arama seridi gosteriliyor: oda adi, mikrofon ve ses kontrolu, odaya donme ve ayrilma tek yerde.\n• [Tasarim] Oda ekrani yenilendi: ust cubukta \"Salona don\", oda adi, sifreli baglanti isareti, gorusme suresi ve her zaman gorunen \"Davet et\" dugmesi; alt kontroller ses, paylasim, oda ve ayril olarak gruplu bir kontrol adasinda toplandi.\n• [Duzeltme] Yerel Rust ses motorunda karsi tarafin sesinin kisik, citirtili veya kopuk gelmesi sorunu giderildi: oynatmaya kaynak basina jitter tamponu, kayip paketler icin Opus PLC/FEC kayip gizleme, gec paket ayiklama ve tampon bosaldiginda yumusak sonumleme eklendi; gecikmenin sismesi de engellendi.\n• [Performans] Belgeler guncellendi: README bastan yazildi, eski TODO listesi kaldirildi; tema altyapisi icin yeni birim testleri eklendi.",
+  "version": "0.10.0",
+  "publishedAt": "2026-12-01T19:02:45.679Z",
+  "notes": "Linux'ta Yerel Kamera, Ekran Paylasimi ve Yankisiz Ekran Sesi, Coklu Together\n• [Yeni] Linux'ta varsayilan medya motoru artik yerel Rust motoru: PulseAudio/PipeWire ses (saf PulseAudio'lu Ubuntu 22.04 dahil), gercek V4L2 kamera yayini ve OpenH264 ile H.264 kodlama.\n• [Yeni] Linux'ta ekran paylasimi: Wayland'da sistem ekran secicisi (xdg-desktop-portal + PipeWire), X11'de dogrudan yakalama; ekran sesi de yayinlaniyor.\n• [Duzeltme] Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) Linux'ta giderildi: ekran sesi artik odadaki konusmalari yakalamiyor. Windows'ta yankisiz yakalama desteklenmiyorsa bu durum kaydediliyor.\n• [Duzeltme] Oda medya motoru ev sahibine kilitleniyor: yerel motor ve klasik motor kullanan kisiler ayni odada artik birbirini duyabiliyor.\n• [Duzeltme] Yerel motorda NAT delinemediginde baglanti sinyallesme tuneli uzerinden kuruluyor; kisitli aglarda da ses ve goruntu geliyor.\n• [Yeni] Together'da ayni anda birden fazla etkinlik acilabiliyor; yayin ve etkinliklere acan kisinin kartindaki \"Katil\" dugmesiyle katiliniyor.\n• [Yeni] Tam ekran yayin izlerken yanda odadaki herkesin fotografini ve konusani gosteren katilimci seridi eklendi.\n• [Duzeltme] Linux'ta uzak video oynatilirken WebView'in cokmesi onlendi; H.264 cozucu eksikse acik bir uyari gosteriliyor.\n• [Duzeltme] Linux'ta acilista gorunen WebKit bellek ayari hatasi ve ekran paylasiminda tekrarlanan OpenH264 uyarilari giderildi.\n• [Yeni] Linux paketleri: RPM yayina eklendi; deb/rpm/AppImage icin GStreamer, PipeWire ve H.264 cozucu bagimliliklari tanimlandi.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
+    {
+      "version": "0.10.0",
+      "date": "2026-12-01",
+      "title": "Linux'ta Yerel Kamera, Ekran Paylasimi ve Yankisiz Ekran Sesi, Coklu Together",
+      "items": [
+        {
+          "tag": "Yeni",
+          "text": "Linux'ta varsayilan medya motoru artik yerel Rust motoru: PulseAudio/PipeWire ses (saf PulseAudio'lu Ubuntu 22.04 dahil), gercek V4L2 kamera yayini ve OpenH264 ile H.264 kodlama."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Linux'ta ekran paylasimi: Wayland'da sistem ekran secicisi (xdg-desktop-portal + PipeWire), X11'de dogrudan yakalama; ekran sesi de yayinlaniyor."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) Linux'ta giderildi: ekran sesi artik odadaki konusmalari yakalamiyor. Windows'ta yankisiz yakalama desteklenmiyorsa bu durum kaydediliyor."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Oda medya motoru ev sahibine kilitleniyor: yerel motor ve klasik motor kullanan kisiler ayni odada artik birbirini duyabiliyor."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Yerel motorda NAT delinemediginde baglanti sinyallesme tuneli uzerinden kuruluyor; kisitli aglarda da ses ve goruntu geliyor."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Together'da ayni anda birden fazla etkinlik acilabiliyor; yayin ve etkinliklere acan kisinin kartindaki \"Katil\" dugmesiyle katiliniyor."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Tam ekran yayin izlerken yanda odadaki herkesin fotografini ve konusani gosteren katilimci seridi eklendi."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Linux'ta uzak video oynatilirken WebView'in cokmesi onlendi; H.264 cozucu eksikse acik bir uyari gosteriliyor."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Linux'ta acilista gorunen WebKit bellek ayari hatasi ve ekran paylasiminda tekrarlanan OpenH264 uyarilari giderildi."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Linux paketleri: RPM yayina eklendi; deb/rpm/AppImage icin GStreamer, PipeWire ve H.264 cozucu bagimliliklari tanimlandi."
+        }
+      ]
+    },
     {
       "version": "0.9.0",
       "date": "2026-11-29",
@@ -307,38 +354,38 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.9.0_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/Sese-Gel_0.9.0_x64-setup.exe",
-      "sha256": "8c490780d51fd1bed8857db4855a7d21c671f46143d913df61be773859824705",
-      "sizeBytes": 6990912
+      "fileName": "Sese-Gel_0.10.0_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/Sese-Gel_0.10.0_x64-setup.exe",
+      "sha256": "457350fa44149a793cdbc9ea71fc5f42142a2dbeafbd7b75cd09b56649883a00",
+      "sizeBytes": 7005837
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.9.0_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/Sese-Gel_0.9.0_x64_en-US.msi",
-      "sha256": "b650d92d264faa12f3164c608e66b299e0017a9a4fa46fdb8d205609355e197e",
-      "sizeBytes": 9654272
+      "fileName": "Sese-Gel_0.10.0_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/Sese-Gel_0.10.0_x64_en-US.msi",
+      "sha256": "a54c3fb49d50af973da404b6ec2c48148739b98c2ef4f898a3429ff0111b8407",
+      "sizeBytes": 9678848
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/sesli-sohbet-app.exe",
-      "sha256": "d181daa1d697e2f3684e4e21274c1ac6d8060e72a480a8efa117421da0e04297",
-      "sizeBytes": 23922176
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/sesli-sohbet-app.exe",
+      "sha256": "e2b8e0a77ee4e47615f9a687f29974a1d22611d40e8868e733141f2d8aefecf6",
+      "sizeBytes": 23991296
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.9.0_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/Sese-Gel_0.9.0_amd64.AppImage",
-      "sha256": "fe80f30b2037fc77177779fab9cb47a70c70a12d2f79ac8197081018d59cbd4d",
-      "sizeBytes": 87648760
+      "fileName": "Sese-Gel_0.10.0_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/Sese-Gel_0.10.0_amd64.AppImage",
+      "sha256": "c141f86e3db95bc9d411f49c3e83a1fd28e9aa89170d452f5c4fd42ec9853754",
+      "sizeBytes": 155986424
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.9.0_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.9.0/Sese-Gel_0.9.0_amd64.deb",
-      "sha256": "e45e8ce3cfd516bb66e0f4dc737a30afb8e4551c18120faf42917e2bc40286bd",
-      "sizeBytes": 9905532
+      "fileName": "Sese-Gel_0.10.0_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/Sese-Gel_0.10.0_amd64.deb",
+      "sha256": "54346b2d4ae4ec2864e6c09142e10bfbc2563f219aa2fbf30e73bb80847be01d",
+      "sizeBytes": 10180494
     }
   }
 }

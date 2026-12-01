@@ -1,3 +1,15 @@
+[v0.10.0] - 2026-12-01 | Linux'ta Yerel Kamera, Ekran Paylasimi ve Yankisiz Ekran Sesi, Coklu Together
+- [Yeni] Linux'ta varsayilan medya motoru artik yerel Rust motoru: PulseAudio/PipeWire ses (saf PulseAudio'lu Ubuntu 22.04 dahil), gercek V4L2 kamera yayini ve OpenH264 ile H.264 kodlama.
+- [Yeni] Linux'ta ekran paylasimi: Wayland'da sistem ekran secicisi (xdg-desktop-portal + PipeWire), X11'de dogrudan yakalama; ekran sesi de yayinlaniyor.
+- [Duzeltme] Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) Linux'ta giderildi: ekran sesi artik odadaki konusmalari yakalamiyor. Windows'ta yankisiz yakalama desteklenmiyorsa bu durum kaydediliyor.
+- [Duzeltme] Oda medya motoru ev sahibine kilitleniyor: yerel motor ve klasik motor kullanan kisiler ayni odada artik birbirini duyabiliyor.
+- [Duzeltme] Yerel motorda NAT delinemediginde baglanti sinyallesme tuneli uzerinden kuruluyor; kisitli aglarda da ses ve goruntu geliyor.
+- [Yeni] Together'da ayni anda birden fazla etkinlik acilabiliyor; yayin ve etkinliklere acan kisinin kartindaki "Katil" dugmesiyle katiliniyor.
+- [Yeni] Tam ekran yayin izlerken yanda odadaki herkesin fotografini ve konusani gosteren katilimci seridi eklendi.
+- [Duzeltme] Linux'ta uzak video oynatilirken WebView'in cokmesi onlendi; H.264 cozucu eksikse acik bir uyari gosteriliyor.
+- [Duzeltme] Linux'ta acilista gorunen WebKit bellek ayari hatasi ve ekran paylasiminda tekrarlanan OpenH264 uyarilari giderildi.
+- [Yeni] Linux paketleri: RPM yayina eklendi; deb/rpm/AppImage icin GStreamer, PipeWire ve H.264 cozucu bagimliliklari tanimlandi.
+
 [v0.9.0] - 2026-11-29 | Salon Tasarimi, 3 Yeni Tema ve Yerel Motorda Kesintisiz Ses
 - [Tasarim] Kullanicilardan gelen geri bildirimle Discord benzeri kalici sol panel ve notr gri gorunum kaldirildi; uygulama sicak, kendine ozgu "Salon" tasarimina geri dondu.
 - [Yeni] Tema secimi eklendi: Ayarlar > Gorunum altindan Kahvehane (sicak kahve tonlari), Logo Turkuazi (gece mavisi ve nane yesili) ve Gece Mercani (mor gece, mercan ve turkuaz) temalari arasinda gecis yapilabilir. Her temanin kendi yazi tipi uygulamaya gomuludur, internet gerektirmez; secilen tema profilde saklanir.
