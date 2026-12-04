@@ -1,9 +1,36 @@
 {
-  "version": "0.10.0",
-  "publishedAt": "2026-12-01T19:02:45.679Z",
-  "notes": "Linux'ta Yerel Kamera, Ekran Paylasimi ve Yankisiz Ekran Sesi, Coklu Together\n• [Yeni] Linux'ta varsayilan medya motoru artik yerel Rust motoru: PulseAudio/PipeWire ses (saf PulseAudio'lu Ubuntu 22.04 dahil), gercek V4L2 kamera yayini ve OpenH264 ile H.264 kodlama.\n• [Yeni] Linux'ta ekran paylasimi: Wayland'da sistem ekran secicisi (xdg-desktop-portal + PipeWire), X11'de dogrudan yakalama; ekran sesi de yayinlaniyor.\n• [Duzeltme] Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) Linux'ta giderildi: ekran sesi artik odadaki konusmalari yakalamiyor. Windows'ta yankisiz yakalama desteklenmiyorsa bu durum kaydediliyor.\n• [Duzeltme] Oda medya motoru ev sahibine kilitleniyor: yerel motor ve klasik motor kullanan kisiler ayni odada artik birbirini duyabiliyor.\n• [Duzeltme] Yerel motorda NAT delinemediginde baglanti sinyallesme tuneli uzerinden kuruluyor; kisitli aglarda da ses ve goruntu geliyor.\n• [Yeni] Together'da ayni anda birden fazla etkinlik acilabiliyor; yayin ve etkinliklere acan kisinin kartindaki \"Katil\" dugmesiyle katiliniyor.\n• [Yeni] Tam ekran yayin izlerken yanda odadaki herkesin fotografini ve konusani gosteren katilimci seridi eklendi.\n• [Duzeltme] Linux'ta uzak video oynatilirken WebView'in cokmesi onlendi; H.264 cozucu eksikse acik bir uyari gosteriliyor.\n• [Duzeltme] Linux'ta acilista gorunen WebKit bellek ayari hatasi ve ekran paylasiminda tekrarlanan OpenH264 uyarilari giderildi.\n• [Yeni] Linux paketleri: RPM yayina eklendi; deb/rpm/AppImage icin GStreamer, PipeWire ve H.264 cozucu bagimliliklari tanimlandi.",
+  "version": "0.10.1",
+  "publishedAt": "2026-12-04T22:59:00.137Z",
+  "notes": "Yayin Sesi Yalnizca Izleyene, Ekran Sesinde Kesin Yanki Korumasi ve Daha Dogal Mikrofon\n• [Yeni] Yayin sesi artik yalnizca yayini izleyen kisiye caliyor: bir ekran paylasiminin sesini duymak icin yayincinin kartindaki \"Katil\" dugmesiyle yayini acmak gerekiyor. Together etkinligindeyken yayin sesi calmiyor. Kural hem klasik hem yerel Rust motorunda gecerli.\n• [Duzeltme] Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) tamamen engellendi: yankisiz ekran sesi kurulamazsa (eski Windows surumleri veya Linux'ta uygulama bazli yakalama hatasi) artik tum sistem sesine dusulmuyor; yayin sessiz basliyor ve kullanici uyariliyor.\n• [Duzeltme] Yerel motorda Standart gurultu engelleme modunda sesin kesik ve kisik gelmesi giderildi: gurultu kapisi artik kisik konusmalari bastirmiyor, heceler arasindaki kisa duraklamalarda (300 ms'ye kadar) acik kaliyor, hece basi ve sonu kirpilmiyor; uzun sessizlikte arka plan gurultusu yine bastiriliyor.\n• [Duzeltme] Ayarlar > Hesap'ta kullanici adi alani tamamen silinmek istendiginde eski adin geri yazilmasi sorunu giderildi; bos ad kaydedilmiyor, alandan cikinca onceki ada donuluyor.\n• [Performans] Izlenmeyen yayinlarin ses paketleri yerel motorda cozulmeden atiliyor; gereksiz islemci kullanimi azaltildi. Yeni birim testleri eklendi.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
+    {
+      "version": "0.10.1",
+      "date": "2026-12-05",
+      "title": "Yayin Sesi Yalnizca Izleyene, Ekran Sesinde Kesin Yanki Korumasi ve Daha Dogal Mikrofon",
+      "items": [
+        {
+          "tag": "Yeni",
+          "text": "Yayin sesi artik yalnizca yayini izleyen kisiye caliyor: bir ekran paylasiminin sesini duymak icin yayincinin kartindaki \"Katil\" dugmesiyle yayini acmak gerekiyor. Together etkinligindeyken yayin sesi calmiyor. Kural hem klasik hem yerel Rust motorunda gecerli."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) tamamen engellendi: yankisiz ekran sesi kurulamazsa (eski Windows surumleri veya Linux'ta uygulama bazli yakalama hatasi) artik tum sistem sesine dusulmuyor; yayin sessiz basliyor ve kullanici uyariliyor."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Yerel motorda Standart gurultu engelleme modunda sesin kesik ve kisik gelmesi giderildi: gurultu kapisi artik kisik konusmalari bastirmiyor, heceler arasindaki kisa duraklamalarda (300 ms'ye kadar) acik kaliyor, hece basi ve sonu kirpilmiyor; uzun sessizlikte arka plan gurultusu yine bastiriliyor."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Ayarlar > Hesap'ta kullanici adi alani tamamen silinmek istendiginde eski adin geri yazilmasi sorunu giderildi; bos ad kaydedilmiyor, alandan cikinca onceki ada donuluyor."
+        },
+        {
+          "tag": "Performans",
+          "text": "Izlenmeyen yayinlarin ses paketleri yerel motorda cozulmeden atiliyor; gereksiz islemci kullanimi azaltildi. Yeni birim testleri eklendi."
+        }
+      ]
+    },
     {
       "version": "0.10.0",
       "date": "2026-12-01",
@@ -354,38 +381,38 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.10.0_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/Sese-Gel_0.10.0_x64-setup.exe",
-      "sha256": "457350fa44149a793cdbc9ea71fc5f42142a2dbeafbd7b75cd09b56649883a00",
-      "sizeBytes": 7005837
+      "fileName": "Sese-Gel_0.10.1_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/Sese-Gel_0.10.1_x64-setup.exe",
+      "sha256": "0fa753f892f71dfb57738985ac89fb7a4bef4e5f5611522960e66e892370e1f4",
+      "sizeBytes": 7008458
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.10.0_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/Sese-Gel_0.10.0_x64_en-US.msi",
-      "sha256": "a54c3fb49d50af973da404b6ec2c48148739b98c2ef4f898a3429ff0111b8407",
-      "sizeBytes": 9678848
+      "fileName": "Sese-Gel_0.10.1_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/Sese-Gel_0.10.1_x64_en-US.msi",
+      "sha256": "f0d91cc89f3244ef41f72049caef6673e56b346a7cad564b4c45b07d21cb2d15",
+      "sizeBytes": 9687040
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/sesli-sohbet-app.exe",
-      "sha256": "e2b8e0a77ee4e47615f9a687f29974a1d22611d40e8868e733141f2d8aefecf6",
-      "sizeBytes": 23991296
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/sesli-sohbet-app.exe",
+      "sha256": "af2779ace0fd1fcc4e0b1c127a2558b819c1fae734cab29d60d02e3bba8c1364",
+      "sizeBytes": 24016384
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.10.0_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/Sese-Gel_0.10.0_amd64.AppImage",
-      "sha256": "c141f86e3db95bc9d411f49c3e83a1fd28e9aa89170d452f5c4fd42ec9853754",
+      "fileName": "Sese-Gel_0.10.1_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/Sese-Gel_0.10.1_amd64.AppImage",
+      "sha256": "efa0d327cb30a747269bffb9f4394d9f6696459f8c4f7a0aa7c74fed51af07ff",
       "sizeBytes": 155986424
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.10.0_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.0/Sese-Gel_0.10.0_amd64.deb",
-      "sha256": "54346b2d4ae4ec2864e6c09142e10bfbc2563f219aa2fbf30e73bb80847be01d",
-      "sizeBytes": 10180494
+      "fileName": "Sese-Gel_0.10.1_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/Sese-Gel_0.10.1_amd64.deb",
+      "sha256": "8045cb2bfeacf081b0e59bb6cd8f759e95f6c9a6d61f0abb6ea7c6b312705c7e",
+      "sizeBytes": 10185342
     }
   }
 }

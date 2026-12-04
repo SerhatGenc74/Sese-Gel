@@ -1,3 +1,10 @@
+[v0.10.1] - 2026-12-05 | Yayin Sesi Yalnizca Izleyene, Ekran Sesinde Kesin Yanki Korumasi ve Daha Dogal Mikrofon
+- [Yeni] Yayin sesi artik yalnizca yayini izleyen kisiye caliyor: bir ekran paylasiminin sesini duymak icin yayincinin kartindaki "Katil" dugmesiyle yayini acmak gerekiyor. Together etkinligindeyken yayin sesi calmiyor. Kural hem klasik hem yerel Rust motorunda gecerli.
+- [Duzeltme] Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) tamamen engellendi: yankisiz ekran sesi kurulamazsa (eski Windows surumleri veya Linux'ta uygulama bazli yakalama hatasi) artik tum sistem sesine dusulmuyor; yayin sessiz basliyor ve kullanici uyariliyor.
+- [Duzeltme] Yerel motorda Standart gurultu engelleme modunda sesin kesik ve kisik gelmesi giderildi: gurultu kapisi artik kisik konusmalari bastirmiyor, heceler arasindaki kisa duraklamalarda (300 ms'ye kadar) acik kaliyor, hece basi ve sonu kirpilmiyor; uzun sessizlikte arka plan gurultusu yine bastiriliyor.
+- [Duzeltme] Ayarlar > Hesap'ta kullanici adi alani tamamen silinmek istendiginde eski adin geri yazilmasi sorunu giderildi; bos ad kaydedilmiyor, alandan cikinca onceki ada donuluyor.
+- [Performans] Izlenmeyen yayinlarin ses paketleri yerel motorda cozulmeden atiliyor; gereksiz islemci kullanimi azaltildi. Yeni birim testleri eklendi.
+
 [v0.10.0] - 2026-12-01 | Linux'ta Yerel Kamera, Ekran Paylasimi ve Yankisiz Ekran Sesi, Coklu Together
 - [Yeni] Linux'ta varsayilan medya motoru artik yerel Rust motoru: PulseAudio/PipeWire ses (saf PulseAudio'lu Ubuntu 22.04 dahil), gercek V4L2 kamera yayini ve OpenH264 ile H.264 kodlama.
 - [Yeni] Linux'ta ekran paylasimi: Wayland'da sistem ekran secicisi (xdg-desktop-portal + PipeWire), X11'de dogrudan yakalama; ekran sesi de yayinlaniyor.
