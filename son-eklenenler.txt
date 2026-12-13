@@ -1,3 +1,11 @@
+[v0.11.0] - 2026-12-14 | Yenilenen Gurultu Engelleme, Yanki Engelleme ve Daha Akici Tunel Baglantisi
+- [Yeni] Yerel motorda yanki engelleme: hoparlor kullaniyorsan arkadaslarin kendi sesini geri duymaz. Varsayilan kapali; Ayarlar > Ses ve goruntu bolumunden acilir.
+- [Yeni] Yerel motorda otomatik ses seviyesi: kisik mikrofonun sesini yukseltir. Varsayilan kapali; ayni bolumden acilir.
+- [Iyilestirme] Yerel motorda Normal ve Guclu gurultu engelleme yenilendi: Normal mod sesi daha dogal birakir; Guclu mod, konusma yokken klavye ve fare sesini kisar.
+- [Iyilestirme] Dogrudan baglanti kurulamayip tunel kullanildiginda ses oncelikli: tunelden izleyen biri varken ekran paylasimi 1,5 Mbps, kamera 800 kbps ile sinirlanir. Bu sirada goruntu butun izleyiciler icin daha dusuk kalitede olabilir.
+- [Iyilestirme] Yerel motorda kamera kalitesi artik internet hizina gore kendiliginden ayarlaniyor.
+- [Yeni] Yerel motorda tunel uzerinden bagli katilimcinin kartinda "Tunel Yedegi" yaziyor.
+
 [v0.10.1] - 2026-12-05 | Yayin Sesi Yalnizca Izleyene, Ekran Sesinde Kesin Yanki Korumasi ve Daha Dogal Mikrofon
 - [Yeni] Yayin sesi artik yalnizca yayini izleyen kisiye caliyor: bir ekran paylasiminin sesini duymak icin yayincinin kartindaki "Katil" dugmesiyle yayini acmak gerekiyor. Together etkinligindeyken yayin sesi calmiyor. Kural hem klasik hem yerel Rust motorunda gecerli.
 - [Duzeltme] Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) tamamen engellendi: yankisiz ekran sesi kurulamazsa (eski Windows surumleri veya Linux'ta uygulama bazli yakalama hatasi) artik tum sistem sesine dusulmuyor; yayin sessiz basliyor ve kullanici uyariliyor.

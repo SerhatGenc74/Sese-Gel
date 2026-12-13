@@ -1,9 +1,40 @@
 {
-  "version": "0.10.1",
-  "publishedAt": "2026-12-04T22:59:00.137Z",
-  "notes": "Yayin Sesi Yalnizca Izleyene, Ekran Sesinde Kesin Yanki Korumasi ve Daha Dogal Mikrofon\n• [Yeni] Yayin sesi artik yalnizca yayini izleyen kisiye caliyor: bir ekran paylasiminin sesini duymak icin yayincinin kartindaki \"Katil\" dugmesiyle yayini acmak gerekiyor. Together etkinligindeyken yayin sesi calmiyor. Kural hem klasik hem yerel Rust motorunda gecerli.\n• [Duzeltme] Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) tamamen engellendi: yankisiz ekran sesi kurulamazsa (eski Windows surumleri veya Linux'ta uygulama bazli yakalama hatasi) artik tum sistem sesine dusulmuyor; yayin sessiz basliyor ve kullanici uyariliyor.\n• [Duzeltme] Yerel motorda Standart gurultu engelleme modunda sesin kesik ve kisik gelmesi giderildi: gurultu kapisi artik kisik konusmalari bastirmiyor, heceler arasindaki kisa duraklamalarda (300 ms'ye kadar) acik kaliyor, hece basi ve sonu kirpilmiyor; uzun sessizlikte arka plan gurultusu yine bastiriliyor.\n• [Duzeltme] Ayarlar > Hesap'ta kullanici adi alani tamamen silinmek istendiginde eski adin geri yazilmasi sorunu giderildi; bos ad kaydedilmiyor, alandan cikinca onceki ada donuluyor.\n• [Performans] Izlenmeyen yayinlarin ses paketleri yerel motorda cozulmeden atiliyor; gereksiz islemci kullanimi azaltildi. Yeni birim testleri eklendi.",
+  "version": "0.11.0",
+  "publishedAt": "2026-12-13T23:58:34.790Z",
+  "notes": "Yenilenen Gurultu Engelleme, Yanki Engelleme ve Daha Akici Tunel Baglantisi\n• [Yeni] Yerel motorda yanki engelleme: hoparlor kullaniyorsan arkadaslarin kendi sesini geri duymaz. Varsayilan kapali; Ayarlar > Ses ve goruntu bolumunden acilir.\n• [Yeni] Yerel motorda otomatik ses seviyesi: kisik mikrofonun sesini yukseltir. Varsayilan kapali; ayni bolumden acilir.\n• [Iyilestirme] Yerel motorda Normal ve Guclu gurultu engelleme yenilendi: Normal mod sesi daha dogal birakir; Guclu mod, konusma yokken klavye ve fare sesini kisar.\n• [Iyilestirme] Dogrudan baglanti kurulamayip tunel kullanildiginda ses oncelikli: tunelden izleyen biri varken ekran paylasimi 1,5 Mbps, kamera 800 kbps ile sinirlanir. Bu sirada goruntu butun izleyiciler icin daha dusuk kalitede olabilir.\n• [Iyilestirme] Yerel motorda kamera kalitesi artik internet hizina gore kendiliginden ayarlaniyor.\n• [Yeni] Yerel motorda tunel uzerinden bagli katilimcinin kartinda \"Tunel Yedegi\" yaziyor.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
+    {
+      "version": "0.11.0",
+      "date": "2026-12-14",
+      "title": "Yenilenen Gurultu Engelleme, Yanki Engelleme ve Daha Akici Tunel Baglantisi",
+      "items": [
+        {
+          "tag": "Yeni",
+          "text": "Yerel motorda yanki engelleme: hoparlor kullaniyorsan arkadaslarin kendi sesini geri duymaz. Varsayilan kapali; Ayarlar > Ses ve goruntu bolumunden acilir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Yerel motorda otomatik ses seviyesi: kisik mikrofonun sesini yukseltir. Varsayilan kapali; ayni bolumden acilir."
+        },
+        {
+          "tag": "Iyilestirme",
+          "text": "Yerel motorda Normal ve Guclu gurultu engelleme yenilendi: Normal mod sesi daha dogal birakir; Guclu mod, konusma yokken klavye ve fare sesini kisar."
+        },
+        {
+          "tag": "Iyilestirme",
+          "text": "Dogrudan baglanti kurulamayip tunel kullanildiginda ses oncelikli: tunelden izleyen biri varken ekran paylasimi 1,5 Mbps, kamera 800 kbps ile sinirlanir. Bu sirada goruntu butun izleyiciler icin daha dusuk kalitede olabilir."
+        },
+        {
+          "tag": "Iyilestirme",
+          "text": "Yerel motorda kamera kalitesi artik internet hizina gore kendiliginden ayarlaniyor."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Yerel motorda tunel uzerinden bagli katilimcinin kartinda \"Tunel Yedegi\" yaziyor."
+        }
+      ]
+    },
     {
       "version": "0.10.1",
       "date": "2026-12-05",
@@ -381,38 +412,38 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.10.1_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/Sese-Gel_0.10.1_x64-setup.exe",
-      "sha256": "0fa753f892f71dfb57738985ac89fb7a4bef4e5f5611522960e66e892370e1f4",
-      "sizeBytes": 7008458
+      "fileName": "Sese-Gel_0.11.0_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/Sese-Gel_0.11.0_x64-setup.exe",
+      "sha256": "831520db5930f829df8427aa5ce4d461760148abe3526f0e052acea4607a6a3e",
+      "sizeBytes": 7156922
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.10.1_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/Sese-Gel_0.10.1_x64_en-US.msi",
-      "sha256": "f0d91cc89f3244ef41f72049caef6673e56b346a7cad564b4c45b07d21cb2d15",
-      "sizeBytes": 9687040
+      "fileName": "Sese-Gel_0.11.0_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/Sese-Gel_0.11.0_x64_en-US.msi",
+      "sha256": "e7f36ed74df28e24e079716be6fc4c2eab71edd141f5d4e4d25b5e6b1ebc42b3",
+      "sizeBytes": 9871360
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/sesli-sohbet-app.exe",
-      "sha256": "af2779ace0fd1fcc4e0b1c127a2558b819c1fae734cab29d60d02e3bba8c1364",
-      "sizeBytes": 24016384
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/sesli-sohbet-app.exe",
+      "sha256": "8a70d8b6c7aa7bcdce72270aefc9cc44df1efaf0559e738c520989b9bf12ccc1",
+      "sizeBytes": 24456704
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.10.1_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/Sese-Gel_0.10.1_amd64.AppImage",
-      "sha256": "efa0d327cb30a747269bffb9f4394d9f6696459f8c4f7a0aa7c74fed51af07ff",
-      "sizeBytes": 155986424
+      "fileName": "Sese-Gel_0.11.0_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/Sese-Gel_0.11.0_amd64.AppImage",
+      "sha256": "56537c299173ab63e388d2ed4666359677a5207be3a9cda5ecdfddb2ee2c22c7",
+      "sizeBytes": 156215800
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.10.1_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.10.1/Sese-Gel_0.10.1_amd64.deb",
-      "sha256": "8045cb2bfeacf081b0e59bb6cd8f759e95f6c9a6d61f0abb6ea7c6b312705c7e",
-      "sizeBytes": 10185342
+      "fileName": "Sese-Gel_0.11.0_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/Sese-Gel_0.11.0_amd64.deb",
+      "sha256": "ba7f44177c7c00904973d5da5e30bfca7cfee80b10b310d1168526c92c675999",
+      "sizeBytes": 10373216
     }
   }
 }
