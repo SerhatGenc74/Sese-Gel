@@ -1,3 +1,14 @@
+[v0.12.0] - 2026-12-14 | Yeni Motor Artik Varsayilan, Katilim Sesi ve Karsilama Ekrani
+- [Yeni] Yeni motor (yerel Rust) artik Windows'ta da varsayilan: guncelleyen herkes otomatik gecer. Sorun yasarsan Ayarlar > Gelismis > Ses ve goruntu motoru bolumunden "Klasik (deneysel)" secip odayi yeniden kurabilirsin. Odanin motorunu ev sahibi belirler.
+- [Yeni] Odaya biri katildiginda odadaki herkeste giris sesi calar. Ses efektleri kapaliysa calmaz.
+- [Yeni] Adini henuz girmemis kullanicilar acilista karsilama ekranini gorur; ad girip dogrudan Salona gecer.
+- [Duzeltme] Windows'ta davet linkini actigin tarayiciyi paylasirken oda konusmalarinin yayina karismasi ve izleyenin kendi sesini geri duymasi giderildi.
+- [Iyilestirme] Yeni motorda gorusme sirasinda dogrudan baglanti koparsa ses yaklasik 3 saniyede tunelden devam eder (onceden 20 saniyeyi asabiliyordu).
+- [Duzeltme] Yeni motorda biri ekran paylasirken odaya yeni biri girince yayinin izleyenlerde kapanabilmesi giderildi.
+- [Iyilestirme] Motor degisince secili mikrofon ve hoparlor korunur; ayni cihaz bulunamazsa sistem varsayilani kullanilir ve uyari cikar.
+- [Duzeltme] Yeni motorda dosya gonderilirken parcalarin sessizce atlanmasi ve tunelden gonderimde sesin kopmasi giderildi. Tunelden dosya gonderimi bu yuzden daha yavas olabilir.
+- [Onemli] v0.10.0 oncesi surumler yeni motorla kurulan odalara giremez; guncelleme mesaji gorur.
+
 [v0.11.0] - 2026-12-14 | Yenilenen Gurultu Engelleme, Yanki Engelleme ve Daha Akici Tunel Baglantisi
 - [Yeni] Yerel motorda yanki engelleme: hoparlor kullaniyorsan arkadaslarin kendi sesini geri duymaz. Varsayilan kapali; Ayarlar > Ses ve goruntu bolumunden acilir.
 - [Yeni] Yerel motorda otomatik ses seviyesi: kisik mikrofonun sesini yukseltir. Varsayilan kapali; ayni bolumden acilir.

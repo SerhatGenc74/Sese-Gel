@@ -1,9 +1,52 @@
 {
-  "version": "0.11.0",
-  "publishedAt": "2026-12-13T23:58:34.790Z",
-  "notes": "Yenilenen Gurultu Engelleme, Yanki Engelleme ve Daha Akici Tunel Baglantisi\n• [Yeni] Yerel motorda yanki engelleme: hoparlor kullaniyorsan arkadaslarin kendi sesini geri duymaz. Varsayilan kapali; Ayarlar > Ses ve goruntu bolumunden acilir.\n• [Yeni] Yerel motorda otomatik ses seviyesi: kisik mikrofonun sesini yukseltir. Varsayilan kapali; ayni bolumden acilir.\n• [Iyilestirme] Yerel motorda Normal ve Guclu gurultu engelleme yenilendi: Normal mod sesi daha dogal birakir; Guclu mod, konusma yokken klavye ve fare sesini kisar.\n• [Iyilestirme] Dogrudan baglanti kurulamayip tunel kullanildiginda ses oncelikli: tunelden izleyen biri varken ekran paylasimi 1,5 Mbps, kamera 800 kbps ile sinirlanir. Bu sirada goruntu butun izleyiciler icin daha dusuk kalitede olabilir.\n• [Iyilestirme] Yerel motorda kamera kalitesi artik internet hizina gore kendiliginden ayarlaniyor.\n• [Yeni] Yerel motorda tunel uzerinden bagli katilimcinin kartinda \"Tunel Yedegi\" yaziyor.",
+  "version": "0.12.0",
+  "publishedAt": "2026-12-14T17:42:13.814Z",
+  "notes": "Yeni Motor Artik Varsayilan, Katilim Sesi ve Karsilama Ekrani\n• [Yeni] Yeni motor (yerel Rust) artik Windows'ta da varsayilan: guncelleyen herkes otomatik gecer. Sorun yasarsan Ayarlar > Gelismis > Ses ve goruntu motoru bolumunden \"Klasik (deneysel)\" secip odayi yeniden kurabilirsin. Odanin motorunu ev sahibi belirler.\n• [Yeni] Odaya biri katildiginda odadaki herkeste giris sesi calar. Ses efektleri kapaliysa calmaz.\n• [Yeni] Adini henuz girmemis kullanicilar acilista karsilama ekranini gorur; ad girip dogrudan Salona gecer.\n• [Duzeltme] Windows'ta davet linkini actigin tarayiciyi paylasirken oda konusmalarinin yayina karismasi ve izleyenin kendi sesini geri duymasi giderildi.\n• [Iyilestirme] Yeni motorda gorusme sirasinda dogrudan baglanti koparsa ses yaklasik 3 saniyede tunelden devam eder (onceden 20 saniyeyi asabiliyordu).\n• [Duzeltme] Yeni motorda biri ekran paylasirken odaya yeni biri girince yayinin izleyenlerde kapanabilmesi giderildi.\n• [Iyilestirme] Motor degisince secili mikrofon ve hoparlor korunur; ayni cihaz bulunamazsa sistem varsayilani kullanilir ve uyari cikar.\n• [Duzeltme] Yeni motorda dosya gonderilirken parcalarin sessizce atlanmasi ve tunelden gonderimde sesin kopmasi giderildi. Tunelden dosya gonderimi bu yuzden daha yavas olabilir.\n• [Onemli] v0.10.0 oncesi surumler yeni motorla kurulan odalara giremez; guncelleme mesaji gorur.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
+    {
+      "version": "0.12.0",
+      "date": "2026-12-14",
+      "title": "Yeni Motor Artik Varsayilan, Katilim Sesi ve Karsilama Ekrani",
+      "items": [
+        {
+          "tag": "Yeni",
+          "text": "Yeni motor (yerel Rust) artik Windows'ta da varsayilan: guncelleyen herkes otomatik gecer. Sorun yasarsan Ayarlar > Gelismis > Ses ve goruntu motoru bolumunden \"Klasik (deneysel)\" secip odayi yeniden kurabilirsin. Odanin motorunu ev sahibi belirler."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Odaya biri katildiginda odadaki herkeste giris sesi calar. Ses efektleri kapaliysa calmaz."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Adini henuz girmemis kullanicilar acilista karsilama ekranini gorur; ad girip dogrudan Salona gecer."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Windows'ta davet linkini actigin tarayiciyi paylasirken oda konusmalarinin yayina karismasi ve izleyenin kendi sesini geri duymasi giderildi."
+        },
+        {
+          "tag": "Iyilestirme",
+          "text": "Yeni motorda gorusme sirasinda dogrudan baglanti koparsa ses yaklasik 3 saniyede tunelden devam eder (onceden 20 saniyeyi asabiliyordu)."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Yeni motorda biri ekran paylasirken odaya yeni biri girince yayinin izleyenlerde kapanabilmesi giderildi."
+        },
+        {
+          "tag": "Iyilestirme",
+          "text": "Motor degisince secili mikrofon ve hoparlor korunur; ayni cihaz bulunamazsa sistem varsayilani kullanilir ve uyari cikar."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Yeni motorda dosya gonderilirken parcalarin sessizce atlanmasi ve tunelden gonderimde sesin kopmasi giderildi. Tunelden dosya gonderimi bu yuzden daha yavas olabilir."
+        },
+        {
+          "tag": "Onemli",
+          "text": "v0.10.0 oncesi surumler yeni motorla kurulan odalara giremez; guncelleme mesaji gorur."
+        }
+      ]
+    },
     {
       "version": "0.11.0",
       "date": "2026-12-14",
@@ -412,38 +455,38 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.11.0_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/Sese-Gel_0.11.0_x64-setup.exe",
-      "sha256": "831520db5930f829df8427aa5ce4d461760148abe3526f0e052acea4607a6a3e",
-      "sizeBytes": 7156922
+      "fileName": "Sese-Gel_0.12.0_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/Sese-Gel_0.12.0_x64-setup.exe",
+      "sha256": "75a7eedf905c307d8d7d170c1e75170bb17f548459a3200c17d2eac60802c955",
+      "sizeBytes": 7166666
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.11.0_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/Sese-Gel_0.11.0_x64_en-US.msi",
-      "sha256": "e7f36ed74df28e24e079716be6fc4c2eab71edd141f5d4e4d25b5e6b1ebc42b3",
-      "sizeBytes": 9871360
+      "fileName": "Sese-Gel_0.12.0_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/Sese-Gel_0.12.0_x64_en-US.msi",
+      "sha256": "14986c2b9093d78c7acd9d681936ed4d05bbfc96f514a736ba402a13e0296e51",
+      "sizeBytes": 9883648
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/sesli-sohbet-app.exe",
-      "sha256": "8a70d8b6c7aa7bcdce72270aefc9cc44df1efaf0559e738c520989b9bf12ccc1",
-      "sizeBytes": 24456704
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/sesli-sohbet-app.exe",
+      "sha256": "3038d88d4b7b78856ebcb893f463c6368554e1aa996aa1a49a2fda5a6a07be21",
+      "sizeBytes": 24479232
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.11.0_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/Sese-Gel_0.11.0_amd64.AppImage",
-      "sha256": "56537c299173ab63e388d2ed4666359677a5207be3a9cda5ecdfddb2ee2c22c7",
-      "sizeBytes": 156215800
+      "fileName": "Sese-Gel_0.12.0_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/Sese-Gel_0.12.0_amd64.AppImage",
+      "sha256": "65fef2b7273f5762f1b8934cb795338a2e8867bdadc9255d5ac092871443da10",
+      "sizeBytes": 156219896
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.11.0_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.11.0/Sese-Gel_0.11.0_amd64.deb",
-      "sha256": "ba7f44177c7c00904973d5da5e30bfca7cfee80b10b310d1168526c92c675999",
-      "sizeBytes": 10373216
+      "fileName": "Sese-Gel_0.12.0_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/Sese-Gel_0.12.0_amd64.deb",
+      "sha256": "d865b41a631c866968f60d7562c389134429f1e3d1d4f067da7bb09cb155f53a",
+      "sizeBytes": 10371602
     }
   }
 }
