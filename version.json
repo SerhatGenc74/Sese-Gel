@@ -1,9 +1,76 @@
 {
-  "version": "0.12.0",
-  "publishedAt": "2026-12-14T17:42:13.814Z",
-  "notes": "Yeni Motor Artik Varsayilan, Katilim Sesi ve Karsilama Ekrani\n• [Yeni] Yeni motor (yerel Rust) artik Windows'ta da varsayilan: guncelleyen herkes otomatik gecer. Sorun yasarsan Ayarlar > Gelismis > Ses ve goruntu motoru bolumunden \"Klasik (deneysel)\" secip odayi yeniden kurabilirsin. Odanin motorunu ev sahibi belirler.\n• [Yeni] Odaya biri katildiginda odadaki herkeste giris sesi calar. Ses efektleri kapaliysa calmaz.\n• [Yeni] Adini henuz girmemis kullanicilar acilista karsilama ekranini gorur; ad girip dogrudan Salona gecer.\n• [Duzeltme] Windows'ta davet linkini actigin tarayiciyi paylasirken oda konusmalarinin yayina karismasi ve izleyenin kendi sesini geri duymasi giderildi.\n• [Iyilestirme] Yeni motorda gorusme sirasinda dogrudan baglanti koparsa ses yaklasik 3 saniyede tunelden devam eder (onceden 20 saniyeyi asabiliyordu).\n• [Duzeltme] Yeni motorda biri ekran paylasirken odaya yeni biri girince yayinin izleyenlerde kapanabilmesi giderildi.\n• [Iyilestirme] Motor degisince secili mikrofon ve hoparlor korunur; ayni cihaz bulunamazsa sistem varsayilani kullanilir ve uyari cikar.\n• [Duzeltme] Yeni motorda dosya gonderilirken parcalarin sessizce atlanmasi ve tunelden gonderimde sesin kopmasi giderildi. Tunelden dosya gonderimi bu yuzden daha yavas olabilir.\n• [Onemli] v0.10.0 oncesi surumler yeni motorla kurulan odalara giremez; guncelleme mesaji gorur.",
+  "version": "0.13.0",
+  "publishedAt": "2026-12-14T21:58:14.616Z",
+  "notes": "Bas-Konus, Odadan Cikarma ve Daha Guvenli Odalar\n• [Yeni] Bas-konus: Ayarlar > Ses ve goruntu bolumunden acilir. Windows'ta bas-konus, mikrofon ve sagirlastirma kisayollari odadayken oyunda da calisir; Linux'ta yalnizca pencere ondeyken calisir.\n• [Yeni] Ses esigi: sectigin seviyeden kisik sesler gonderilmez. Varsayilan kapali; yalnizca yeni motorda calisir.\n• [Yeni] Oda sahibi bir katilimciyi odadan cikarabilir ve odayi yeni girislere kapatabilir.\n• [Yeni] Sohbete bakmiyorken mesaj gelince kisa ses calar. Masaustu bildirimi Ayarlar > Gorunum bolumunden acilir.\n• [Yeni] Sohbette linkler tiklanabilir; Shift+Enter ile yeni satira gecilir.\n• [Yeni] Genel ses seviyesi ayarlara eklendi ve uygulama kapansa da hatirlanir.\n• [Yeni] Odadayken davet linki acilirsa oda degistirmeden once sorulur.\n• [Yeni] Sorun bildirmek icin Ayarlar > Hakkinda bolumunden kayit klasoru acilabilir ve tani bilgisi kopyalanabilir. Hicbir sey kendiliginden gonderilmez.\n• [Duzeltme] Yeni motorda gorusme sirasinda kulaklik veya mikrofon cikarilinca ses sistem varsayilanina gecer, aygit geri takilinca ona doner.\n• [Duzeltme] Sifreli veya kilitli odaya kabul edilmeyen kisilerin odadakilerle baglanti kurabilmesi engellendi. Korumanin calismasi icin oda sahibinin guncellemesi gerekir.\n• [Duzeltme] Dosya gonderiminde iptal edilen veya yarim kalan aktarimlar iki tarafta da sonlanir.\n• [Duzeltme] Canli oda listesi baglanti kopunca kendini yeniler.\n• [Iyilestirme] Guncellemeler artik imzali: bundan sonraki surumlerde imzasiz dosya kurulmaz. Guncelleme 6 saatte bir denetlenir ve gorusme sirasinda kendiliginden kurulmaz.\n• [Onemli] Oda kodlari artik 8 haneli (SG-XXXX-XXXX). Eski surumler bu kodla odaya giremez; arkadaslarinin da guncellemesi gerekir. Sabit kanallarin kodu bir kez degisir, yeni kodu yeniden paylasman gerekir.\n• [Onemli] Odalar artik yalnizca sen secersen canli oda listesinde gorunur. Onceden acik olan tercih bir kez kapatildi.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
+    {
+      "version": "0.13.0",
+      "date": "2026-12-15",
+      "title": "Bas-Konus, Odadan Cikarma ve Daha Guvenli Odalar",
+      "items": [
+        {
+          "tag": "Yeni",
+          "text": "Bas-konus: Ayarlar > Ses ve goruntu bolumunden acilir. Windows'ta bas-konus, mikrofon ve sagirlastirma kisayollari odadayken oyunda da calisir; Linux'ta yalnizca pencere ondeyken calisir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Ses esigi: sectigin seviyeden kisik sesler gonderilmez. Varsayilan kapali; yalnizca yeni motorda calisir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Oda sahibi bir katilimciyi odadan cikarabilir ve odayi yeni girislere kapatabilir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Sohbete bakmiyorken mesaj gelince kisa ses calar. Masaustu bildirimi Ayarlar > Gorunum bolumunden acilir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Sohbette linkler tiklanabilir; Shift+Enter ile yeni satira gecilir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Genel ses seviyesi ayarlara eklendi ve uygulama kapansa da hatirlanir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Odadayken davet linki acilirsa oda degistirmeden once sorulur."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Sorun bildirmek icin Ayarlar > Hakkinda bolumunden kayit klasoru acilabilir ve tani bilgisi kopyalanabilir. Hicbir sey kendiliginden gonderilmez."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Yeni motorda gorusme sirasinda kulaklik veya mikrofon cikarilinca ses sistem varsayilanina gecer, aygit geri takilinca ona doner."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Sifreli veya kilitli odaya kabul edilmeyen kisilerin odadakilerle baglanti kurabilmesi engellendi. Korumanin calismasi icin oda sahibinin guncellemesi gerekir."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Dosya gonderiminde iptal edilen veya yarim kalan aktarimlar iki tarafta da sonlanir."
+        },
+        {
+          "tag": "Duzeltme",
+          "text": "Canli oda listesi baglanti kopunca kendini yeniler."
+        },
+        {
+          "tag": "Iyilestirme",
+          "text": "Guncellemeler artik imzali: bundan sonraki surumlerde imzasiz dosya kurulmaz. Guncelleme 6 saatte bir denetlenir ve gorusme sirasinda kendiliginden kurulmaz."
+        },
+        {
+          "tag": "Onemli",
+          "text": "Oda kodlari artik 8 haneli (SG-XXXX-XXXX). Eski surumler bu kodla odaya giremez; arkadaslarinin da guncellemesi gerekir. Sabit kanallarin kodu bir kez degisir, yeni kodu yeniden paylasman gerekir."
+        },
+        {
+          "tag": "Onemli",
+          "text": "Odalar artik yalnizca sen secersen canli oda listesinde gorunur. Onceden acik olan tercih bir kez kapatildi."
+        }
+      ]
+    },
     {
       "version": "0.12.0",
       "date": "2026-12-14",
@@ -455,38 +522,40 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.12.0_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/Sese-Gel_0.12.0_x64-setup.exe",
-      "sha256": "75a7eedf905c307d8d7d170c1e75170bb17f548459a3200c17d2eac60802c955",
-      "sizeBytes": 7166666
+      "fileName": "Sese-Gel_0.13.0_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/Sese-Gel_0.13.0_x64-setup.exe",
+      "sha256": "9890e499c35ad9c87c31b010731e142e940dbd8ed3050d5733cfbe7629c9de81",
+      "sizeBytes": 7245681
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.12.0_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/Sese-Gel_0.12.0_x64_en-US.msi",
-      "sha256": "14986c2b9093d78c7acd9d681936ed4d05bbfc96f514a736ba402a13e0296e51",
-      "sizeBytes": 9883648
+      "fileName": "Sese-Gel_0.13.0_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/Sese-Gel_0.13.0_x64_en-US.msi",
+      "sha256": "323b059074149ded4d2739960332dd2247c1e98faf3fe2007910413e0fb88610",
+      "sizeBytes": 9986048
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/sesli-sohbet-app.exe",
-      "sha256": "3038d88d4b7b78856ebcb893f463c6368554e1aa996aa1a49a2fda5a6a07be21",
-      "sizeBytes": 24479232
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/sesli-sohbet-app.exe",
+      "sha256": "d30d6a68bac8c77c68bfd6e7b5182b506655be9a4146f8ff4059210a65bfb39d",
+      "sizeBytes": 24769536
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.12.0_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/Sese-Gel_0.12.0_amd64.AppImage",
-      "sha256": "65fef2b7273f5762f1b8934cb795338a2e8867bdadc9255d5ac092871443da10",
-      "sizeBytes": 156219896
+      "fileName": "Sese-Gel_0.13.0_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/Sese-Gel_0.13.0_amd64.AppImage",
+      "sha256": "a64430044d5f0ba96a694f239653ad731b310c8d73212f8b6820d319c4399267",
+      "sizeBytes": 156256760
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.12.0_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.12.0/Sese-Gel_0.12.0_amd64.deb",
-      "sha256": "d865b41a631c866968f60d7562c389134429f1e3d1d4f067da7bb09cb155f53a",
-      "sizeBytes": 10371602
+      "fileName": "Sese-Gel_0.13.0_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/Sese-Gel_0.13.0_amd64.deb",
+      "sha256": "e2be97ab61b1f17c396e68603be3eced78789cdb5f001c59dbe35f302088a905",
+      "sizeBytes": 10441864
     }
-  }
+  },
+  "signedPayload": "eyJ2ZXJzaW9uIjoiMC4xMy4wIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTE0VDIxOjU4OjE0LjYxNloiLCJub3RlcyI6IkJhcy1Lb251cywgT2RhZGFuIENpa2FybWEgdmUgRGFoYSBHdXZlbmxpIE9kYWxhclxu4oCiIFtZZW5pXSBCYXMta29udXM6IEF5YXJsYXIgPiBTZXMgdmUgZ29ydW50dSBib2x1bXVuZGVuIGFjaWxpci4gV2luZG93cyd0YSBiYXMta29udXMsIG1pa3JvZm9uIHZlIHNhZ2lybGFzdGlybWEga2lzYXlvbGxhcmkgb2RhZGF5a2VuIG95dW5kYSBkYSBjYWxpc2lyOyBMaW51eCd0YSB5YWxuaXpjYSBwZW5jZXJlIG9uZGV5a2VuIGNhbGlzaXIuXG7igKIgW1llbmldIFNlcyBlc2lnaTogc2VjdGlnaW4gc2V2aXllZGVuIGtpc2lrIHNlc2xlciBnb25kZXJpbG1lei4gVmFyc2F5aWxhbiBrYXBhbGk7IHlhbG5pemNhIHllbmkgbW90b3JkYSBjYWxpc2lyLlxu4oCiIFtZZW5pXSBPZGEgc2FoaWJpIGJpciBrYXRpbGltY2l5aSBvZGFkYW4gY2lrYXJhYmlsaXIgdmUgb2RheWkgeWVuaSBnaXJpc2xlcmUga2FwYXRhYmlsaXIuXG7igKIgW1llbmldIFNvaGJldGUgYmFrbWl5b3JrZW4gbWVzYWogZ2VsaW5jZSBraXNhIHNlcyBjYWxhci4gTWFzYXVzdHUgYmlsZGlyaW1pIEF5YXJsYXIgPiBHb3J1bnVtIGJvbHVtdW5kZW4gYWNpbGlyLlxu4oCiIFtZZW5pXSBTb2hiZXR0ZSBsaW5rbGVyIHRpa2xhbmFiaWxpcjsgU2hpZnQrRW50ZXIgaWxlIHllbmkgc2F0aXJhIGdlY2lsaXIuXG7igKIgW1llbmldIEdlbmVsIHNlcyBzZXZpeWVzaSBheWFybGFyYSBla2xlbmRpIHZlIHV5Z3VsYW1hIGthcGFuc2EgZGEgaGF0aXJsYW5pci5cbuKAoiBbWWVuaV0gT2RhZGF5a2VuIGRhdmV0IGxpbmtpIGFjaWxpcnNhIG9kYSBkZWdpc3Rpcm1lZGVuIG9uY2Ugc29ydWx1ci5cbuKAoiBbWWVuaV0gU29ydW4gYmlsZGlybWVrIGljaW4gQXlhcmxhciA+IEhha2tpbmRhIGJvbHVtdW5kZW4ga2F5aXQga2xhc29ydSBhY2lsYWJpbGlyIHZlIHRhbmkgYmlsZ2lzaSBrb3B5YWxhbmFiaWxpci4gSGljYmlyIHNleSBrZW5kaWxpZ2luZGVuIGdvbmRlcmlsbWV6Llxu4oCiIFtEdXplbHRtZV0gWWVuaSBtb3RvcmRhIGdvcnVzbWUgc2lyYXNpbmRhIGt1bGFrbGlrIHZleWEgbWlrcm9mb24gY2lrYXJpbGluY2Egc2VzIHNpc3RlbSB2YXJzYXlpbGFuaW5hIGdlY2VyLCBheWdpdCBnZXJpIHRha2lsaW5jYSBvbmEgZG9uZXIuXG7igKIgW0R1emVsdG1lXSBTaWZyZWxpIHZleWEga2lsaXRsaSBvZGF5YSBrYWJ1bCBlZGlsbWV5ZW4ga2lzaWxlcmluIG9kYWRha2lsZXJsZSBiYWdsYW50aSBrdXJhYmlsbWVzaSBlbmdlbGxlbmRpLiBLb3J1bWFuaW4gY2FsaXNtYXNpIGljaW4gb2RhIHNhaGliaW5pbiBndW5jZWxsZW1lc2kgZ2VyZWtpci5cbuKAoiBbRHV6ZWx0bWVdIERvc3lhIGdvbmRlcmltaW5kZSBpcHRhbCBlZGlsZW4gdmV5YSB5YXJpbSBrYWxhbiBha3RhcmltbGFyIGlraSB0YXJhZnRhIGRhIHNvbmxhbmlyLlxu4oCiIFtEdXplbHRtZV0gQ2FubGkgb2RhIGxpc3Rlc2kgYmFnbGFudGkga29wdW5jYSBrZW5kaW5pIHllbmlsZXIuXG7igKIgW0l5aWxlc3Rpcm1lXSBHdW5jZWxsZW1lbGVyIGFydGlrIGltemFsaTogYnVuZGFuIHNvbnJha2kgc3VydW1sZXJkZSBpbXphc2l6IGRvc3lhIGt1cnVsbWF6LiBHdW5jZWxsZW1lIDYgc2FhdHRlIGJpciBkZW5ldGxlbmlyIHZlIGdvcnVzbWUgc2lyYXNpbmRhIGtlbmRpbGlnaW5kZW4ga3VydWxtYXouXG7igKIgW09uZW1saV0gT2RhIGtvZGxhcmkgYXJ0aWsgOCBoYW5lbGkgKFNHLVhYWFgtWFhYWCkuIEVza2kgc3VydW1sZXIgYnUga29kbGEgb2RheWEgZ2lyZW1lejsgYXJrYWRhc2xhcmluaW4gZGEgZ3VuY2VsbGVtZXNpIGdlcmVraXIuIFNhYml0IGthbmFsbGFyaW4ga29kdSBiaXIga2V6IGRlZ2lzaXIsIHllbmkga29kdSB5ZW5pZGVuIHBheWxhc21hbiBnZXJla2lyLlxu4oCiIFtPbmVtbGldIE9kYWxhciBhcnRpayB5YWxuaXpjYSBzZW4gc2VjZXJzZW4gY2FubGkgb2RhIGxpc3Rlc2luZGUgZ29ydW51ci4gT25jZWRlbiBhY2lrIG9sYW4gdGVyY2loIGJpciBrZXoga2FwYXRpbGRpLiIsInBsYXRmb3JtcyI6eyJ3aW5kb3dzLXg4Nl82NCI6eyJpbnN0YWxsZXJUeXBlIjoibnNpcyIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xMy4wX3g2NC1zZXR1cC5leGUiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjEzLjAvU2VzZS1HZWxfMC4xMy4wX3g2NC1zZXR1cC5leGUiLCJzaGEyNTYiOiI5ODkwZTQ5OWMzNWFkOWM4N2MzMWIwMTA3MzFlMTQyZTk0MGRiZDhlZDMwNTBkNTczM2NmYmU3NjI5YzlkZTgxIiwic2l6ZUJ5dGVzIjo3MjQ1NjgxfSwid2luZG93cy1tc2kiOnsiaW5zdGFsbGVyVHlwZSI6Im1zaSIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xMy4wX3g2NF9lbi1VUy5tc2kiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjEzLjAvU2VzZS1HZWxfMC4xMy4wX3g2NF9lbi1VUy5tc2kiLCJzaGEyNTYiOiIzMjNiMDU5MDc0MTQ5ZGVkNGQyNzM5OTYwMzMyZGQyMjQ3YzFlOThmYWYzZmUyMDA3OTEwNDEzZTBmYjg4NjEwIiwic2l6ZUJ5dGVzIjo5OTg2MDQ4fSwid2luZG93cy1wb3J0YWJsZSI6eyJpbnN0YWxsZXJUeXBlIjoicG9ydGFibGUiLCJmaWxlTmFtZSI6InNlc2xpLXNvaGJldC1hcHAuZXhlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xMy4wL3Nlc2xpLXNvaGJldC1hcHAuZXhlIiwic2hhMjU2IjoiZDMwZDZhNjhiYWM4Yzc3YzY4YmZkNmU3YjUxODJiNTA2NjU1YmU5YTQxNDZmOGZmNDA1OTIxMGE2NWJmYjM5ZCIsInNpemVCeXRlcyI6MjQ3Njk1MzZ9LCJsaW51eC14ODZfNjQiOnsiaW5zdGFsbGVyVHlwZSI6ImFwcGltYWdlIiwiZmlsZU5hbWUiOiJTZXNlLUdlbF8wLjEzLjBfYW1kNjQuQXBwSW1hZ2UiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjEzLjAvU2VzZS1HZWxfMC4xMy4wX2FtZDY0LkFwcEltYWdlIiwic2hhMjU2IjoiYTY0NDMwMDQ0ZDVmMGJhOTZhNjk0ZjIzOTY1M2FkNzMxYjMxMGM4ZDczMjEyZjhiNjgyMGQzMTljNDM5OTI2NyIsInNpemVCeXRlcyI6MTU2MjU2NzYwfSwibGludXgtZGViIjp7Imluc3RhbGxlclR5cGUiOiJkZWIiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTMuMF9hbWQ2NC5kZWIiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjEzLjAvU2VzZS1HZWxfMC4xMy4wX2FtZDY0LmRlYiIsInNoYTI1NiI6ImUyYmU5N2FiNjFiMWYxN2MzOTZlNjg2MDNiZTNlY2VkNzg3ODljZGI1ZjAwMWM1OWRiZTM1ZjMwMjA4OGE5MDUiLCJzaXplQnl0ZXMiOjEwNDQxODY0fX19",
+  "signature": "guQJ2U+JYX4vatgpk+Nxd5C4b/zFkJbkznou/12d/ELqeGGbFl5rqPPSj75UnLZpKRUEg5ElvKAujXZEvQ5OAg=="
 }

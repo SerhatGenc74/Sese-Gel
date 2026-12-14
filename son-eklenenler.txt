@@ -1,3 +1,20 @@
+[v0.13.0] - 2026-12-15 | Bas-Konus, Odadan Cikarma ve Daha Guvenli Odalar
+- [Yeni] Bas-konus: Ayarlar > Ses ve goruntu bolumunden acilir. Windows'ta bas-konus, mikrofon ve sagirlastirma kisayollari odadayken oyunda da calisir; Linux'ta yalnizca pencere ondeyken calisir.
+- [Yeni] Ses esigi: sectigin seviyeden kisik sesler gonderilmez. Varsayilan kapali; yalnizca yeni motorda calisir.
+- [Yeni] Oda sahibi bir katilimciyi odadan cikarabilir ve odayi yeni girislere kapatabilir.
+- [Yeni] Sohbete bakmiyorken mesaj gelince kisa ses calar. Masaustu bildirimi Ayarlar > Gorunum bolumunden acilir.
+- [Yeni] Sohbette linkler tiklanabilir; Shift+Enter ile yeni satira gecilir.
+- [Yeni] Genel ses seviyesi ayarlara eklendi ve uygulama kapansa da hatirlanir.
+- [Yeni] Odadayken davet linki acilirsa oda degistirmeden once sorulur.
+- [Yeni] Sorun bildirmek icin Ayarlar > Hakkinda bolumunden kayit klasoru acilabilir ve tani bilgisi kopyalanabilir. Hicbir sey kendiliginden gonderilmez.
+- [Duzeltme] Yeni motorda gorusme sirasinda kulaklik veya mikrofon cikarilinca ses sistem varsayilanina gecer, aygit geri takilinca ona doner.
+- [Duzeltme] Sifreli veya kilitli odaya kabul edilmeyen kisilerin odadakilerle baglanti kurabilmesi engellendi. Korumanin calismasi icin oda sahibinin guncellemesi gerekir.
+- [Duzeltme] Dosya gonderiminde iptal edilen veya yarim kalan aktarimlar iki tarafta da sonlanir.
+- [Duzeltme] Canli oda listesi baglanti kopunca kendini yeniler.
+- [Iyilestirme] Guncellemeler artik imzali: bundan sonraki surumlerde imzasiz dosya kurulmaz. Guncelleme 6 saatte bir denetlenir ve gorusme sirasinda kendiliginden kurulmaz.
+- [Onemli] Oda kodlari artik 8 haneli (SG-XXXX-XXXX). Eski surumler bu kodla odaya giremez; arkadaslarinin da guncellemesi gerekir. Sabit kanallarin kodu bir kez degisir, yeni kodu yeniden paylasman gerekir.
+- [Onemli] Odalar artik yalnizca sen secersen canli oda listesinde gorunur. Onceden acik olan tercih bir kez kapatildi.
+
 [v0.12.0] - 2026-12-14 | Yeni Motor Artik Varsayilan, Katilim Sesi ve Karsilama Ekrani
 - [Yeni] Yeni motor (yerel Rust) artik Windows'ta da varsayilan: guncelleyen herkes otomatik gecer. Sorun yasarsan Ayarlar > Gelismis > Ses ve goruntu motoru bolumunden "Klasik (deneysel)" secip odayi yeniden kurabilirsin. Odanin motorunu ev sahibi belirler.
 - [Yeni] Odaya biri katildiginda odadaki herkeste giris sesi calar. Ses efektleri kapaliysa calmaz.
