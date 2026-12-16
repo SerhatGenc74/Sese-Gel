@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Sese Gel: kendi odanı kur, kodu gönder, konuşmaya başla. Windows ve Linux için ses, kamera ve ekran paylaşımı." />
+    <meta name="description" content="Sese Gel: kendi odanı kur, kodu gönder, konuşmaya başla. Windows ve Linux için ses, kamera ve ekran paylaşımı; Android için deneme sürümü." />
     <meta name="theme-color" content="#0f2b30" />
     <link rel="icon" type="image/png" href="./favicon.png" />
     <link rel="preload" href="./fonts/rubik-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
@@ -224,7 +224,7 @@
           </div>
           <p class="small soft">
             Güncel sürüm <strong id="latestVersionText">v0.14.0</strong><span id="publishedDateText"></span>
-            <br /><span id="detectedOsHint">Windows ve Linux için.</span>
+            <br /><span id="detectedOsHint">Windows, Linux ve Android için.</span>
           </p>
         </div>
         <button type="button" class="hero-scene" id="heroScene" aria-label="Maskota seslen">
@@ -281,7 +281,7 @@
         <div class="wrap">
           <div class="block-head">
             <h2>İndir</h2>
-            <p class="soft">Bir kez kur; sonraki sürümleri uygulama kendisi bulur ve kurar.</p>
+            <p class="soft">Bir kez kur; bilgisayarda sonraki sürümleri uygulama kendisi bulur ve kurar.</p>
           </div>
           <div id="platformGrid" class="list"></div>
           <details class="plain">
@@ -290,6 +290,14 @@
               <div><dt>AppImage (bütün dağıtımlar)</dt><dd><code>chmod +x Sese-Gel_*.AppImage &amp;&amp; ./Sese-Gel_*.AppImage</code></dd></div>
               <div><dt>DEB (Debian, Ubuntu)</dt><dd><code>sudo apt install ./Sese-Gel_*_amd64.deb</code></dd></div>
               <div><dt>Gerekenler</dt><dd>PulseAudio veya PipeWire ve <code>webkit2gtk-4.1</code></dd></div>
+            </dl>
+          </details>
+          <details class="plain">
+            <summary>Android'de nasıl kurulur?</summary>
+            <dl>
+              <div><dt>Kurulum</dt><dd>Dosyayı telefonda indirip aç. Telefon sorarsa tarayıcına bilinmeyen uygulama yükleme izni ver.</dd></div>
+              <div><dt>Bu bir deneme sürümü</dt><dd>Kalıcı sürüm çıkınca bunu silip yeniden kurman gerekebilir; o zaman uygulamadaki ayarların da silinir.</dd></div>
+              <div><dt>Güncelleme</dt><dd>Telefonda otomatik güncelleme yok. Yeni sürüm çıkınca bu sayfadan indir.</dd></div>
             </dl>
           </details>
         </div>
@@ -395,6 +403,15 @@
           'windows-portable': { title: 'Windows, taşınabilir', subtitle: 'Kurulum istemez, tek dosya' },
           'linux-x86_64': { title: 'Linux, AppImage', subtitle: 'Fedora, Ubuntu, Arch ve diğerleri' },
           'linux-deb': { title: 'Linux, DEB', subtitle: 'Ubuntu ve Debian' },
+          android: { title: 'Android (deneme)', subtitle: 'Telefon için deneme sürümü (.apk), 64 bit' },
+        };
+
+        // Deneme APK'si otomatik yayinda derlenmez; docs/android/ icinden sunulur. Yenisi konunca burasi da guncellenir.
+        const ANDROID_TRIAL = {
+          fileName: 'Sese-Gel_0.14.0_android-deneme.apk',
+          url: 'android/Sese-Gel_0.14.0_android-deneme.apk',
+          sizeBytes: 24345068,
+          sha256: 'ab56e4d9e697cba325154fd45f187c4b01414b08e1347018b93c2ebef4f54c76',
         };
 
         const textEncoder = new TextEncoder();
@@ -427,7 +444,8 @@
 
         function detectClientPlatformKey() {
           const ua = (navigator.userAgent || '').toLowerCase();
-          if (/android|iphone|ipad/.test(ua)) return null;
+          if (/iphone|ipad/.test(ua)) return null;
+          if (ua.includes('android')) return 'android';
           if (ua.includes('linux')) return 'linux-x86_64';
           return 'windows-x86_64';
         }
@@ -565,6 +583,8 @@
             }
           }
 
+          manifest.platforms.android = manifest.platforms.android || ANDROID_TRIAL;
+
           versionEl.textContent = 'v' + String(manifest.version || '0.14.0').replace(/^v/, '');
           renderPatchNotes(manifest);
           if (manifest.publishedAt) {
@@ -578,12 +598,12 @@
           const platforms = manifest.platforms;
           const preferredAsset = preferredKey && (platforms[preferredKey] || (preferredKey.startsWith('linux') ? platforms['linux-deb'] : null));
           if (preferredAsset && preferredAsset.url) {
-            const osName = preferredKey.startsWith('linux') ? 'Linux' : 'Windows';
+            const osName = preferredKey === 'android' ? 'Android' : preferredKey.startsWith('linux') ? 'Linux' : 'Windows';
             primaryBtn.setAttribute('href', normalizeAssetUrl(preferredAsset.url, loadedFromPVersions));
             primaryBtn.textContent = osName + ' için indir';
             osHintEl.textContent = [preferredAsset.fileName, formatBytes(preferredAsset.sizeBytes)].filter(Boolean).join(', ');
           } else if (!preferredKey) {
-            osHintEl.textContent = 'Bu sayfadaki dosyalar bilgisayar içindir: Windows ve Linux.';
+            osHintEl.textContent = 'Windows, Linux ve Android için. iPhone sürümü yok.';
           }
 
           const entries = Object.entries(platforms);
