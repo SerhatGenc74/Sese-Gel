@@ -1,53 +1,140 @@
-[v0.8.2] - 2026-11-26 | YouTube Together Duzeltmesi, Codenames & Gartic Phone, 30/60 FPS Yayin ve Tepsi Kontrolleri
-- [Duzeltme] Together icindeki YouTube Birlikte Izle oynaticisi Tauri masaustu ortaminda calisacak sekilde duzeltildi (iframe dogrudan olusturma, referrer policy, tauri.localhost origin filtreleme ve video secilmeden bos oynatici acilmamasini saglama).
-- [Yeni] Together oyun kutuphanesine Codenames ve Gartic Phone cok oyunculu oyunlari eklendi.
-- [Yeni] Ekran ve pencere paylasimi secicisine 30 FPS ve 60 FPS kare hizi secenekleri eklendi (varsayilan 30 FPS).
-- [Yeni] Yayinda kalem ozelligi acikken yayincinin ekrandaki tum cizimleri hizlica temizleyebilmesi icin ozellestirilebilir klavye kisayolu (varsayilan Ctrl+Shift+X) eklendi.
-- [Yeni] Uygulamaya tekil ornek (single-instance) destegi eklendi: uygulama zaten acikken simgeye tekrar tiklandiginda yeni pencere acmak yerine mevcut pencere one getirilir.
-- [Yeni] Sistem tepsisi (sag alt kucuk ikon) sag tik menusune canli "Mikrofonu Kapat/Ac", "Sesi Kapat/Ac" ve "Odadan Ayril" hizli kontrolleri eklendi.
+[v0.14.0] - 2026-12-16 | Yeni Maskot, Açılış Animasyonu ve Ortak Google Gezintisi
+- [Yeni] Google Gezintisi: odadakilerle aynı tarayıcıda birlikte gezebilirsin. Windows uygulamasından başlatılır, herkes katılabilir; kontrolü yalnızca kendinde tutabilir veya herkese açabilirsin.
+- [Yeni] Fotoğrafı olmayanlar odada maskotla görünür: konuşunca ağzı dalgalanır, mikrofonu kapalıyken düz durur, kulaklığı kapalıyken gözlerini yumar.
+- [Yeni] Üç yeni tema: Zeytinlik, Gül Kurusu ve Safran Gecesi. Ayarlar > Görünüm bölümünden seçilir.
+- [Tasarım] Uygulama yeni bir animasyonla açılır. Beklemek istemezsen tıkla ya da bir tuşa bas.
+- [Tasarım] Logo, uygulama simgesi ve tema renkleri yenilendi. İlk kurulumda Logo Turkuazı teması gelir.
+- [Tasarım] İndirme sitesi yenilendi; yama notları artık sürüm sürüm açılıyor.
+- [Düzeltme] Görüşme süresi, pencere arka planda kalınca geri kalmıyor.
 
-[v0.8.0] - 2026-11-26 | Canli Yayin Cizimi (Click-Through Overlay), Together, Bellek Optimizasyonu ve Oturum Kurtarma
-- [Yeni] Ekran paylasimi uzerinde canli cizim (Screen Annotation) ozelligi eklendi: her izleyiciye otomatik renk atanir, Lazer (4.5 sn sonra yumusakca sonen) ve Kalici kalemle yayin uzerinde cizim yapilabilir; yayincinin paylastigi ekran/pencerede kontrolunu kisitlamayan (click-through, yakalamadan gizli) seffaf masaustu katmani ve izleyici kalemi kilidi sunulur.
-- [Yeni] Together (Birlikte Izle & Web Etkinlikleri) eklendi: sesli oda icinde senkronize YouTube izleme, ortak video kuyrugu ve birlikte web sahnesi destegi geldi.
-- [Yeni] Kesintisiz Oturum Kurtarma, Host Migration ve Fallback iyilestirmeleri eklendi: ag kesintisinde veya ev sahibi ayrildiginda otomatik yeniden baglanma, ICE kurtarma, ev sahibi devri ve gelismis WebKitGTK ses fallback merkezi ile gorusmeler kesilmeden surer.
-- [Performans] Bellek (RAM) optimizasyonu eklendi: pencere kucultuldugunde veya sistem tepsisine alindiginda arka plan bellek modu devreye girer; dinamik modul yukleme (code-splitting) ve zero-copy ekran yakalama tamponlariyla bellek kullanimi dusuruldu.
-- [Duzeltme] Ekran paylasimi acilinca olusan cokme sorunu giderildi: Windows WASAPI PROPVARIANT bellek bozulmasi ve GDI tutamac sizintisi duzeltildi; Linux Wayland/PipeWire WebKitGTK icin DMA-BUF cokme korumasi ve tekil izin isleyici eklendi.
+[v0.13.0] - 2026-12-15 | Bas-Konuş, Odadan Çıkarma ve Daha Güvenli Odalar
+- [Yeni] Bas-konuş: Ayarlar > Ses ve görüntü bölümünden açılır. Windows'ta bas-konuş, mikrofon ve sağırlaştırma kısayolları odadayken oyunda da çalışır; Linux'ta yalnızca pencere öndeyken çalışır.
+- [Yeni] Ses eşiği: seçtiğin seviyeden kısık sesler gönderilmez. Varsayılan kapalı; yalnızca yeni motorda çalışır.
+- [Yeni] Oda sahibi bir katılımcıyı odadan çıkarabilir ve odayı yeni girişlere kapatabilir.
+- [Yeni] Sohbete bakmıyorken mesaj gelince kısa ses çalar. Masaüstü bildirimi Ayarlar > Görünüm bölümünden açılır.
+- [Yeni] Sohbette linkler tıklanabilir; Shift+Enter ile yeni satıra geçilir.
+- [Yeni] Genel ses seviyesi ayarlara eklendi ve uygulama kapansa da hatırlanır.
+- [Yeni] Odadayken davet linki açılırsa oda değiştirmeden önce sorulur.
+- [Yeni] Sorun bildirmek için Ayarlar > Hakkında bölümünden kayıt klasörü açılabilir ve tanı bilgisi kopyalanabilir. Hiçbir şey kendiliğinden gönderilmez.
+- [Düzeltme] Yeni motorda görüşme sırasında kulaklık veya mikrofon çıkarılınca ses sistem varsayılanına geçer, aygıt geri takılınca ona döner.
+- [Düzeltme] Şifreli veya kilitli odaya kabul edilmeyen kişilerin odadakilerle bağlantı kurabilmesi engellendi. Korumanın çalışması için oda sahibinin güncellemesi gerekir.
+- [Düzeltme] Dosya gönderiminde iptal edilen veya yarım kalan aktarımlar iki tarafta da sonlanır.
+- [Düzeltme] Canlı oda listesi bağlantı kopunca kendini yeniler.
+- [İyileştirme] Güncellemeler artık imzalı: bundan sonraki sürümlerde imzasız dosya kurulmaz. Güncelleme 6 saatte bir denetlenir ve görüşme sırasında kendiliğinden kurulmaz.
+- [Önemli] Oda kodları artık 8 haneli (SG-XXXX-XXXX). Eski sürümler bu kodla odaya giremez; arkadaşlarının da güncellemesi gerekir. Sabit kanalların kodu bir kez değişir, yeni kodu yeniden paylaşman gerekir.
+- [Önemli] Odalar artık yalnızca sen seçersen canlı oda listesinde görünür. Önceden açık olan tercih bir kez kapatıldı.
 
-[v0.7.3] - 2026-11-24 | Overlay Profil Fotolari, Yayin Cozunurlugu, Masaustu/Uygulama Sesi, Kanal Secimi ve Linux CI
-- [Yeni] Ekran/pencere paylasimina 480p / 720p HD / 1080p Full HD cozunurluk secimi ile Windows WASAPI uzerinden yankisiz Masaustu Sesi ve Secili Uygulama Sesi paylasimi eklendi; izleyiciler icin sahnede ozel yayin ses kontrolu eklendi.
-- [Yeni] Oda kurarken bulunulan rehber kanali (#genel vb.) dogrudan kart icinde goruntulenir ve aninda degistirilebilir; oda ust cubugunda da aktif kanal rozeti gosterilir.
-- [Yeni] GitHub Actions ve docs indirme portali Windows (NSIS/MSI/Portable) + Linux (AppImage/DEB) paketlerini tek yayin hattinda sunacak sekilde guncellendi.
-- [Duzeltme] Windows Win32 UpdateLayeredWindow overlay uzerinde WebP/JPEG profil fotograflarinin gercek gorsel olarak gorunmesi saglandi ve overlay basligindaki oda kodu gizlendi.
-- [Duzeltme] Ilk sesli gorusmeden cikis/oda kurma kilitlenmeleri zaman asimi korumalariyla giderildi ve modern studyo arayuz sesleri eklendi.
+[v0.12.0] - 2026-12-14 | Yeni Motor Artık Varsayılan, Katılım Sesi ve Karşılama Ekranı
+- [Yeni] Yeni motor (yerel Rust) artık Windows'ta da varsayılan: güncelleyen herkes otomatik geçer. Sorun yaşarsan Ayarlar > Gelişmiş > Ses ve görüntü motoru bölümünden "Klasik (deneysel)" seçip odayı yeniden kurabilirsin. Odanın motorunu ev sahibi belirler.
+- [Yeni] Odaya biri katıldığında odadaki herkeste giriş sesi çalar. Ses efektleri kapalıysa çalmaz.
+- [Yeni] Adını henüz girmemiş kullanıcılar açılışta karşılama ekranını görür; ad girip doğrudan Salona geçer.
+- [Düzeltme] Windows'ta davet linkini açtığın tarayıcıyı paylaşırken oda konuşmalarının yayına karışması ve izleyenin kendi sesini geri duyması giderildi.
+- [İyileştirme] Yeni motorda görüşme sırasında doğrudan bağlantı koparsa ses yaklaşık 3 saniyede tünelden devam eder (önceden 20 saniyeyi aşabiliyordu).
+- [Düzeltme] Yeni motorda biri ekran paylaşırken odaya yeni biri girince yayının izleyenlerde kapanabilmesi giderildi.
+- [İyileştirme] Motor değişince seçili mikrofon ve hoparlör korunur; aynı cihaz bulunamazsa sistem varsayılanı kullanılır ve uyarı çıkar.
+- [Düzeltme] Yeni motorda dosya gönderilirken parçaların sessizce atlanması ve tünelden gönderimde sesin kopması giderildi. Tünelden dosya gönderimi bu yüzden daha yavaş olabilir.
+- [Önemli] v0.10.0 öncesi sürümler yeni motorla kurulan odalara giremez; güncelleme mesajı görür.
 
-[v0.7.0] - 2026-11-24 | Node.js Bagimsiz Dahili Rust Sunucu, Studyo Gurultu Engelleyici ve Tum Uygulamada Yeni Obsidyen Tasarim
-- [Yeni] Node.js bagimliligi tamamen kaldirildi: Tauri icerisine gomulu saf Rust Socket.IO v4 / Engine.IO v4 WebSocket sinyallesme sunucusu sayesinde tek tikla oda kurulur.
-- [Yeni] Studyo kalitesinde Gurultu Engelleyici (Noise Suppression) eklendi: Kapali, Standart ve Gelismis Studyo AI (Web Audio highpass + lowpass + kompresor + adaptif gurultu kapisi) modlari arasinda gorusme sirasinda anlik gecis.
-- [Tasarim] Obsidyen Studyo cam ve oval tasarim dili ana menu, profil karti, sabit kanallar, canli oda listesi, ayar modallari ve web indirme portalinin tamamina yayildi.
-- [Duzeltme] Web portalinda sayfa yenilerken eski surume dusen anlik surum yanip sonmesi giderildi; publish scripti HTML etiketini otomatik senkronlar ve semver dusmesini engeller.
+[v0.11.0] - 2026-12-14 | Yenilenen Gürültü Engelleme, Yankı Engelleme ve Daha Akıcı Tünel Bağlantısı
+- [Yeni] Yerel motorda yankı engelleme: hoparlör kullanıyorsan arkadaşların kendi sesini geri duymaz. Varsayılan kapalı; Ayarlar > Ses ve görüntü bölümünden açılır.
+- [Yeni] Yerel motorda otomatik ses seviyesi: kısık mikrofonun sesini yükseltir. Varsayılan kapalı; aynı bölümden açılır.
+- [İyileştirme] Yerel motorda Normal ve Güçlü gürültü engelleme yenilendi: Normal mod sesi daha doğal bırakır; Güçlü mod, konuşma yokken klavye ve fare sesini kısar.
+- [İyileştirme] Doğrudan bağlantı kurulamayıp tünel kullanıldığında ses öncelikli: tünelden izleyen biri varken ekran paylaşımı 1,5 Mbps, kamera 800 kbps ile sınırlanır. Bu sırada görüntü bütün izleyiciler için daha düşük kalitede olabilir.
+- [İyileştirme] Yerel motorda kamera kalitesi artık internet hızına göre kendiliğinden ayarlanıyor.
+- [Yeni] Yerel motorda tünel üzerinden bağlı katılımcının kartında "Tünel Yedeği" yazıyor.
 
-[v0.5.1] - 2026-11-24 | Sese Gel Markasi, Kamera, Ekran Paylasimi, Mesaj Duzenleme/Silme, Overlay ve Surum Klasorleme
-- [Yeni] Uygulama adi resmi olarak "Sese Gel" olarak guncellendi; masaustu, sistem tepsisi ve web indirme portali icin ozel studo ikonu eklendi.
-- [Yeni] Sesli gorusme sirasinda kamera acabilme ve karsi taraflarin canli goruntulerini kart icinde / odak sahnesinde izleyebilme ozelligi eklendi.
-- [Yeni] Yuksek kaliteli ekran paylasimi (getDisplayMedia) ve odakli sahne goruntuleyici (yayin secici + tam ekran) eklendi.
-- [Yeni] Sohbette gonderilen kendi mesajlarini satir ici duzenleme ("(duzenlendi)" etiketi) ve kalici olarak P2P silme ("Bu mesaj silindi") ozelligi eklendi.
-- [Yeni] Discord tarzi acilip kapanabilir sol ust overlay penceresi eklendi: aktif konusmacilari seffaf, ustte sabit ve tiklama gecirgen pencerede avatar + halka + susturma ikonlariyla gosterir.
-- [Yeni] version.json ana index.html yanina tasindi ve her surum paketi docs/p-versions/v<surum>/ alt klasorunde duzenlendi.
-- [Tasarim] Katilimci ses kartlari oval/yuvarlak studyo kapsulleri (oval capsule & halka tasarimi) olarak bastan tasarlandi.
+[v0.10.1] - 2026-12-05 | Yayın Sesi Yalnızca İzleyene, Ekran Sesinde Kesin Yankı Koruması ve Daha Doğal Mikrofon
+- [Yeni] Yayın sesi artık yalnızca yayını izleyen kişiye çalıyor: bir ekran paylaşımının sesini duymak için yayıncının kartındaki "Katıl" düğmesiyle yayını açmak gerekiyor. Together etkinliğindeyken yayın sesi çalmıyor. Kural hem klasik hem yerel Rust motorunda geçerli.
+- [Düzeltme] Ekran paylaşımında karşı tarafın kendi sesini geri duyması (yankı) tamamen engellendi: yankısız ekran sesi kurulamazsa (eski Windows sürümleri veya Linux'ta uygulama bazlı yakalama hatası) artık tüm sistem sesine düşülmüyor; yayın sessiz başlıyor ve kullanıcı uyarılıyor.
+- [Düzeltme] Yerel motorda Standart gürültü engelleme modunda sesin kesik ve kısık gelmesi giderildi: gürültü kapısı artık kısık konuşmaları bastırmıyor, heceler arasındaki kısa duraklamalarda (300 ms'ye kadar) açık kalıyor, hece başı ve sonu kırpılmıyor; uzun sessizlikte arka plan gürültüsü yine bastırılıyor.
+- [Düzeltme] Ayarlar > Hesap'ta kullanıcı adı alanı tamamen silinmek istendiğinde eski adın geri yazılması sorunu giderildi; boş ad kaydedilmiyor, alandan çıkınca önceki ada dönülüyor.
+- [Performans] İzlenmeyen yayınların ses paketleri yerel motorda çözülmeden atılıyor; gereksiz işlemci kullanımı azaltıldı. Yeni birim testleri eklendi.
 
-[v0.2.0] - 2026-11-24 | Yeni Sesli Oda Tasarimi, Dosya Onay Sistemi, RAM Optimizasyonu ve P1 Paketi
-- [Tasarim] Sesli sohbet sayfasi studyo kalitesinde bastan tasarlandi: ferah sahne yerlesimi, canli konusma dalga halkalari, oturum sayaci, modern cam alt kontrol cubugu ve tam yukseklik sohbet cekmecesi.
-- [Yeni] P2P dosya aktariminda karsi taraf icin Kabul Et / Reddet onay mekanizmasi eklendi; alici onaylamadan dosya parcaciklari gonderilmez.
-- [Yeni] Dosya gonderildiginde, alindiginda veya indirildiginde ekranda animasyonlu gorsel bildirim (feedback toast) ve "Indirildi" durumu gosterilir.
-- [Yeni] Araclar arasina yayinla.bat eklendi: alinan build paketlerini tek tikla docs/p-versions/ klasorune tasir, eski paketleri temizler ve versiyonu/yama notlarini gunceller.
-- [Performans] Dosya gonderiminde 25 MB'lik tam bellek kopyalama yerine 16 KB akisli parca okuma (file.slice), pencere gizliyken WebRTC/VAD yoklamalarini durdurma, bos Web Audio baglamlarini uyutma, oda ici MQTT rehberini durdurma ve mesaj gecmisini 150 ile sinirlama ile RAM kullanimi dusuruldu.
-- [Yeni] Oda icinden sohbeti kesmeden Ana Menu'ye donme (alt mini arama cubugu) ve kapat (X) tusunda sag alt sistem tepsisine kucultme eklendi.
-- [Yeni] Ev sahibi odadan tek basina ayrilip ayni odaya geri katilabilir; Iroh sabit kimlik tohumu ile kalici Sabit Kanallar olusturulabilir.
-- [Yeni] Sesli odalar icin sifre korumasi, canli sifre degistirme, katilimi acip kapama ve Web Audio arayuz/oda giris ses efektleri eklendi.
-- [Duzeltme] Oda kilitlendiginde oda sahibinin seslerinin kesilmesi hatasi ve Linux WebKitGTK mikrofon/oynatma ses sorunlari giderildi; TCP_NODELAY ve Opus SDP gecikme (ms) optimizasyonlari yapildi.
+[v0.10.0] - 2026-12-01 | Linux'ta Yerel Kamera, Ekran Paylaşımı ve Yankısız Ekran Sesi, Çoklu Together
+- [Yeni] Linux'ta varsayılan medya motoru artık yerel Rust motoru: PulseAudio/PipeWire ses (saf PulseAudio'lu Ubuntu 22.04 dahil), gerçek V4L2 kamera yayını ve OpenH264 ile H.264 kodlama.
+- [Yeni] Linux'ta ekran paylaşımı: Wayland'da sistem ekran seçicisi (xdg-desktop-portal + PipeWire), X11'de doğrudan yakalama; ekran sesi de yayınlanıyor.
+- [Düzeltme] Ekran paylaşımında karşı tarafın kendi sesini geri duyması (yankı) Linux'ta giderildi: ekran sesi artık odadaki konuşmaları yakalamıyor. Windows'ta yankısız yakalama desteklenmiyorsa bu durum kaydediliyor.
+- [Düzeltme] Oda medya motoru ev sahibine kilitleniyor: yerel motor ve klasik motor kullanan kişiler aynı odada artık birbirini duyabiliyor.
+- [Düzeltme] Yerel motorda NAT delinemediğinde bağlantı sinyalleşme tüneli üzerinden kuruluyor; kısıtlı ağlarda da ses ve görüntü geliyor.
+- [Yeni] Together'da aynı anda birden fazla etkinlik açılabiliyor; yayın ve etkinliklere açan kişinin kartındaki "Katıl" düğmesiyle katılınıyor.
+- [Yeni] Tam ekran yayın izlerken yanda odadaki herkesin fotoğrafını ve konuşanı gösteren katılımcı şeridi eklendi.
+- [Düzeltme] Linux'ta uzak video oynatılırken WebView'in çökmesi önlendi; H.264 çözücü eksikse açık bir uyarı gösteriliyor.
+- [Düzeltme] Linux'ta açılışta görünen WebKit bellek ayarı hatası ve ekran paylaşımında tekrarlanan OpenH264 uyarıları giderildi.
+- [Yeni] Linux paketleri: RPM yayına eklendi; deb/rpm/AppImage için GStreamer, PipeWire ve H.264 çözücü bağımlılıkları tanımlandı.
 
-[v0.1.0] - 2026-11-24 | Ilk Ekosistem Surumu
-- [Yeni] Web indirme portali (docs/index.html), docs/p-versions/ yapisi ve https://serhatgenc74.github.io/Sese-Gel adresinden otomatik guncelleme denetimi ve kurulum akisi eklendi.
-- [Yeni] localStorage uzerinde kalici profil adi, 160x160 sikistirilmis profil fotografi ve ses aygiti tercihleri eklendi.
-- [Yeni] P2P metin sohbeti ve 25 MB'a kadar gorsel/dosya aktarimi (RTCDataChannel) eklendi.
-- [Yeni] Ek sunucusuz MQTT-over-WSS canli aktif oda listesi ve seslisohbet:// derin baglanti ile tek tikla katılım eklendi.
+[v0.9.0] - 2026-11-29 | Salon Tasarımı, 3 Yeni Tema ve Yerel Motorda Kesintisiz Ses
+- [Tasarım] Kullanıcılardan gelen geri bildirimle Discord benzeri kalıcı sol panel ve nötr gri görünüm kaldırıldı; uygulama sıcak, kendine özgü "Salon" tasarımına geri döndü.
+- [Yeni] Tema seçimi eklendi: Ayarlar > Görünüm altından Kahvehane (sıcak kahve tonları), Logo Turkuazı (gece mavisi ve nane yeşili) ve Gece Mercanı (mor gece, mercan ve turkuaz) temaları arasında geçiş yapılabilir. Her temanın kendi yazı tipi uygulamaya gömülüdür, internet gerektirmez; seçilen tema profilde saklanır.
+- [Yeni] Salon ana ekranı yenilendi: "Kanallarım" ve "Canlı Odalar" artık kart ızgarası olarak gösteriliyor, kod ile katılma alanı ana ekranda ve bulunduğun oda "Buradasın" olarak işaretleniyor.
+- [Yeni] Üst çubuk ve profil menüsü eklendi: profil, ayarlar ve güncelleme bildirimi sağ üstteki avatar menüsünde toplandı.
+- [Yeni] Salondayken sesli bağlantı sürüyorsa altta yüzen mini arama şeridi gösteriliyor: oda adı, mikrofon ve ses kontrolü, odaya dönme ve ayrılma tek yerde.
+- [Tasarım] Oda ekranı yenilendi: üst çubukta "Salona dön", oda adı, şifreli bağlantı işareti, görüşme süresi ve her zaman görünen "Davet et" düğmesi; alt kontroller ses, paylaşım, oda ve ayrıl olarak gruplu bir kontrol adasında toplandı.
+- [Düzeltme] Yerel Rust ses motorunda karşı tarafın sesinin kısık, çıtırtılı veya kopuk gelmesi sorunu giderildi: oynatmaya kaynak başına jitter tamponu, kayıp paketler için Opus PLC/FEC kayıp gizleme, geç paket ayıklama ve tampon boşaldığında yumuşak sönümleme eklendi; gecikmenin şişmesi de engellendi.
+- [Performans] Belgeler güncellendi: README baştan yazıldı, eski TODO listesi kaldırıldı; tema altyapısı için yeni birim testleri eklendi.
+
+[v0.8.5] - 2026-11-28 | Yeni Arayüz: Kalıcı Sol Panel, Sade Lobi, Yenilenen Oda Ekranı ve Ayarlar
+- [Tasarım] Uygulama Discord benzeri nötr bir renk paletine geçirildi; neon parlamalar, gradyan arka planlar ve aşırı yuvarlak köşeler kaldırılarak daha sade ve okunaklı bir görünüm elde edildi.
+- [Yeni] Kalıcı sol panel eklendi: sabit kanallar, canlı odalar, aktif ses bağlantısı durumu ve kullanıcı şeridi artık her ekranda tek yerden erişilebilir.
+- [Yeni] Lobi sadeleştirildi: yeni karşılama ekranı, ayrı "Oda Oluştur" penceresi ve sabit kanal ekleme/düzenleme penceresi eklendi.
+- [Tasarım] Oda ekranı sadeleştirildi: yeni üst başlık, oda bilgi paneli, 6 kontrollü alt çubuk (mikrofon, ses, kamera, ekran paylaşımı, sohbet ve "Daha Fazla" menüsü) ile kontroller tek yerde toplandı.
+- [Yeni] Ayarlar penceresi baştan düzenlendi: Hesap, Ses, Kısayollar, Görünüm, Gelişmiş (TURN relay dahil) ve Hakkında sekmeleri eklendi; mikrofon testi ve ses tanılama ekranları yenilendi.
+- [Tasarım] Tüm butonlar, pencereler (modal), rozetler, açılır menüler, metin/seçim kutuları ve anahtarlar ortak bileşenlere taşındı; uygulama genelinde görünüm ve davranış tutarlı hale geldi.
+- [Yeni] Together bildirimleri "Etkinlik başlattı / Etkinlik sona erdi" olarak sadeleştirildi.
+- [Düzeltme] Yerel Rust motorunda Windows kamera kodlayıcı çağrısı yeni imzaya uyarlanarak kamera yayınının derlenmeme sorunu giderildi.
+- [Yeni] Yayın akışı yenilendi: kurulum dosyaları ve indirme sitesi artık herkese açık Sese-Gel deposundan yayınlanıyor; dosya adlarındaki boşluklar nedeniyle kırılan indirme linkleri düzeltildi ve sürüm notları otomatik olarak yayına ekleniyor.
+- [Yeni] yayinla.sh / yayinla.bat araçlarına tek adımda yayın (sürüm artır + commit + tag push) ve başarısız build sonrası aynı sürümü tekrar deneme seçenekleri eklendi; sürüm artırma artık kilit dosyalarını (package-lock.json, Cargo.lock) da güncelliyor.
+- [Performans] İç mimari temizlendi: dosya adlandırmaları özellik klasörlerine göre düzenlendi, sabit renkler tasarım tokenlarına çevrildi, pano/tam ekran ve global kısayol dinleyicileri uygulama katmanının arkasına alındı ve yeni birim testleri eklendi.
+
+[v0.8.2] - 2026-11-26 | YouTube Together Düzeltmesi, Codenames & Gartic Phone, 30/60 FPS Yayın ve Tepsi Kontrolleri
+- [Düzeltme] Together içindeki YouTube Birlikte İzle oynatıcısı Tauri masaüstü ortamında çalışacak şekilde düzeltildi (iframe doğrudan oluşturma, referrer policy, tauri.localhost origin filtreleme ve video seçilmeden boş oynatıcı açılmamasını sağlama).
+- [Yeni] Together oyun kütüphanesine Codenames ve Gartic Phone çok oyunculu oyunları eklendi.
+- [Yeni] Ekran ve pencere paylaşımı seçicisine 30 FPS ve 60 FPS kare hızı seçenekleri eklendi (varsayılan 30 FPS).
+- [Yeni] Yayında kalem özelliği açıkken yayıncının ekrandaki tüm çizimleri hızlıca temizleyebilmesi için özelleştirilebilir klavye kısayolu (varsayılan Ctrl+Shift+X) eklendi.
+- [Yeni] Uygulamaya tekil örnek (single-instance) desteği eklendi: uygulama zaten açıkken simgeye tekrar tıklandığında yeni pencere açmak yerine mevcut pencere öne getirilir.
+- [Yeni] Sistem tepsisi (sağ alt küçük ikon) sağ tık menüsüne canlı "Mikrofonu Kapat/Aç", "Sesi Kapat/Aç" ve "Odadan Ayrıl" hızlı kontrolleri eklendi.
+
+[v0.8.0] - 2026-11-26 | Canlı Yayın Çizimi (Click-Through Overlay), Together, Bellek Optimizasyonu ve Oturum Kurtarma
+- [Yeni] Ekran paylaşımı üzerinde canlı çizim (Screen Annotation) özelliği eklendi: her izleyiciye otomatik renk atanır, Lazer (4.5 sn sonra yumuşakça sönen) ve Kalıcı kalemle yayın üzerinde çizim yapılabilir; yayıncının paylaştığı ekran/pencerede kontrolünü kısıtlamayan (click-through, yakalamadan gizli) şeffaf masaüstü katmanı ve izleyici kalemi kilidi sunulur.
+- [Yeni] Together (Birlikte İzle & Web Etkinlikleri) eklendi: sesli oda içinde senkronize YouTube izleme, ortak video kuyruğu ve birlikte web sahnesi desteği geldi.
+- [Yeni] Kesintisiz Oturum Kurtarma, Host Migration ve Fallback iyileştirmeleri eklendi: ağ kesintisinde veya ev sahibi ayrıldığında otomatik yeniden bağlanma, ICE kurtarma, ev sahibi devri ve gelişmiş WebKitGTK ses fallback merkezi ile görüşmeler kesilmeden sürer.
+- [Performans] Bellek (RAM) optimizasyonu eklendi: pencere küçültüldüğünde veya sistem tepsisine alındığında arka plan bellek modu devreye girer; dinamik modül yükleme (code-splitting) ve zero-copy ekran yakalama tamponlarıyla bellek kullanımı düşürüldü.
+- [Düzeltme] Ekran paylaşımı açılınca oluşan çökme sorunu giderildi: Windows WASAPI PROPVARIANT bellek bozulması ve GDI tutamaç sızıntısı düzeltildi; Linux Wayland/PipeWire WebKitGTK için DMA-BUF çökme koruması ve tekil izin işleyici eklendi.
+
+[v0.7.3] - 2026-11-24 | Overlay Profil Fotoları, Yayın Çözünürlüğü, Masaüstü/Uygulama Sesi, Kanal Seçimi ve Linux CI
+- [Yeni] Ekran/pencere paylaşımına 480p / 720p HD / 1080p Full HD çözünürlük seçimi ile Windows WASAPI üzerinden yankısız Masaüstü Sesi ve Seçili Uygulama Sesi paylaşımı eklendi; izleyiciler için sahnede özel yayın ses kontrolü eklendi.
+- [Yeni] Oda kurarken bulunulan rehber kanalı (#genel vb.) doğrudan kart içinde görüntülenir ve anında değiştirilebilir; oda üst çubuğunda da aktif kanal rozeti gösterilir.
+- [Yeni] GitHub Actions ve docs indirme portalı Windows (NSIS/MSI/Portable) + Linux (AppImage/DEB) paketlerini tek yayın hattında sunacak şekilde güncellendi.
+- [Düzeltme] Windows Win32 UpdateLayeredWindow overlay üzerinde WebP/JPEG profil fotoğraflarının gerçek görsel olarak görünmesi sağlandı ve overlay başlığındaki oda kodu gizlendi.
+- [Düzeltme] İlk sesli görüşmeden çıkış/oda kurma kilitlenmeleri zaman aşımı korumalarıyla giderildi ve modern stüdyo arayüz sesleri eklendi.
+
+[v0.7.0] - 2026-11-24 | Node.js Bağımsız Dahili Rust Sunucu, Stüdyo Gürültü Engelleyici ve Tüm Uygulamada Yeni Obsidyen Tasarım
+- [Yeni] Node.js bağımlılığı tamamen kaldırıldı: Tauri içerisine gömülü saf Rust Socket.IO v4 / Engine.IO v4 WebSocket sinyalleşme sunucusu sayesinde tek tıkla oda kurulur.
+- [Yeni] Stüdyo kalitesinde Gürültü Engelleyici (Noise Suppression) eklendi: Kapalı, Standart ve Gelişmiş Stüdyo AI (Web Audio highpass + lowpass + kompresör + adaptif gürültü kapısı) modları arasında görüşme sırasında anlık geçiş.
+- [Tasarım] Obsidyen Stüdyo cam ve oval tasarım dili ana menü, profil kartı, sabit kanallar, canlı oda listesi, ayar modalları ve web indirme portalının tamamına yayıldı.
+- [Düzeltme] Web portalında sayfa yenilerken eski sürüme düşen anlık sürüm yanıp sönmesi giderildi; publish scripti HTML etiketini otomatik senkronlar ve semver düşmesini engeller.
+
+[v0.5.1] - 2026-11-24 | Sese Gel Markası, Kamera, Ekran Paylaşımı, Mesaj Düzenleme/Silme, Overlay ve Sürüm Klasörleme
+- [Yeni] Uygulama adı resmi olarak "Sese Gel" olarak güncellendi; masaüstü, sistem tepsisi ve web indirme portalı için özel stüdyo ikonu eklendi.
+- [Yeni] Sesli görüşme sırasında kamera açabilme ve karşı tarafların canlı görüntülerini kart içinde / odak sahnesinde izleyebilme özelliği eklendi.
+- [Yeni] Yüksek kaliteli ekran paylaşımı (getDisplayMedia) ve odaklı sahne görüntüleyici (yayın seçici + tam ekran) eklendi.
+- [Yeni] Sohbette gönderilen kendi mesajlarını satır içi düzenleme ("(düzenlendi)" etiketi) ve kalıcı olarak P2P silme ("Bu mesaj silindi") özelliği eklendi.
+- [Yeni] Discord tarzı açılıp kapanabilir sol üst overlay penceresi eklendi: aktif konuşmacıları şeffaf, üstte sabit ve tıklama geçirgen pencerede avatar + halka + susturma ikonlarıyla gösterir.
+- [Yeni] version.json ana index.html yanına taşındı ve her sürüm paketi docs/p-versions/v<surum>/ alt klasöründe düzenlendi.
+- [Tasarım] Katılımcı ses kartları oval/yuvarlak stüdyo kapsülleri (oval capsule & halka tasarımı) olarak baştan tasarlandı.
+
+[v0.2.0] - 2026-11-24 | Yeni Sesli Oda Tasarımı, Dosya Onay Sistemi, RAM Optimizasyonu ve P1 Paketi
+- [Tasarım] Sesli sohbet sayfası stüdyo kalitesinde baştan tasarlandı: ferah sahne yerleşimi, canlı konuşma dalga halkaları, oturum sayacı, modern cam alt kontrol çubuğu ve tam yükseklik sohbet çekmecesi.
+- [Yeni] P2P dosya aktarımında karşı taraf için Kabul Et / Reddet onay mekanizması eklendi; alıcı onaylamadan dosya parçacıkları gönderilmez.
+- [Yeni] Dosya gönderildiğinde, alındığında veya indirildiğinde ekranda animasyonlu görsel bildirim (feedback toast) ve "İndirildi" durumu gösterilir.
+- [Yeni] Araçlar arasına yayinla.bat eklendi: alınan build paketlerini tek tıkla docs/p-versions/ klasörüne taşır, eski paketleri temizler ve versiyonu/yama notlarını günceller.
+- [Performans] Dosya gönderiminde 25 MB'lık tam bellek kopyalama yerine 16 KB akışlı parça okuma (file.slice), pencere gizliyken WebRTC/VAD yoklamalarını durdurma, boş Web Audio bağlamlarını uyutma, oda içi MQTT rehberini durdurma ve mesaj geçmişini 150 ile sınırlama ile RAM kullanımı düşürüldü.
+- [Yeni] Oda içinden sohbeti kesmeden Ana Menü'ye dönme (alt mini arama çubuğu) ve kapat (X) tuşunda sağ alt sistem tepsisine küçültme eklendi.
+- [Yeni] Ev sahibi odadan tek başına ayrılıp aynı odaya geri katılabilir; Iroh sabit kimlik tohumu ile kalıcı Sabit Kanallar oluşturulabilir.
+- [Yeni] Sesli odalar için şifre koruması, canlı şifre değiştirme, katılımı açıp kapama ve Web Audio arayüz/oda giriş ses efektleri eklendi.
+- [Düzeltme] Oda kilitlendiğinde oda sahibinin seslerinin kesilmesi hatası ve Linux WebKitGTK mikrofon/oynatma ses sorunları giderildi; TCP_NODELAY ve Opus SDP gecikme (ms) optimizasyonları yapıldı.
+
+[v0.1.0] - 2026-11-24 | İlk Ekosistem Sürümü
+- [Yeni] Web indirme portalı (docs/index.html), docs/p-versions/ yapısı ve https://serhatgenc74.github.io/Sese-Gel adresinden otomatik güncelleme denetimi ve kurulum akışı eklendi.
+- [Yeni] localStorage üzerinde kalıcı profil adı, 160x160 sıkıştırılmış profil fotoğrafı ve ses aygıtı tercihleri eklendi.
+- [Yeni] P2P metin sohbeti ve 25 MB'a kadar görsel/dosya aktarımı (RTCDataChannel) eklendi.
+- [Yeni] Ek sunucusuz MQTT-over-WSS canlı aktif oda listesi ve seslisohbet:// derin bağlantı ile tek tıkla katılım eklendi.
