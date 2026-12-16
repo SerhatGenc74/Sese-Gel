@@ -1,520 +1,555 @@
 {
-  "version": "0.13.0",
-  "publishedAt": "2026-12-14T21:58:14.616Z",
-  "notes": "Bas-Konus, Odadan Cikarma ve Daha Guvenli Odalar\n• [Yeni] Bas-konus: Ayarlar > Ses ve goruntu bolumunden acilir. Windows'ta bas-konus, mikrofon ve sagirlastirma kisayollari odadayken oyunda da calisir; Linux'ta yalnizca pencere ondeyken calisir.\n• [Yeni] Ses esigi: sectigin seviyeden kisik sesler gonderilmez. Varsayilan kapali; yalnizca yeni motorda calisir.\n• [Yeni] Oda sahibi bir katilimciyi odadan cikarabilir ve odayi yeni girislere kapatabilir.\n• [Yeni] Sohbete bakmiyorken mesaj gelince kisa ses calar. Masaustu bildirimi Ayarlar > Gorunum bolumunden acilir.\n• [Yeni] Sohbette linkler tiklanabilir; Shift+Enter ile yeni satira gecilir.\n• [Yeni] Genel ses seviyesi ayarlara eklendi ve uygulama kapansa da hatirlanir.\n• [Yeni] Odadayken davet linki acilirsa oda degistirmeden once sorulur.\n• [Yeni] Sorun bildirmek icin Ayarlar > Hakkinda bolumunden kayit klasoru acilabilir ve tani bilgisi kopyalanabilir. Hicbir sey kendiliginden gonderilmez.\n• [Duzeltme] Yeni motorda gorusme sirasinda kulaklik veya mikrofon cikarilinca ses sistem varsayilanina gecer, aygit geri takilinca ona doner.\n• [Duzeltme] Sifreli veya kilitli odaya kabul edilmeyen kisilerin odadakilerle baglanti kurabilmesi engellendi. Korumanin calismasi icin oda sahibinin guncellemesi gerekir.\n• [Duzeltme] Dosya gonderiminde iptal edilen veya yarim kalan aktarimlar iki tarafta da sonlanir.\n• [Duzeltme] Canli oda listesi baglanti kopunca kendini yeniler.\n• [Iyilestirme] Guncellemeler artik imzali: bundan sonraki surumlerde imzasiz dosya kurulmaz. Guncelleme 6 saatte bir denetlenir ve gorusme sirasinda kendiliginden kurulmaz.\n• [Onemli] Oda kodlari artik 8 haneli (SG-XXXX-XXXX). Eski surumler bu kodla odaya giremez; arkadaslarinin da guncellemesi gerekir. Sabit kanallarin kodu bir kez degisir, yeni kodu yeniden paylasman gerekir.\n• [Onemli] Odalar artik yalnizca sen secersen canli oda listesinde gorunur. Onceden acik olan tercih bir kez kapatildi.",
+  "version": "0.14.0",
+  "publishedAt": "2026-12-16T21:11:05.925Z",
+  "notes": "Yeni Maskot, Açılış Animasyonu ve Ortak Google Gezintisi\n• [Yeni] Google Gezintisi: odadakilerle aynı tarayıcıda birlikte gezebilirsin. Windows uygulamasından başlatılır, herkes katılabilir; kontrolü yalnızca kendinde tutabilir veya herkese açabilirsin.\n• [Yeni] Fotoğrafı olmayanlar odada maskotla görünür: konuşunca ağzı dalgalanır, mikrofonu kapalıyken düz durur, kulaklığı kapalıyken gözlerini yumar.\n• [Yeni] Üç yeni tema: Zeytinlik, Gül Kurusu ve Safran Gecesi. Ayarlar > Görünüm bölümünden seçilir.\n• [Tasarım] Uygulama yeni bir animasyonla açılır. Beklemek istemezsen tıkla ya da bir tuşa bas.\n• [Tasarım] Logo, uygulama simgesi ve tema renkleri yenilendi. İlk kurulumda Logo Turkuazı teması gelir.\n• [Tasarım] İndirme sitesi yenilendi; yama notları artık sürüm sürüm açılıyor.\n• [Düzeltme] Görüşme süresi, pencere arka planda kalınca geri kalmıyor.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
     {
-      "version": "0.13.0",
-      "date": "2026-12-15",
-      "title": "Bas-Konus, Odadan Cikarma ve Daha Guvenli Odalar",
+      "version": "0.14.0",
+      "date": "2026-12-16",
+      "title": "Yeni Maskot, Açılış Animasyonu ve Ortak Google Gezintisi",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Bas-konus: Ayarlar > Ses ve goruntu bolumunden acilir. Windows'ta bas-konus, mikrofon ve sagirlastirma kisayollari odadayken oyunda da calisir; Linux'ta yalnizca pencere ondeyken calisir."
+          "text": "Google Gezintisi: odadakilerle aynı tarayıcıda birlikte gezebilirsin. Windows uygulamasından başlatılır, herkes katılabilir; kontrolü yalnızca kendinde tutabilir veya herkese açabilirsin."
         },
         {
           "tag": "Yeni",
-          "text": "Ses esigi: sectigin seviyeden kisik sesler gonderilmez. Varsayilan kapali; yalnizca yeni motorda calisir."
+          "text": "Fotoğrafı olmayanlar odada maskotla görünür: konuşunca ağzı dalgalanır, mikrofonu kapalıyken düz durur, kulaklığı kapalıyken gözlerini yumar."
         },
         {
           "tag": "Yeni",
-          "text": "Oda sahibi bir katilimciyi odadan cikarabilir ve odayi yeni girislere kapatabilir."
+          "text": "Üç yeni tema: Zeytinlik, Gül Kurusu ve Safran Gecesi. Ayarlar > Görünüm bölümünden seçilir."
+        },
+        {
+          "tag": "Tasarım",
+          "text": "Uygulama yeni bir animasyonla açılır. Beklemek istemezsen tıkla ya da bir tuşa bas."
+        },
+        {
+          "tag": "Tasarım",
+          "text": "Logo, uygulama simgesi ve tema renkleri yenilendi. İlk kurulumda Logo Turkuazı teması gelir."
+        },
+        {
+          "tag": "Tasarım",
+          "text": "İndirme sitesi yenilendi; yama notları artık sürüm sürüm açılıyor."
+        },
+        {
+          "tag": "Düzeltme",
+          "text": "Görüşme süresi, pencere arka planda kalınca geri kalmıyor."
+        }
+      ]
+    },
+    {
+      "version": "0.13.0",
+      "date": "2026-12-15",
+      "title": "Bas-Konuş, Odadan Çıkarma ve Daha Güvenli Odalar",
+      "items": [
+        {
+          "tag": "Yeni",
+          "text": "Bas-konuş: Ayarlar > Ses ve görüntü bölümünden açılır. Windows'ta bas-konuş, mikrofon ve sağırlaştırma kısayolları odadayken oyunda da çalışır; Linux'ta yalnızca pencere öndeyken çalışır."
         },
         {
           "tag": "Yeni",
-          "text": "Sohbete bakmiyorken mesaj gelince kisa ses calar. Masaustu bildirimi Ayarlar > Gorunum bolumunden acilir."
+          "text": "Ses eşiği: seçtiğin seviyeden kısık sesler gönderilmez. Varsayılan kapalı; yalnızca yeni motorda çalışır."
         },
         {
           "tag": "Yeni",
-          "text": "Sohbette linkler tiklanabilir; Shift+Enter ile yeni satira gecilir."
+          "text": "Oda sahibi bir katılımcıyı odadan çıkarabilir ve odayı yeni girişlere kapatabilir."
         },
         {
           "tag": "Yeni",
-          "text": "Genel ses seviyesi ayarlara eklendi ve uygulama kapansa da hatirlanir."
+          "text": "Sohbete bakmıyorken mesaj gelince kısa ses çalar. Masaüstü bildirimi Ayarlar > Görünüm bölümünden açılır."
         },
         {
           "tag": "Yeni",
-          "text": "Odadayken davet linki acilirsa oda degistirmeden once sorulur."
+          "text": "Sohbette linkler tıklanabilir; Shift+Enter ile yeni satıra geçilir."
         },
         {
           "tag": "Yeni",
-          "text": "Sorun bildirmek icin Ayarlar > Hakkinda bolumunden kayit klasoru acilabilir ve tani bilgisi kopyalanabilir. Hicbir sey kendiliginden gonderilmez."
+          "text": "Genel ses seviyesi ayarlara eklendi ve uygulama kapansa da hatırlanır."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Yeni motorda gorusme sirasinda kulaklik veya mikrofon cikarilinca ses sistem varsayilanina gecer, aygit geri takilinca ona doner."
+          "tag": "Yeni",
+          "text": "Odadayken davet linki açılırsa oda değiştirmeden önce sorulur."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Sifreli veya kilitli odaya kabul edilmeyen kisilerin odadakilerle baglanti kurabilmesi engellendi. Korumanin calismasi icin oda sahibinin guncellemesi gerekir."
+          "tag": "Yeni",
+          "text": "Sorun bildirmek için Ayarlar > Hakkında bölümünden kayıt klasörü açılabilir ve tanı bilgisi kopyalanabilir. Hiçbir şey kendiliğinden gönderilmez."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Dosya gonderiminde iptal edilen veya yarim kalan aktarimlar iki tarafta da sonlanir."
+          "tag": "Düzeltme",
+          "text": "Yeni motorda görüşme sırasında kulaklık veya mikrofon çıkarılınca ses sistem varsayılanına geçer, aygıt geri takılınca ona döner."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Canli oda listesi baglanti kopunca kendini yeniler."
+          "tag": "Düzeltme",
+          "text": "Şifreli veya kilitli odaya kabul edilmeyen kişilerin odadakilerle bağlantı kurabilmesi engellendi. Korumanın çalışması için oda sahibinin güncellemesi gerekir."
         },
         {
-          "tag": "Iyilestirme",
-          "text": "Guncellemeler artik imzali: bundan sonraki surumlerde imzasiz dosya kurulmaz. Guncelleme 6 saatte bir denetlenir ve gorusme sirasinda kendiliginden kurulmaz."
+          "tag": "Düzeltme",
+          "text": "Dosya gönderiminde iptal edilen veya yarım kalan aktarımlar iki tarafta da sonlanır."
         },
         {
-          "tag": "Onemli",
-          "text": "Oda kodlari artik 8 haneli (SG-XXXX-XXXX). Eski surumler bu kodla odaya giremez; arkadaslarinin da guncellemesi gerekir. Sabit kanallarin kodu bir kez degisir, yeni kodu yeniden paylasman gerekir."
+          "tag": "Düzeltme",
+          "text": "Canlı oda listesi bağlantı kopunca kendini yeniler."
         },
         {
-          "tag": "Onemli",
-          "text": "Odalar artik yalnizca sen secersen canli oda listesinde gorunur. Onceden acik olan tercih bir kez kapatildi."
+          "tag": "İyileştirme",
+          "text": "Güncellemeler artık imzalı: bundan sonraki sürümlerde imzasız dosya kurulmaz. Güncelleme 6 saatte bir denetlenir ve görüşme sırasında kendiliğinden kurulmaz."
+        },
+        {
+          "tag": "Önemli",
+          "text": "Oda kodları artık 8 haneli (SG-XXXX-XXXX). Eski sürümler bu kodla odaya giremez; arkadaşlarının da güncellemesi gerekir. Sabit kanalların kodu bir kez değişir, yeni kodu yeniden paylaşman gerekir."
+        },
+        {
+          "tag": "Önemli",
+          "text": "Odalar artık yalnızca sen seçersen canlı oda listesinde görünür. Önceden açık olan tercih bir kez kapatıldı."
         }
       ]
     },
     {
       "version": "0.12.0",
       "date": "2026-12-14",
-      "title": "Yeni Motor Artik Varsayilan, Katilim Sesi ve Karsilama Ekrani",
+      "title": "Yeni Motor Artık Varsayılan, Katılım Sesi ve Karşılama Ekranı",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Yeni motor (yerel Rust) artik Windows'ta da varsayilan: guncelleyen herkes otomatik gecer. Sorun yasarsan Ayarlar > Gelismis > Ses ve goruntu motoru bolumunden \"Klasik (deneysel)\" secip odayi yeniden kurabilirsin. Odanin motorunu ev sahibi belirler."
+          "text": "Yeni motor (yerel Rust) artık Windows'ta da varsayılan: güncelleyen herkes otomatik geçer. Sorun yaşarsan Ayarlar > Gelişmiş > Ses ve görüntü motoru bölümünden \"Klasik (deneysel)\" seçip odayı yeniden kurabilirsin. Odanın motorunu ev sahibi belirler."
         },
         {
           "tag": "Yeni",
-          "text": "Odaya biri katildiginda odadaki herkeste giris sesi calar. Ses efektleri kapaliysa calmaz."
+          "text": "Odaya biri katıldığında odadaki herkeste giriş sesi çalar. Ses efektleri kapalıysa çalmaz."
         },
         {
           "tag": "Yeni",
-          "text": "Adini henuz girmemis kullanicilar acilista karsilama ekranini gorur; ad girip dogrudan Salona gecer."
+          "text": "Adını henüz girmemiş kullanıcılar açılışta karşılama ekranını görür; ad girip doğrudan Salona geçer."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Windows'ta davet linkini actigin tarayiciyi paylasirken oda konusmalarinin yayina karismasi ve izleyenin kendi sesini geri duymasi giderildi."
+          "tag": "Düzeltme",
+          "text": "Windows'ta davet linkini açtığın tarayıcıyı paylaşırken oda konuşmalarının yayına karışması ve izleyenin kendi sesini geri duyması giderildi."
         },
         {
-          "tag": "Iyilestirme",
-          "text": "Yeni motorda gorusme sirasinda dogrudan baglanti koparsa ses yaklasik 3 saniyede tunelden devam eder (onceden 20 saniyeyi asabiliyordu)."
+          "tag": "İyileştirme",
+          "text": "Yeni motorda görüşme sırasında doğrudan bağlantı koparsa ses yaklaşık 3 saniyede tünelden devam eder (önceden 20 saniyeyi aşabiliyordu)."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Yeni motorda biri ekran paylasirken odaya yeni biri girince yayinin izleyenlerde kapanabilmesi giderildi."
+          "tag": "Düzeltme",
+          "text": "Yeni motorda biri ekran paylaşırken odaya yeni biri girince yayının izleyenlerde kapanabilmesi giderildi."
         },
         {
-          "tag": "Iyilestirme",
-          "text": "Motor degisince secili mikrofon ve hoparlor korunur; ayni cihaz bulunamazsa sistem varsayilani kullanilir ve uyari cikar."
+          "tag": "İyileştirme",
+          "text": "Motor değişince seçili mikrofon ve hoparlör korunur; aynı cihaz bulunamazsa sistem varsayılanı kullanılır ve uyarı çıkar."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Yeni motorda dosya gonderilirken parcalarin sessizce atlanmasi ve tunelden gonderimde sesin kopmasi giderildi. Tunelden dosya gonderimi bu yuzden daha yavas olabilir."
+          "tag": "Düzeltme",
+          "text": "Yeni motorda dosya gönderilirken parçaların sessizce atlanması ve tünelden gönderimde sesin kopması giderildi. Tünelden dosya gönderimi bu yüzden daha yavaş olabilir."
         },
         {
-          "tag": "Onemli",
-          "text": "v0.10.0 oncesi surumler yeni motorla kurulan odalara giremez; guncelleme mesaji gorur."
+          "tag": "Önemli",
+          "text": "v0.10.0 öncesi sürümler yeni motorla kurulan odalara giremez; güncelleme mesajı görür."
         }
       ]
     },
     {
       "version": "0.11.0",
       "date": "2026-12-14",
-      "title": "Yenilenen Gurultu Engelleme, Yanki Engelleme ve Daha Akici Tunel Baglantisi",
+      "title": "Yenilenen Gürültü Engelleme, Yankı Engelleme ve Daha Akıcı Tünel Bağlantısı",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Yerel motorda yanki engelleme: hoparlor kullaniyorsan arkadaslarin kendi sesini geri duymaz. Varsayilan kapali; Ayarlar > Ses ve goruntu bolumunden acilir."
+          "text": "Yerel motorda yankı engelleme: hoparlör kullanıyorsan arkadaşların kendi sesini geri duymaz. Varsayılan kapalı; Ayarlar > Ses ve görüntü bölümünden açılır."
         },
         {
           "tag": "Yeni",
-          "text": "Yerel motorda otomatik ses seviyesi: kisik mikrofonun sesini yukseltir. Varsayilan kapali; ayni bolumden acilir."
+          "text": "Yerel motorda otomatik ses seviyesi: kısık mikrofonun sesini yükseltir. Varsayılan kapalı; aynı bölümden açılır."
         },
         {
-          "tag": "Iyilestirme",
-          "text": "Yerel motorda Normal ve Guclu gurultu engelleme yenilendi: Normal mod sesi daha dogal birakir; Guclu mod, konusma yokken klavye ve fare sesini kisar."
+          "tag": "İyileştirme",
+          "text": "Yerel motorda Normal ve Güçlü gürültü engelleme yenilendi: Normal mod sesi daha doğal bırakır; Güçlü mod, konuşma yokken klavye ve fare sesini kısar."
         },
         {
-          "tag": "Iyilestirme",
-          "text": "Dogrudan baglanti kurulamayip tunel kullanildiginda ses oncelikli: tunelden izleyen biri varken ekran paylasimi 1,5 Mbps, kamera 800 kbps ile sinirlanir. Bu sirada goruntu butun izleyiciler icin daha dusuk kalitede olabilir."
+          "tag": "İyileştirme",
+          "text": "Doğrudan bağlantı kurulamayıp tünel kullanıldığında ses öncelikli: tünelden izleyen biri varken ekran paylaşımı 1,5 Mbps, kamera 800 kbps ile sınırlanır. Bu sırada görüntü bütün izleyiciler için daha düşük kalitede olabilir."
         },
         {
-          "tag": "Iyilestirme",
-          "text": "Yerel motorda kamera kalitesi artik internet hizina gore kendiliginden ayarlaniyor."
+          "tag": "İyileştirme",
+          "text": "Yerel motorda kamera kalitesi artık internet hızına göre kendiliğinden ayarlanıyor."
         },
         {
           "tag": "Yeni",
-          "text": "Yerel motorda tunel uzerinden bagli katilimcinin kartinda \"Tunel Yedegi\" yaziyor."
+          "text": "Yerel motorda tünel üzerinden bağlı katılımcının kartında \"Tünel Yedeği\" yazıyor."
         }
       ]
     },
     {
       "version": "0.10.1",
       "date": "2026-12-05",
-      "title": "Yayin Sesi Yalnizca Izleyene, Ekran Sesinde Kesin Yanki Korumasi ve Daha Dogal Mikrofon",
+      "title": "Yayın Sesi Yalnızca İzleyene, Ekran Sesinde Kesin Yankı Koruması ve Daha Doğal Mikrofon",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Yayin sesi artik yalnizca yayini izleyen kisiye caliyor: bir ekran paylasiminin sesini duymak icin yayincinin kartindaki \"Katil\" dugmesiyle yayini acmak gerekiyor. Together etkinligindeyken yayin sesi calmiyor. Kural hem klasik hem yerel Rust motorunda gecerli."
+          "text": "Yayın sesi artık yalnızca yayını izleyen kişiye çalıyor: bir ekran paylaşımının sesini duymak için yayıncının kartındaki \"Katıl\" düğmesiyle yayını açmak gerekiyor. Together etkinliğindeyken yayın sesi çalmıyor. Kural hem klasik hem yerel Rust motorunda geçerli."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) tamamen engellendi: yankisiz ekran sesi kurulamazsa (eski Windows surumleri veya Linux'ta uygulama bazli yakalama hatasi) artik tum sistem sesine dusulmuyor; yayin sessiz basliyor ve kullanici uyariliyor."
+          "tag": "Düzeltme",
+          "text": "Ekran paylaşımında karşı tarafın kendi sesini geri duyması (yankı) tamamen engellendi: yankısız ekran sesi kurulamazsa (eski Windows sürümleri veya Linux'ta uygulama bazlı yakalama hatası) artık tüm sistem sesine düşülmüyor; yayın sessiz başlıyor ve kullanıcı uyarılıyor."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Yerel motorda Standart gurultu engelleme modunda sesin kesik ve kisik gelmesi giderildi: gurultu kapisi artik kisik konusmalari bastirmiyor, heceler arasindaki kisa duraklamalarda (300 ms'ye kadar) acik kaliyor, hece basi ve sonu kirpilmiyor; uzun sessizlikte arka plan gurultusu yine bastiriliyor."
+          "tag": "Düzeltme",
+          "text": "Yerel motorda Standart gürültü engelleme modunda sesin kesik ve kısık gelmesi giderildi: gürültü kapısı artık kısık konuşmaları bastırmıyor, heceler arasındaki kısa duraklamalarda (300 ms'ye kadar) açık kalıyor, hece başı ve sonu kırpılmıyor; uzun sessizlikte arka plan gürültüsü yine bastırılıyor."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Ayarlar > Hesap'ta kullanici adi alani tamamen silinmek istendiginde eski adin geri yazilmasi sorunu giderildi; bos ad kaydedilmiyor, alandan cikinca onceki ada donuluyor."
+          "tag": "Düzeltme",
+          "text": "Ayarlar > Hesap'ta kullanıcı adı alanı tamamen silinmek istendiğinde eski adın geri yazılması sorunu giderildi; boş ad kaydedilmiyor, alandan çıkınca önceki ada dönülüyor."
         },
         {
           "tag": "Performans",
-          "text": "Izlenmeyen yayinlarin ses paketleri yerel motorda cozulmeden atiliyor; gereksiz islemci kullanimi azaltildi. Yeni birim testleri eklendi."
+          "text": "İzlenmeyen yayınların ses paketleri yerel motorda çözülmeden atılıyor; gereksiz işlemci kullanımı azaltıldı. Yeni birim testleri eklendi."
         }
       ]
     },
     {
       "version": "0.10.0",
       "date": "2026-12-01",
-      "title": "Linux'ta Yerel Kamera, Ekran Paylasimi ve Yankisiz Ekran Sesi, Coklu Together",
+      "title": "Linux'ta Yerel Kamera, Ekran Paylaşımı ve Yankısız Ekran Sesi, Çoklu Together",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Linux'ta varsayilan medya motoru artik yerel Rust motoru: PulseAudio/PipeWire ses (saf PulseAudio'lu Ubuntu 22.04 dahil), gercek V4L2 kamera yayini ve OpenH264 ile H.264 kodlama."
+          "text": "Linux'ta varsayılan medya motoru artık yerel Rust motoru: PulseAudio/PipeWire ses (saf PulseAudio'lu Ubuntu 22.04 dahil), gerçek V4L2 kamera yayını ve OpenH264 ile H.264 kodlama."
         },
         {
           "tag": "Yeni",
-          "text": "Linux'ta ekran paylasimi: Wayland'da sistem ekran secicisi (xdg-desktop-portal + PipeWire), X11'de dogrudan yakalama; ekran sesi de yayinlaniyor."
+          "text": "Linux'ta ekran paylaşımı: Wayland'da sistem ekran seçicisi (xdg-desktop-portal + PipeWire), X11'de doğrudan yakalama; ekran sesi de yayınlanıyor."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Ekran paylasiminda karsi tarafin kendi sesini geri duymasi (yanki) Linux'ta giderildi: ekran sesi artik odadaki konusmalari yakalamiyor. Windows'ta yankisiz yakalama desteklenmiyorsa bu durum kaydediliyor."
+          "tag": "Düzeltme",
+          "text": "Ekran paylaşımında karşı tarafın kendi sesini geri duyması (yankı) Linux'ta giderildi: ekran sesi artık odadaki konuşmaları yakalamıyor. Windows'ta yankısız yakalama desteklenmiyorsa bu durum kaydediliyor."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Oda medya motoru ev sahibine kilitleniyor: yerel motor ve klasik motor kullanan kisiler ayni odada artik birbirini duyabiliyor."
+          "tag": "Düzeltme",
+          "text": "Oda medya motoru ev sahibine kilitleniyor: yerel motor ve klasik motor kullanan kişiler aynı odada artık birbirini duyabiliyor."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Yerel motorda NAT delinemediginde baglanti sinyallesme tuneli uzerinden kuruluyor; kisitli aglarda da ses ve goruntu geliyor."
-        },
-        {
-          "tag": "Yeni",
-          "text": "Together'da ayni anda birden fazla etkinlik acilabiliyor; yayin ve etkinliklere acan kisinin kartindaki \"Katil\" dugmesiyle katiliniyor."
+          "tag": "Düzeltme",
+          "text": "Yerel motorda NAT delinemediğinde bağlantı sinyalleşme tüneli üzerinden kuruluyor; kısıtlı ağlarda da ses ve görüntü geliyor."
         },
         {
           "tag": "Yeni",
-          "text": "Tam ekran yayin izlerken yanda odadaki herkesin fotografini ve konusani gosteren katilimci seridi eklendi."
-        },
-        {
-          "tag": "Duzeltme",
-          "text": "Linux'ta uzak video oynatilirken WebView'in cokmesi onlendi; H.264 cozucu eksikse acik bir uyari gosteriliyor."
-        },
-        {
-          "tag": "Duzeltme",
-          "text": "Linux'ta acilista gorunen WebKit bellek ayari hatasi ve ekran paylasiminda tekrarlanan OpenH264 uyarilari giderildi."
+          "text": "Together'da aynı anda birden fazla etkinlik açılabiliyor; yayın ve etkinliklere açan kişinin kartındaki \"Katıl\" düğmesiyle katılınıyor."
         },
         {
           "tag": "Yeni",
-          "text": "Linux paketleri: RPM yayina eklendi; deb/rpm/AppImage icin GStreamer, PipeWire ve H.264 cozucu bagimliliklari tanimlandi."
+          "text": "Tam ekran yayın izlerken yanda odadaki herkesin fotoğrafını ve konuşanı gösteren katılımcı şeridi eklendi."
+        },
+        {
+          "tag": "Düzeltme",
+          "text": "Linux'ta uzak video oynatılırken WebView'in çökmesi önlendi; H.264 çözücü eksikse açık bir uyarı gösteriliyor."
+        },
+        {
+          "tag": "Düzeltme",
+          "text": "Linux'ta açılışta görünen WebKit bellek ayarı hatası ve ekran paylaşımında tekrarlanan OpenH264 uyarıları giderildi."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Linux paketleri: RPM yayına eklendi; deb/rpm/AppImage için GStreamer, PipeWire ve H.264 çözücü bağımlılıkları tanımlandı."
         }
       ]
     },
     {
       "version": "0.9.0",
       "date": "2026-11-29",
-      "title": "Salon Tasarimi, 3 Yeni Tema ve Yerel Motorda Kesintisiz Ses",
+      "title": "Salon Tasarımı, 3 Yeni Tema ve Yerel Motorda Kesintisiz Ses",
       "items": [
         {
-          "tag": "Tasarim",
-          "text": "Kullanicilardan gelen geri bildirimle Discord benzeri kalici sol panel ve notr gri gorunum kaldirildi; uygulama sicak, kendine ozgu \"Salon\" tasarimina geri dondu."
+          "tag": "Tasarım",
+          "text": "Kullanıcılardan gelen geri bildirimle Discord benzeri kalıcı sol panel ve nötr gri görünüm kaldırıldı; uygulama sıcak, kendine özgü \"Salon\" tasarımına geri döndü."
         },
         {
           "tag": "Yeni",
-          "text": "Tema secimi eklendi: Ayarlar > Gorunum altindan Kahvehane (sicak kahve tonlari), Logo Turkuazi (gece mavisi ve nane yesili) ve Gece Mercani (mor gece, mercan ve turkuaz) temalari arasinda gecis yapilabilir. Her temanin kendi yazi tipi uygulamaya gomuludur, internet gerektirmez; secilen tema profilde saklanir."
+          "text": "Tema seçimi eklendi: Ayarlar > Görünüm altından Kahvehane (sıcak kahve tonları), Logo Turkuazı (gece mavisi ve nane yeşili) ve Gece Mercanı (mor gece, mercan ve turkuaz) temaları arasında geçiş yapılabilir. Her temanın kendi yazı tipi uygulamaya gömülüdür, internet gerektirmez; seçilen tema profilde saklanır."
         },
         {
           "tag": "Yeni",
-          "text": "Salon ana ekrani yenilendi: \"Kanallarim\" ve \"Canli Odalar\" artik kart izgarasi olarak gosteriliyor, kod ile katilma alani ana ekranda ve bulundugun oda \"Buradasin\" olarak isaretleniyor."
+          "text": "Salon ana ekranı yenilendi: \"Kanallarım\" ve \"Canlı Odalar\" artık kart ızgarası olarak gösteriliyor, kod ile katılma alanı ana ekranda ve bulunduğun oda \"Buradasın\" olarak işaretleniyor."
         },
         {
           "tag": "Yeni",
-          "text": "Ust cubuk ve profil menusu eklendi: profil, ayarlar ve guncelleme bildirimi sag ustteki avatar menusunde toplandi."
+          "text": "Üst çubuk ve profil menüsü eklendi: profil, ayarlar ve güncelleme bildirimi sağ üstteki avatar menüsünde toplandı."
         },
         {
           "tag": "Yeni",
-          "text": "Salondayken sesli baglanti suruyorsa altta yuzen mini arama seridi gosteriliyor: oda adi, mikrofon ve ses kontrolu, odaya donme ve ayrilma tek yerde."
+          "text": "Salondayken sesli bağlantı sürüyorsa altta yüzen mini arama şeridi gösteriliyor: oda adı, mikrofon ve ses kontrolü, odaya dönme ve ayrılma tek yerde."
         },
         {
-          "tag": "Tasarim",
-          "text": "Oda ekrani yenilendi: ust cubukta \"Salona don\", oda adi, sifreli baglanti isareti, gorusme suresi ve her zaman gorunen \"Davet et\" dugmesi; alt kontroller ses, paylasim, oda ve ayril olarak gruplu bir kontrol adasinda toplandi."
+          "tag": "Tasarım",
+          "text": "Oda ekranı yenilendi: üst çubukta \"Salona dön\", oda adı, şifreli bağlantı işareti, görüşme süresi ve her zaman görünen \"Davet et\" düğmesi; alt kontroller ses, paylaşım, oda ve ayrıl olarak gruplu bir kontrol adasında toplandı."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Yerel Rust ses motorunda karsi tarafin sesinin kisik, citirtili veya kopuk gelmesi sorunu giderildi: oynatmaya kaynak basina jitter tamponu, kayip paketler icin Opus PLC/FEC kayip gizleme, gec paket ayiklama ve tampon bosaldiginda yumusak sonumleme eklendi; gecikmenin sismesi de engellendi."
+          "tag": "Düzeltme",
+          "text": "Yerel Rust ses motorunda karşı tarafın sesinin kısık, çıtırtılı veya kopuk gelmesi sorunu giderildi: oynatmaya kaynak başına jitter tamponu, kayıp paketler için Opus PLC/FEC kayıp gizleme, geç paket ayıklama ve tampon boşaldığında yumuşak sönümleme eklendi; gecikmenin şişmesi de engellendi."
         },
         {
           "tag": "Performans",
-          "text": "Belgeler guncellendi: README bastan yazildi, eski TODO listesi kaldirildi; tema altyapisi icin yeni birim testleri eklendi."
+          "text": "Belgeler güncellendi: README baştan yazıldı, eski TODO listesi kaldırıldı; tema altyapısı için yeni birim testleri eklendi."
         }
       ]
     },
     {
       "version": "0.8.5",
       "date": "2026-11-28",
-      "title": "Yeni Arayuz: Kalici Sol Panel, Sade Lobi, Yenilenen Oda Ekrani ve Ayarlar",
+      "title": "Yeni Arayüz: Kalıcı Sol Panel, Sade Lobi, Yenilenen Oda Ekranı ve Ayarlar",
       "items": [
         {
-          "tag": "Tasarim",
-          "text": "Uygulama Discord benzeri notr bir renk paletine gecirildi; neon parlamalar, gradyan arka planlar ve asiri yuvarlak koseler kaldirilarak daha sade ve okunakli bir gorunum elde edildi."
+          "tag": "Tasarım",
+          "text": "Uygulama Discord benzeri nötr bir renk paletine geçirildi; neon parlamalar, gradyan arka planlar ve aşırı yuvarlak köşeler kaldırılarak daha sade ve okunaklı bir görünüm elde edildi."
         },
         {
           "tag": "Yeni",
-          "text": "Kalici sol panel eklendi: sabit kanallar, canli odalar, aktif ses baglantisi durumu ve kullanici seridi artik her ekranda tek yerden erisilebilir."
+          "text": "Kalıcı sol panel eklendi: sabit kanallar, canlı odalar, aktif ses bağlantısı durumu ve kullanıcı şeridi artık her ekranda tek yerden erişilebilir."
         },
         {
           "tag": "Yeni",
-          "text": "Lobi sadelestirildi: yeni karsilama ekrani, ayri \"Oda Olustur\" penceresi ve sabit kanal ekleme/duzenleme penceresi eklendi."
+          "text": "Lobi sadeleştirildi: yeni karşılama ekranı, ayrı \"Oda Oluştur\" penceresi ve sabit kanal ekleme/düzenleme penceresi eklendi."
         },
         {
-          "tag": "Tasarim",
-          "text": "Oda ekrani sadelestirildi: yeni ust baslik, oda bilgi paneli, 6 kontrollu alt cubuk (mikrofon, ses, kamera, ekran paylasimi, sohbet ve \"Daha Fazla\" menusu) ile kontroller tek yerde toplandi."
-        },
-        {
-          "tag": "Yeni",
-          "text": "Ayarlar penceresi bastan duzenlendi: Hesap, Ses, Kisayollar, Gorunum, Gelismis (TURN relay dahil) ve Hakkinda sekmeleri eklendi; mikrofon testi ve ses tanilama ekranlari yenilendi."
-        },
-        {
-          "tag": "Tasarim",
-          "text": "Tum butonlar, pencereler (modal), rozetler, acilir menuler, metin/secim kutulari ve anahtarlar ortak bilesenlere tasindi; uygulama genelinde gorunum ve davranis tutarli hale geldi."
+          "tag": "Tasarım",
+          "text": "Oda ekranı sadeleştirildi: yeni üst başlık, oda bilgi paneli, 6 kontrollü alt çubuk (mikrofon, ses, kamera, ekran paylaşımı, sohbet ve \"Daha Fazla\" menüsü) ile kontroller tek yerde toplandı."
         },
         {
           "tag": "Yeni",
-          "text": "Together bildirimleri \"Etkinlik baslatti / Etkinlik sona erdi\" olarak sadelestirildi."
+          "text": "Ayarlar penceresi baştan düzenlendi: Hesap, Ses, Kısayollar, Görünüm, Gelişmiş (TURN relay dahil) ve Hakkında sekmeleri eklendi; mikrofon testi ve ses tanılama ekranları yenilendi."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Yerel Rust motorunda Windows kamera kodlayici cagrisi yeni imzaya uyarlanarak kamera yayininin derlenmeme sorunu giderildi."
-        },
-        {
-          "tag": "Yeni",
-          "text": "Yayin akisi yenilendi: kurulum dosyalari ve indirme sitesi artik herkese acik Sese-Gel deposundan yayinlaniyor; dosya adlarindaki bosluklar nedeniyle kirilan indirme linkleri duzeltildi ve surum notlari otomatik olarak yayina ekleniyor."
+          "tag": "Tasarım",
+          "text": "Tüm butonlar, pencereler (modal), rozetler, açılır menüler, metin/seçim kutuları ve anahtarlar ortak bileşenlere taşındı; uygulama genelinde görünüm ve davranış tutarlı hale geldi."
         },
         {
           "tag": "Yeni",
-          "text": "yayinla.sh / yayinla.bat araclarina tek adimda yayin (surum artir + commit + tag push) ve basarisiz build sonrasi ayni surumu tekrar deneme secenekleri eklendi; surum artirma artik kilit dosyalarini (package-lock.json, Cargo.lock) da guncelliyor."
+          "text": "Together bildirimleri \"Etkinlik başlattı / Etkinlik sona erdi\" olarak sadeleştirildi."
+        },
+        {
+          "tag": "Düzeltme",
+          "text": "Yerel Rust motorunda Windows kamera kodlayıcı çağrısı yeni imzaya uyarlanarak kamera yayınının derlenmeme sorunu giderildi."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Yayın akışı yenilendi: kurulum dosyaları ve indirme sitesi artık herkese açık Sese-Gel deposundan yayınlanıyor; dosya adlarındaki boşluklar nedeniyle kırılan indirme linkleri düzeltildi ve sürüm notları otomatik olarak yayına ekleniyor."
+        },
+        {
+          "tag": "Yeni",
+          "text": "yayinla.sh / yayinla.bat araçlarına tek adımda yayın (sürüm artır + commit + tag push) ve başarısız build sonrası aynı sürümü tekrar deneme seçenekleri eklendi; sürüm artırma artık kilit dosyalarını (package-lock.json, Cargo.lock) da güncelliyor."
         },
         {
           "tag": "Performans",
-          "text": "Ic mimari temizlendi: dosya adlandirmalari ozellik klasorlerine gore duzenlendi, sabit renkler tasarim tokenlarina cevrildi, pano/tam ekran ve global kisayol dinleyicileri uygulama katmaninin arkasina alindi ve yeni birim testleri eklendi."
+          "text": "İç mimari temizlendi: dosya adlandırmaları özellik klasörlerine göre düzenlendi, sabit renkler tasarım tokenlarına çevrildi, pano/tam ekran ve global kısayol dinleyicileri uygulama katmanının arkasına alındı ve yeni birim testleri eklendi."
         }
       ]
     },
     {
       "version": "0.8.2",
       "date": "2026-11-26",
-      "title": "YouTube Together Duzeltmesi, Codenames & Gartic Phone, 30/60 FPS Yayin ve Tepsi Kontrolleri",
+      "title": "YouTube Together Düzeltmesi, Codenames & Gartic Phone, 30/60 FPS Yayın ve Tepsi Kontrolleri",
       "items": [
         {
-          "tag": "Duzeltme",
-          "text": "Together icindeki YouTube Birlikte Izle oynaticisi Tauri masaustu ortaminda calisacak sekilde duzeltildi (iframe dogrudan olusturma, referrer policy, tauri.localhost origin filtreleme ve video secilmeden bos oynatici acilmamasini saglama)."
+          "tag": "Düzeltme",
+          "text": "Together içindeki YouTube Birlikte İzle oynatıcısı Tauri masaüstü ortamında çalışacak şekilde düzeltildi (iframe doğrudan oluşturma, referrer policy, tauri.localhost origin filtreleme ve video seçilmeden boş oynatıcı açılmamasını sağlama)."
         },
         {
           "tag": "Yeni",
-          "text": "Together oyun kutuphanesine Codenames ve Gartic Phone cok oyunculu oyunlari eklendi."
+          "text": "Together oyun kütüphanesine Codenames ve Gartic Phone çok oyunculu oyunları eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Ekran ve pencere paylasimi secicisine 30 FPS ve 60 FPS kare hizi secenekleri eklendi (varsayilan 30 FPS)."
+          "text": "Ekran ve pencere paylaşımı seçicisine 30 FPS ve 60 FPS kare hızı seçenekleri eklendi (varsayılan 30 FPS)."
         },
         {
           "tag": "Yeni",
-          "text": "Yayinda kalem ozelligi acikken yayincinin ekrandaki tum cizimleri hizlica temizleyebilmesi icin ozellestirilebilir klavye kisayolu (varsayilan Ctrl+Shift+X) eklendi."
+          "text": "Yayında kalem özelliği açıkken yayıncının ekrandaki tüm çizimleri hızlıca temizleyebilmesi için özelleştirilebilir klavye kısayolu (varsayılan Ctrl+Shift+X) eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Uygulamaya tekil ornek (single-instance) destegi eklendi: uygulama zaten acikken simgeye tekrar tiklandiginda yeni pencere acmak yerine mevcut pencere one getirilir."
+          "text": "Uygulamaya tekil örnek (single-instance) desteği eklendi: uygulama zaten açıkken simgeye tekrar tıklandığında yeni pencere açmak yerine mevcut pencere öne getirilir."
         },
         {
           "tag": "Yeni",
-          "text": "Sistem tepsisi (sag alt kucuk ikon) sag tik menusune canli \"Mikrofonu Kapat/Ac\", \"Sesi Kapat/Ac\" ve \"Odadan Ayril\" hizli kontrolleri eklendi."
+          "text": "Sistem tepsisi (sağ alt küçük ikon) sağ tık menüsüne canlı \"Mikrofonu Kapat/Aç\", \"Sesi Kapat/Aç\" ve \"Odadan Ayrıl\" hızlı kontrolleri eklendi."
         }
       ]
     },
     {
       "version": "0.8.0",
       "date": "2026-11-26",
-      "title": "Canli Yayin Cizimi (Click-Through Overlay), Together, Bellek Optimizasyonu ve Oturum Kurtarma",
+      "title": "Canlı Yayın Çizimi (Click-Through Overlay), Together, Bellek Optimizasyonu ve Oturum Kurtarma",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Ekran paylasimi uzerinde canli cizim (Screen Annotation) ozelligi eklendi: her izleyiciye otomatik renk atanir, Lazer (4.5 sn sonra yumusakca sonen) ve Kalici kalemle yayin uzerinde cizim yapilabilir; yayincinin paylastigi ekran/pencerede kontrolunu kisitlamayan (click-through, yakalamadan gizli) seffaf masaustu katmani ve izleyici kalemi kilidi sunulur."
+          "text": "Ekran paylaşımı üzerinde canlı çizim (Screen Annotation) özelliği eklendi: her izleyiciye otomatik renk atanır, Lazer (4.5 sn sonra yumuşakça sönen) ve Kalıcı kalemle yayın üzerinde çizim yapılabilir; yayıncının paylaştığı ekran/pencerede kontrolünü kısıtlamayan (click-through, yakalamadan gizli) şeffaf masaüstü katmanı ve izleyici kalemi kilidi sunulur."
         },
         {
           "tag": "Yeni",
-          "text": "Together (Birlikte Izle & Web Etkinlikleri) eklendi: sesli oda icinde senkronize YouTube izleme, ortak video kuyrugu ve birlikte web sahnesi destegi geldi."
+          "text": "Together (Birlikte İzle & Web Etkinlikleri) eklendi: sesli oda içinde senkronize YouTube izleme, ortak video kuyruğu ve birlikte web sahnesi desteği geldi."
         },
         {
           "tag": "Yeni",
-          "text": "Kesintisiz Oturum Kurtarma, Host Migration ve Fallback iyilestirmeleri eklendi: ag kesintisinde veya ev sahibi ayrildiginda otomatik yeniden baglanma, ICE kurtarma, ev sahibi devri ve gelismis WebKitGTK ses fallback merkezi ile gorusmeler kesilmeden surer."
+          "text": "Kesintisiz Oturum Kurtarma, Host Migration ve Fallback iyileştirmeleri eklendi: ağ kesintisinde veya ev sahibi ayrıldığında otomatik yeniden bağlanma, ICE kurtarma, ev sahibi devri ve gelişmiş WebKitGTK ses fallback merkezi ile görüşmeler kesilmeden sürer."
         },
         {
           "tag": "Performans",
-          "text": "Bellek (RAM) optimizasyonu eklendi: pencere kucultuldugunde veya sistem tepsisine alindiginda arka plan bellek modu devreye girer; dinamik modul yukleme (code-splitting) ve zero-copy ekran yakalama tamponlariyla bellek kullanimi dusuruldu."
+          "text": "Bellek (RAM) optimizasyonu eklendi: pencere küçültüldüğünde veya sistem tepsisine alındığında arka plan bellek modu devreye girer; dinamik modül yükleme (code-splitting) ve zero-copy ekran yakalama tamponlarıyla bellek kullanımı düşürüldü."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Ekran paylasimi acilinca olusan cokme sorunu giderildi: Windows WASAPI PROPVARIANT bellek bozulmasi ve GDI tutamac sizintisi duzeltildi; Linux Wayland/PipeWire WebKitGTK icin DMA-BUF cokme korumasi ve tekil izin isleyici eklendi."
+          "tag": "Düzeltme",
+          "text": "Ekran paylaşımı açılınca oluşan çökme sorunu giderildi: Windows WASAPI PROPVARIANT bellek bozulması ve GDI tutamaç sızıntısı düzeltildi; Linux Wayland/PipeWire WebKitGTK için DMA-BUF çökme koruması ve tekil izin işleyici eklendi."
         }
       ]
     },
     {
       "version": "0.7.3",
       "date": "2026-11-24",
-      "title": "Overlay Profil Fotolari, Yayin Cozunurlugu, Masaustu/Uygulama Sesi, Kanal Secimi ve Linux CI",
+      "title": "Overlay Profil Fotoları, Yayın Çözünürlüğü, Masaüstü/Uygulama Sesi, Kanal Seçimi ve Linux CI",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Ekran/pencere paylasimina 480p / 720p HD / 1080p Full HD cozunurluk secimi ile Windows WASAPI uzerinden yankisiz Masaustu Sesi ve Secili Uygulama Sesi paylasimi eklendi; izleyiciler icin sahnede ozel yayin ses kontrolu eklendi."
+          "text": "Ekran/pencere paylaşımına 480p / 720p HD / 1080p Full HD çözünürlük seçimi ile Windows WASAPI üzerinden yankısız Masaüstü Sesi ve Seçili Uygulama Sesi paylaşımı eklendi; izleyiciler için sahnede özel yayın ses kontrolü eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Oda kurarken bulunulan rehber kanali (#genel vb.) dogrudan kart icinde goruntulenir ve aninda degistirilebilir; oda ust cubugunda da aktif kanal rozeti gosterilir."
+          "text": "Oda kurarken bulunulan rehber kanalı (#genel vb.) doğrudan kart içinde görüntülenir ve anında değiştirilebilir; oda üst çubuğunda da aktif kanal rozeti gösterilir."
         },
         {
           "tag": "Yeni",
-          "text": "GitHub Actions ve docs indirme portali Windows (NSIS/MSI/Portable) + Linux (AppImage/DEB) paketlerini tek yayin hattinda sunacak sekilde guncellendi."
+          "text": "GitHub Actions ve docs indirme portalı Windows (NSIS/MSI/Portable) + Linux (AppImage/DEB) paketlerini tek yayın hattında sunacak şekilde güncellendi."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Windows Win32 UpdateLayeredWindow overlay uzerinde WebP/JPEG profil fotograflarinin gercek gorsel olarak gorunmesi saglandi ve overlay basligindaki oda kodu gizlendi."
+          "tag": "Düzeltme",
+          "text": "Windows Win32 UpdateLayeredWindow overlay üzerinde WebP/JPEG profil fotoğraflarının gerçek görsel olarak görünmesi sağlandı ve overlay başlığındaki oda kodu gizlendi."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Ilk sesli gorusmeden cikis/oda kurma kilitlenmeleri zaman asimi korumalariyla giderildi ve modern studyo arayuz sesleri eklendi."
+          "tag": "Düzeltme",
+          "text": "İlk sesli görüşmeden çıkış/oda kurma kilitlenmeleri zaman aşımı korumalarıyla giderildi ve modern stüdyo arayüz sesleri eklendi."
         }
       ]
     },
     {
       "version": "0.7.0",
       "date": "2026-11-24",
-      "title": "Node.js Bagimsiz Dahili Rust Sunucu, Studyo Gurultu Engelleyici ve Tum Uygulamada Yeni Obsidyen Tasarim",
+      "title": "Node.js Bağımsız Dahili Rust Sunucu, Stüdyo Gürültü Engelleyici ve Tüm Uygulamada Yeni Obsidyen Tasarım",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Node.js bagimliligi tamamen kaldirildi: Tauri icerisine gomulu saf Rust Socket.IO v4 / Engine.IO v4 WebSocket sinyallesme sunucusu sayesinde tek tikla oda kurulur."
+          "text": "Node.js bağımlılığı tamamen kaldırıldı: Tauri içerisine gömülü saf Rust Socket.IO v4 / Engine.IO v4 WebSocket sinyalleşme sunucusu sayesinde tek tıkla oda kurulur."
         },
         {
           "tag": "Yeni",
-          "text": "Studyo kalitesinde Gurultu Engelleyici (Noise Suppression) eklendi: Kapali, Standart ve Gelismis Studyo AI (Web Audio highpass + lowpass + kompresor + adaptif gurultu kapisi) modlari arasinda gorusme sirasinda anlik gecis."
+          "text": "Stüdyo kalitesinde Gürültü Engelleyici (Noise Suppression) eklendi: Kapalı, Standart ve Gelişmiş Stüdyo AI (Web Audio highpass + lowpass + kompresör + adaptif gürültü kapısı) modları arasında görüşme sırasında anlık geçiş."
         },
         {
-          "tag": "Tasarim",
-          "text": "Obsidyen Studyo cam ve oval tasarim dili ana menu, profil karti, sabit kanallar, canli oda listesi, ayar modallari ve web indirme portalinin tamamina yayildi."
+          "tag": "Tasarım",
+          "text": "Obsidyen Stüdyo cam ve oval tasarım dili ana menü, profil kartı, sabit kanallar, canlı oda listesi, ayar modalları ve web indirme portalının tamamına yayıldı."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Web portalinda sayfa yenilerken eski surume dusen anlik surum yanip sonmesi giderildi; publish scripti HTML etiketini otomatik senkronlar ve semver dusmesini engeller."
+          "tag": "Düzeltme",
+          "text": "Web portalında sayfa yenilerken eski sürüme düşen anlık sürüm yanıp sönmesi giderildi; publish scripti HTML etiketini otomatik senkronlar ve semver düşmesini engeller."
         }
       ]
     },
     {
       "version": "0.5.1",
       "date": "2026-11-24",
-      "title": "Sese Gel Markasi, Kamera, Ekran Paylasimi, Mesaj Duzenleme/Silme, Overlay ve Surum Klasorleme",
+      "title": "Sese Gel Markası, Kamera, Ekran Paylaşımı, Mesaj Düzenleme/Silme, Overlay ve Sürüm Klasörleme",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Uygulama adi resmi olarak \"Sese Gel\" olarak guncellendi; masaustu, sistem tepsisi ve web indirme portali icin ozel studo ikonu eklendi."
+          "text": "Uygulama adı resmi olarak \"Sese Gel\" olarak güncellendi; masaüstü, sistem tepsisi ve web indirme portalı için özel stüdyo ikonu eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Sesli gorusme sirasinda kamera acabilme ve karsi taraflarin canli goruntulerini kart icinde / odak sahnesinde izleyebilme ozelligi eklendi."
+          "text": "Sesli görüşme sırasında kamera açabilme ve karşı tarafların canlı görüntülerini kart içinde / odak sahnesinde izleyebilme özelliği eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Yuksek kaliteli ekran paylasimi (getDisplayMedia) ve odakli sahne goruntuleyici (yayin secici + tam ekran) eklendi."
+          "text": "Yüksek kaliteli ekran paylaşımı (getDisplayMedia) ve odaklı sahne görüntüleyici (yayın seçici + tam ekran) eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Sohbette gonderilen kendi mesajlarini satir ici duzenleme (\"(duzenlendi)\" etiketi) ve kalici olarak P2P silme (\"Bu mesaj silindi\") ozelligi eklendi."
+          "text": "Sohbette gönderilen kendi mesajlarını satır içi düzenleme (\"(düzenlendi)\" etiketi) ve kalıcı olarak P2P silme (\"Bu mesaj silindi\") özelliği eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Discord tarzi acilip kapanabilir sol ust overlay penceresi eklendi: aktif konusmacilari seffaf, ustte sabit ve tiklama gecirgen pencerede avatar + halka + susturma ikonlariyla gosterir."
+          "text": "Discord tarzı açılıp kapanabilir sol üst overlay penceresi eklendi: aktif konuşmacıları şeffaf, üstte sabit ve tıklama geçirgen pencerede avatar + halka + susturma ikonlarıyla gösterir."
         },
         {
           "tag": "Yeni",
-          "text": "version.json ana index.html yanina tasindi ve her surum paketi docs/p-versions/v<surum>/ alt klasorunde duzenlendi."
+          "text": "version.json ana index.html yanına taşındı ve her sürüm paketi docs/p-versions/v<surum>/ alt klasöründe düzenlendi."
         },
         {
-          "tag": "Tasarim",
-          "text": "Katilimci ses kartlari oval/yuvarlak studyo kapsulleri (oval capsule & halka tasarimi) olarak bastan tasarlandi."
+          "tag": "Tasarım",
+          "text": "Katılımcı ses kartları oval/yuvarlak stüdyo kapsülleri (oval capsule & halka tasarımı) olarak baştan tasarlandı."
         }
       ]
     },
     {
       "version": "0.2.0",
       "date": "2026-11-24",
-      "title": "Yeni Sesli Oda Tasarimi, Dosya Onay Sistemi, RAM Optimizasyonu ve P1 Paketi",
+      "title": "Yeni Sesli Oda Tasarımı, Dosya Onay Sistemi, RAM Optimizasyonu ve P1 Paketi",
       "items": [
         {
-          "tag": "Tasarim",
-          "text": "Sesli sohbet sayfasi studyo kalitesinde bastan tasarlandi: ferah sahne yerlesimi, canli konusma dalga halkalari, oturum sayaci, modern cam alt kontrol cubugu ve tam yukseklik sohbet cekmecesi."
+          "tag": "Tasarım",
+          "text": "Sesli sohbet sayfası stüdyo kalitesinde baştan tasarlandı: ferah sahne yerleşimi, canlı konuşma dalga halkaları, oturum sayacı, modern cam alt kontrol çubuğu ve tam yükseklik sohbet çekmecesi."
         },
         {
           "tag": "Yeni",
-          "text": "P2P dosya aktariminda karsi taraf icin Kabul Et / Reddet onay mekanizmasi eklendi; alici onaylamadan dosya parcaciklari gonderilmez."
+          "text": "P2P dosya aktarımında karşı taraf için Kabul Et / Reddet onay mekanizması eklendi; alıcı onaylamadan dosya parçacıkları gönderilmez."
         },
         {
           "tag": "Yeni",
-          "text": "Dosya gonderildiginde, alindiginda veya indirildiginde ekranda animasyonlu gorsel bildirim (feedback toast) ve \"Indirildi\" durumu gosterilir."
+          "text": "Dosya gönderildiğinde, alındığında veya indirildiğinde ekranda animasyonlu görsel bildirim (feedback toast) ve \"İndirildi\" durumu gösterilir."
         },
         {
           "tag": "Yeni",
-          "text": "Araclar arasina yayinla.bat eklendi: alinan build paketlerini tek tikla docs/p-versions/ klasorune tasir, eski paketleri temizler ve versiyonu/yama notlarini gunceller."
+          "text": "Araçlar arasına yayinla.bat eklendi: alınan build paketlerini tek tıkla docs/p-versions/ klasörüne taşır, eski paketleri temizler ve versiyonu/yama notlarını günceller."
         },
         {
           "tag": "Performans",
-          "text": "Dosya gonderiminde 25 MB'lik tam bellek kopyalama yerine 16 KB akisli parca okuma (file.slice), pencere gizliyken WebRTC/VAD yoklamalarini durdurma, bos Web Audio baglamlarini uyutma, oda ici MQTT rehberini durdurma ve mesaj gecmisini 150 ile sinirlama ile RAM kullanimi dusuruldu."
+          "text": "Dosya gönderiminde 25 MB'lık tam bellek kopyalama yerine 16 KB akışlı parça okuma (file.slice), pencere gizliyken WebRTC/VAD yoklamalarını durdurma, boş Web Audio bağlamlarını uyutma, oda içi MQTT rehberini durdurma ve mesaj geçmişini 150 ile sınırlama ile RAM kullanımı düşürüldü."
         },
         {
           "tag": "Yeni",
-          "text": "Oda icinden sohbeti kesmeden Ana Menu'ye donme (alt mini arama cubugu) ve kapat (X) tusunda sag alt sistem tepsisine kucultme eklendi."
+          "text": "Oda içinden sohbeti kesmeden Ana Menü'ye dönme (alt mini arama çubuğu) ve kapat (X) tuşunda sağ alt sistem tepsisine küçültme eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Ev sahibi odadan tek basina ayrilip ayni odaya geri katilabilir; Iroh sabit kimlik tohumu ile kalici Sabit Kanallar olusturulabilir."
+          "text": "Ev sahibi odadan tek başına ayrılıp aynı odaya geri katılabilir; Iroh sabit kimlik tohumu ile kalıcı Sabit Kanallar oluşturulabilir."
         },
         {
           "tag": "Yeni",
-          "text": "Sesli odalar icin sifre korumasi, canli sifre degistirme, katilimi acip kapama ve Web Audio arayuz/oda giris ses efektleri eklendi."
+          "text": "Sesli odalar için şifre koruması, canlı şifre değiştirme, katılımı açıp kapama ve Web Audio arayüz/oda giriş ses efektleri eklendi."
         },
         {
-          "tag": "Duzeltme",
-          "text": "Oda kilitlendiginde oda sahibinin seslerinin kesilmesi hatasi ve Linux WebKitGTK mikrofon/oynatma ses sorunlari giderildi; TCP_NODELAY ve Opus SDP gecikme (ms) optimizasyonlari yapildi."
+          "tag": "Düzeltme",
+          "text": "Oda kilitlendiğinde oda sahibinin seslerinin kesilmesi hatası ve Linux WebKitGTK mikrofon/oynatma ses sorunları giderildi; TCP_NODELAY ve Opus SDP gecikme (ms) optimizasyonları yapıldı."
         }
       ]
     },
     {
       "version": "0.1.0",
       "date": "2026-11-24",
-      "title": "Ilk Ekosistem Surumu",
+      "title": "İlk Ekosistem Sürümü",
       "items": [
         {
           "tag": "Yeni",
-          "text": "Web indirme portali (docs/index.html), docs/p-versions/ yapisi ve https://serhatgenc74.github.io/Sese-Gel adresinden otomatik guncelleme denetimi ve kurulum akisi eklendi."
+          "text": "Web indirme portalı (docs/index.html), docs/p-versions/ yapısı ve https://serhatgenc74.github.io/Sese-Gel adresinden otomatik güncelleme denetimi ve kurulum akışı eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "localStorage uzerinde kalici profil adi, 160x160 sikistirilmis profil fotografi ve ses aygiti tercihleri eklendi."
+          "text": "localStorage üzerinde kalıcı profil adı, 160x160 sıkıştırılmış profil fotoğrafı ve ses aygıtı tercihleri eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "P2P metin sohbeti ve 25 MB'a kadar gorsel/dosya aktarimi (RTCDataChannel) eklendi."
+          "text": "P2P metin sohbeti ve 25 MB'a kadar görsel/dosya aktarımı (RTCDataChannel) eklendi."
         },
         {
           "tag": "Yeni",
-          "text": "Ek sunucusuz MQTT-over-WSS canli aktif oda listesi ve seslisohbet:// derin baglanti ile tek tikla katılım eklendi."
+          "text": "Ek sunucusuz MQTT-over-WSS canlı aktif oda listesi ve seslisohbet:// derin bağlantı ile tek tıkla katılım eklendi."
         }
       ]
     }
@@ -522,40 +557,40 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.13.0_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/Sese-Gel_0.13.0_x64-setup.exe",
-      "sha256": "9890e499c35ad9c87c31b010731e142e940dbd8ed3050d5733cfbe7629c9de81",
-      "sizeBytes": 7245681
+      "fileName": "Sese-Gel_0.14.0_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.14.0/Sese-Gel_0.14.0_x64-setup.exe",
+      "sha256": "6502c46cb7531b7622ab9e4de9f6ea4b3c636ab395a698cc99e5b0ea22c23e47",
+      "sizeBytes": 7150891
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.13.0_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/Sese-Gel_0.13.0_x64_en-US.msi",
-      "sha256": "323b059074149ded4d2739960332dd2247c1e98faf3fe2007910413e0fb88610",
-      "sizeBytes": 9986048
+      "fileName": "Sese-Gel_0.14.0_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.14.0/Sese-Gel_0.14.0_x64_en-US.msi",
+      "sha256": "bd3f1d13927a9d35e0168add0e54db9488631c5ef40e850cb00f3d830f89b020",
+      "sizeBytes": 9846784
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/sesli-sohbet-app.exe",
-      "sha256": "d30d6a68bac8c77c68bfd6e7b5182b506655be9a4146f8ff4059210a65bfb39d",
-      "sizeBytes": 24769536
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.14.0/sesli-sohbet-app.exe",
+      "sha256": "2a2df8d88e86ee45a881bb173acc744c18d0d659a1ccde8cbde42665789e7366",
+      "sizeBytes": 24787456
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.13.0_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/Sese-Gel_0.13.0_amd64.AppImage",
-      "sha256": "a64430044d5f0ba96a694f239653ad731b310c8d73212f8b6820d319c4399267",
-      "sizeBytes": 156256760
+      "fileName": "Sese-Gel_0.14.0_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.14.0/Sese-Gel_0.14.0_amd64.AppImage",
+      "sha256": "04b76eef64c5cadfe6b6548b962513b3d8614ad8bef8d1fc24454d630a437637",
+      "sizeBytes": 156080632
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.13.0_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.13.0/Sese-Gel_0.13.0_amd64.deb",
-      "sha256": "e2be97ab61b1f17c396e68603be3eced78789cdb5f001c59dbe35f302088a905",
-      "sizeBytes": 10441864
+      "fileName": "Sese-Gel_0.14.0_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.14.0/Sese-Gel_0.14.0_amd64.deb",
+      "sha256": "12bae60ea7e8df5048aeea7eb09fa69300c29d5d67efa7174c1ebf099b5a95b7",
+      "sizeBytes": 10287268
     }
   },
-  "signedPayload": "eyJ2ZXJzaW9uIjoiMC4xMy4wIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTE0VDIxOjU4OjE0LjYxNloiLCJub3RlcyI6IkJhcy1Lb251cywgT2RhZGFuIENpa2FybWEgdmUgRGFoYSBHdXZlbmxpIE9kYWxhclxu4oCiIFtZZW5pXSBCYXMta29udXM6IEF5YXJsYXIgPiBTZXMgdmUgZ29ydW50dSBib2x1bXVuZGVuIGFjaWxpci4gV2luZG93cyd0YSBiYXMta29udXMsIG1pa3JvZm9uIHZlIHNhZ2lybGFzdGlybWEga2lzYXlvbGxhcmkgb2RhZGF5a2VuIG95dW5kYSBkYSBjYWxpc2lyOyBMaW51eCd0YSB5YWxuaXpjYSBwZW5jZXJlIG9uZGV5a2VuIGNhbGlzaXIuXG7igKIgW1llbmldIFNlcyBlc2lnaTogc2VjdGlnaW4gc2V2aXllZGVuIGtpc2lrIHNlc2xlciBnb25kZXJpbG1lei4gVmFyc2F5aWxhbiBrYXBhbGk7IHlhbG5pemNhIHllbmkgbW90b3JkYSBjYWxpc2lyLlxu4oCiIFtZZW5pXSBPZGEgc2FoaWJpIGJpciBrYXRpbGltY2l5aSBvZGFkYW4gY2lrYXJhYmlsaXIgdmUgb2RheWkgeWVuaSBnaXJpc2xlcmUga2FwYXRhYmlsaXIuXG7igKIgW1llbmldIFNvaGJldGUgYmFrbWl5b3JrZW4gbWVzYWogZ2VsaW5jZSBraXNhIHNlcyBjYWxhci4gTWFzYXVzdHUgYmlsZGlyaW1pIEF5YXJsYXIgPiBHb3J1bnVtIGJvbHVtdW5kZW4gYWNpbGlyLlxu4oCiIFtZZW5pXSBTb2hiZXR0ZSBsaW5rbGVyIHRpa2xhbmFiaWxpcjsgU2hpZnQrRW50ZXIgaWxlIHllbmkgc2F0aXJhIGdlY2lsaXIuXG7igKIgW1llbmldIEdlbmVsIHNlcyBzZXZpeWVzaSBheWFybGFyYSBla2xlbmRpIHZlIHV5Z3VsYW1hIGthcGFuc2EgZGEgaGF0aXJsYW5pci5cbuKAoiBbWWVuaV0gT2RhZGF5a2VuIGRhdmV0IGxpbmtpIGFjaWxpcnNhIG9kYSBkZWdpc3Rpcm1lZGVuIG9uY2Ugc29ydWx1ci5cbuKAoiBbWWVuaV0gU29ydW4gYmlsZGlybWVrIGljaW4gQXlhcmxhciA+IEhha2tpbmRhIGJvbHVtdW5kZW4ga2F5aXQga2xhc29ydSBhY2lsYWJpbGlyIHZlIHRhbmkgYmlsZ2lzaSBrb3B5YWxhbmFiaWxpci4gSGljYmlyIHNleSBrZW5kaWxpZ2luZGVuIGdvbmRlcmlsbWV6Llxu4oCiIFtEdXplbHRtZV0gWWVuaSBtb3RvcmRhIGdvcnVzbWUgc2lyYXNpbmRhIGt1bGFrbGlrIHZleWEgbWlrcm9mb24gY2lrYXJpbGluY2Egc2VzIHNpc3RlbSB2YXJzYXlpbGFuaW5hIGdlY2VyLCBheWdpdCBnZXJpIHRha2lsaW5jYSBvbmEgZG9uZXIuXG7igKIgW0R1emVsdG1lXSBTaWZyZWxpIHZleWEga2lsaXRsaSBvZGF5YSBrYWJ1bCBlZGlsbWV5ZW4ga2lzaWxlcmluIG9kYWRha2lsZXJsZSBiYWdsYW50aSBrdXJhYmlsbWVzaSBlbmdlbGxlbmRpLiBLb3J1bWFuaW4gY2FsaXNtYXNpIGljaW4gb2RhIHNhaGliaW5pbiBndW5jZWxsZW1lc2kgZ2VyZWtpci5cbuKAoiBbRHV6ZWx0bWVdIERvc3lhIGdvbmRlcmltaW5kZSBpcHRhbCBlZGlsZW4gdmV5YSB5YXJpbSBrYWxhbiBha3RhcmltbGFyIGlraSB0YXJhZnRhIGRhIHNvbmxhbmlyLlxu4oCiIFtEdXplbHRtZV0gQ2FubGkgb2RhIGxpc3Rlc2kgYmFnbGFudGkga29wdW5jYSBrZW5kaW5pIHllbmlsZXIuXG7igKIgW0l5aWxlc3Rpcm1lXSBHdW5jZWxsZW1lbGVyIGFydGlrIGltemFsaTogYnVuZGFuIHNvbnJha2kgc3VydW1sZXJkZSBpbXphc2l6IGRvc3lhIGt1cnVsbWF6LiBHdW5jZWxsZW1lIDYgc2FhdHRlIGJpciBkZW5ldGxlbmlyIHZlIGdvcnVzbWUgc2lyYXNpbmRhIGtlbmRpbGlnaW5kZW4ga3VydWxtYXouXG7igKIgW09uZW1saV0gT2RhIGtvZGxhcmkgYXJ0aWsgOCBoYW5lbGkgKFNHLVhYWFgtWFhYWCkuIEVza2kgc3VydW1sZXIgYnUga29kbGEgb2RheWEgZ2lyZW1lejsgYXJrYWRhc2xhcmluaW4gZGEgZ3VuY2VsbGVtZXNpIGdlcmVraXIuIFNhYml0IGthbmFsbGFyaW4ga29kdSBiaXIga2V6IGRlZ2lzaXIsIHllbmkga29kdSB5ZW5pZGVuIHBheWxhc21hbiBnZXJla2lyLlxu4oCiIFtPbmVtbGldIE9kYWxhciBhcnRpayB5YWxuaXpjYSBzZW4gc2VjZXJzZW4gY2FubGkgb2RhIGxpc3Rlc2luZGUgZ29ydW51ci4gT25jZWRlbiBhY2lrIG9sYW4gdGVyY2loIGJpciBrZXoga2FwYXRpbGRpLiIsInBsYXRmb3JtcyI6eyJ3aW5kb3dzLXg4Nl82NCI6eyJpbnN0YWxsZXJUeXBlIjoibnNpcyIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xMy4wX3g2NC1zZXR1cC5leGUiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjEzLjAvU2VzZS1HZWxfMC4xMy4wX3g2NC1zZXR1cC5leGUiLCJzaGEyNTYiOiI5ODkwZTQ5OWMzNWFkOWM4N2MzMWIwMTA3MzFlMTQyZTk0MGRiZDhlZDMwNTBkNTczM2NmYmU3NjI5YzlkZTgxIiwic2l6ZUJ5dGVzIjo3MjQ1NjgxfSwid2luZG93cy1tc2kiOnsiaW5zdGFsbGVyVHlwZSI6Im1zaSIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xMy4wX3g2NF9lbi1VUy5tc2kiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjEzLjAvU2VzZS1HZWxfMC4xMy4wX3g2NF9lbi1VUy5tc2kiLCJzaGEyNTYiOiIzMjNiMDU5MDc0MTQ5ZGVkNGQyNzM5OTYwMzMyZGQyMjQ3YzFlOThmYWYzZmUyMDA3OTEwNDEzZTBmYjg4NjEwIiwic2l6ZUJ5dGVzIjo5OTg2MDQ4fSwid2luZG93cy1wb3J0YWJsZSI6eyJpbnN0YWxsZXJUeXBlIjoicG9ydGFibGUiLCJmaWxlTmFtZSI6InNlc2xpLXNvaGJldC1hcHAuZXhlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xMy4wL3Nlc2xpLXNvaGJldC1hcHAuZXhlIiwic2hhMjU2IjoiZDMwZDZhNjhiYWM4Yzc3YzY4YmZkNmU3YjUxODJiNTA2NjU1YmU5YTQxNDZmOGZmNDA1OTIxMGE2NWJmYjM5ZCIsInNpemVCeXRlcyI6MjQ3Njk1MzZ9LCJsaW51eC14ODZfNjQiOnsiaW5zdGFsbGVyVHlwZSI6ImFwcGltYWdlIiwiZmlsZU5hbWUiOiJTZXNlLUdlbF8wLjEzLjBfYW1kNjQuQXBwSW1hZ2UiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjEzLjAvU2VzZS1HZWxfMC4xMy4wX2FtZDY0LkFwcEltYWdlIiwic2hhMjU2IjoiYTY0NDMwMDQ0ZDVmMGJhOTZhNjk0ZjIzOTY1M2FkNzMxYjMxMGM4ZDczMjEyZjhiNjgyMGQzMTljNDM5OTI2NyIsInNpemVCeXRlcyI6MTU2MjU2NzYwfSwibGludXgtZGViIjp7Imluc3RhbGxlclR5cGUiOiJkZWIiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTMuMF9hbWQ2NC5kZWIiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjEzLjAvU2VzZS1HZWxfMC4xMy4wX2FtZDY0LmRlYiIsInNoYTI1NiI6ImUyYmU5N2FiNjFiMWYxN2MzOTZlNjg2MDNiZTNlY2VkNzg3ODljZGI1ZjAwMWM1OWRiZTM1ZjMwMjA4OGE5MDUiLCJzaXplQnl0ZXMiOjEwNDQxODY0fX19",
-  "signature": "guQJ2U+JYX4vatgpk+Nxd5C4b/zFkJbkznou/12d/ELqeGGbFl5rqPPSj75UnLZpKRUEg5ElvKAujXZEvQ5OAg=="
+  "signedPayload": "eyJ2ZXJzaW9uIjoiMC4xNC4wIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTE2VDIxOjExOjA1LjkyNVoiLCJub3RlcyI6IlllbmkgTWFza290LCBBw6fEsWzEscWfIEFuaW1hc3lvbnUgdmUgT3J0YWsgR29vZ2xlIEdlemludGlzaVxu4oCiIFtZZW5pXSBHb29nbGUgR2V6aW50aXNpOiBvZGFkYWtpbGVybGUgYXluxLEgdGFyYXnEsWPEsWRhIGJpcmxpa3RlIGdlemViaWxpcnNpbi4gV2luZG93cyB1eWd1bGFtYXPEsW5kYW4gYmHFn2xhdMSxbMSxciwgaGVya2VzIGthdMSxbGFiaWxpcjsga29udHJvbMO8IHlhbG7EsXpjYSBrZW5kaW5kZSB0dXRhYmlsaXIgdmV5YSBoZXJrZXNlIGHDp2FiaWxpcnNpbi5cbuKAoiBbWWVuaV0gRm90b8SfcmFmxLEgb2xtYXlhbmxhciBvZGFkYSBtYXNrb3RsYSBnw7Zyw7xuw7xyOiBrb251xZ91bmNhIGHEn3rEsSBkYWxnYWxhbsSxciwgbWlrcm9mb251IGthcGFsxLF5a2VuIGTDvHogZHVydXIsIGt1bGFrbMSxxJ/EsSBrYXBhbMSxeWtlbiBnw7Z6bGVyaW5pIHl1bWFyLlxu4oCiIFtZZW5pXSDDnMOnIHllbmkgdGVtYTogWmV5dGlubGlrLCBHw7xsIEt1cnVzdSB2ZSBTYWZyYW4gR2VjZXNpLiBBeWFybGFyID4gR8O2csO8bsO8bSBiw7Zsw7xtw7xuZGVuIHNlw6dpbGlyLlxu4oCiIFtUYXNhcsSxbV0gVXlndWxhbWEgeWVuaSBiaXIgYW5pbWFzeW9ubGEgYcOnxLFsxLFyLiBCZWtsZW1layBpc3RlbWV6c2VuIHTEsWtsYSB5YSBkYSBiaXIgdHXFn2EgYmFzLlxu4oCiIFtUYXNhcsSxbV0gTG9nbywgdXlndWxhbWEgc2ltZ2VzaSB2ZSB0ZW1hIHJlbmtsZXJpIHllbmlsZW5kaS4gxLBsayBrdXJ1bHVtZGEgTG9nbyBUdXJrdWF6xLEgdGVtYXPEsSBnZWxpci5cbuKAoiBbVGFzYXLEsW1dIMSwbmRpcm1lIHNpdGVzaSB5ZW5pbGVuZGk7IHlhbWEgbm90bGFyxLEgYXJ0xLFrIHPDvHLDvG0gc8O8csO8bSBhw6fEsWzEsXlvci5cbuKAoiBbRMO8emVsdG1lXSBHw7Zyw7zFn21lIHPDvHJlc2ksIHBlbmNlcmUgYXJrYSBwbGFuZGEga2FsxLFuY2EgZ2VyaSBrYWxtxLF5b3IuIiwicGxhdGZvcm1zIjp7IndpbmRvd3MteDg2XzY0Ijp7Imluc3RhbGxlclR5cGUiOiJuc2lzIiwiZmlsZU5hbWUiOiJTZXNlLUdlbF8wLjE0LjBfeDY0LXNldHVwLmV4ZSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TZXJoYXRHZW5jNzQvU2VzZS1HZWwvcmVsZWFzZXMvZG93bmxvYWQvdjAuMTQuMC9TZXNlLUdlbF8wLjE0LjBfeDY0LXNldHVwLmV4ZSIsInNoYTI1NiI6IjY1MDJjNDZjYjc1MzFiNzYyMmFiOWU0ZGU5ZjZlYTRiM2M2MzZhYjM5NWE2OThjYzk5ZTViMGVhMjJjMjNlNDciLCJzaXplQnl0ZXMiOjcxNTA4OTF9LCJ3aW5kb3dzLW1zaSI6eyJpbnN0YWxsZXJUeXBlIjoibXNpIiwiZmlsZU5hbWUiOiJTZXNlLUdlbF8wLjE0LjBfeDY0X2VuLVVTLm1zaSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TZXJoYXRHZW5jNzQvU2VzZS1HZWwvcmVsZWFzZXMvZG93bmxvYWQvdjAuMTQuMC9TZXNlLUdlbF8wLjE0LjBfeDY0X2VuLVVTLm1zaSIsInNoYTI1NiI6ImJkM2YxZDEzOTI3YTlkMzVlMDE2OGFkZDBlNTRkYjk0ODg2MzFjNWVmNDBlODUwY2IwMGYzZDgzMGY4OWIwMjAiLCJzaXplQnl0ZXMiOjk4NDY3ODR9LCJ3aW5kb3dzLXBvcnRhYmxlIjp7Imluc3RhbGxlclR5cGUiOiJwb3J0YWJsZSIsImZpbGVOYW1lIjoic2VzbGktc29oYmV0LWFwcC5leGUiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjE0LjAvc2VzbGktc29oYmV0LWFwcC5leGUiLCJzaGEyNTYiOiIyYTJkZjhkODhlODZlZTQ1YTg4MWJiMTczYWNjNzQ0YzE4ZDBkNjU5YTFjY2RlOGNiZGU0MjY2NTc4OWU3MzY2Iiwic2l6ZUJ5dGVzIjoyNDc4NzQ1Nn0sImxpbnV4LXg4Nl82NCI6eyJpbnN0YWxsZXJUeXBlIjoiYXBwaW1hZ2UiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTQuMF9hbWQ2NC5BcHBJbWFnZSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TZXJoYXRHZW5jNzQvU2VzZS1HZWwvcmVsZWFzZXMvZG93bmxvYWQvdjAuMTQuMC9TZXNlLUdlbF8wLjE0LjBfYW1kNjQuQXBwSW1hZ2UiLCJzaGEyNTYiOiIwNGI3NmVlZjY0YzVjYWRmZTZiNjU0OGI5NjI1MTNiM2Q4NjE0YWQ4YmVmOGQxZmMyNDQ1NGQ2MzBhNDM3NjM3Iiwic2l6ZUJ5dGVzIjoxNTYwODA2MzJ9LCJsaW51eC1kZWIiOnsiaW5zdGFsbGVyVHlwZSI6ImRlYiIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xNC4wX2FtZDY0LmRlYiIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TZXJoYXRHZW5jNzQvU2VzZS1HZWwvcmVsZWFzZXMvZG93bmxvYWQvdjAuMTQuMC9TZXNlLUdlbF8wLjE0LjBfYW1kNjQuZGViIiwic2hhMjU2IjoiMTJiYWU2MGVhN2U4ZGY1MDQ4YWVlYTdlYjA5ZmE2OTMwMGMyOWQ1ZDY3ZWZhNzE3NGMxZWJmMDk5YjVhOTViNyIsInNpemVCeXRlcyI6MTAyODcyNjh9fX0=",
+  "signature": "NmwTsCstZjdrrqRy9NfpIMeQ1dKBOKxq9/IS5Voyp37XuRoGFwGJwUxrfbRHy7evif0rZbWLxwHvYyFhCkWGBw=="
 }
