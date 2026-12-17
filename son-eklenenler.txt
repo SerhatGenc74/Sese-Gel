@@ -1,3 +1,16 @@
+[v0.15.0] - 2026-12-17 | Tek Motor, Yayına Katıl ve Daha Sağlam Bağlantı
+- [Yeni] Ekran yayını yalnızca "Yayına katıl" diyenlere gönderilir. İzlemeyenlerin interneti boşuna harcanmaz; yayıncı kaç kişinin izlediğini görür.
+- [Yeni] Yayın sürerken çözünürlük ve FPS değiştirilebilir; izleyenler yayından düşmez.
+- [Yeni] Yayın üzerine çizimde silgi, kalem rengi seçimi ve kalem kısayolu (Ctrl+Shift+K) var.
+- [Yeni] Tam ekran yayında ve etkinlikte sohbet açılabilir; yandaki profillerde kamera görüntüsü de görünür.
+- [Yeni] Bir arkadaşının sesini kıstığında bu ayar, o çıkıp yeniden girse de hatırlanır. İkinizin de güncel sürümde olması gerekir.
+- [İyileştirme] Google Gezintisi daha akıcı ve daha net.
+- [İyileştirme] Biri konuşurken kartının boyutu değişmez; yalnızca yeşil "Konuşuyor" yazısı çıkar.
+- [Düzeltme] İnternet uzun süre kesilip gelince odaya kendiliğinden dönülür.
+- [Düzeltme] Tünele düşen görüşme, yol açılınca doğrudan bağlantıya geri döner.
+- [Önemli] Klasik motor, motor seçimi ve TURN ayarı kaldırıldı. Klasik motorla veya v0.10.0 öncesi sürümle kurulan odalara girilemez; oda sahibinin güncellemesi gerekir.
+- [Önemli] Mikrofonunu veya hoparlörünü klasik motorda seçtiysen seçim sistem varsayılanına döner; Ayarlar > Ses ve görüntü bölümünden yeniden seç.
+
 [v0.14.0] - 2026-12-16 | Yeni Maskot, Açılış Animasyonu ve Ortak Google Gezintisi
 - [Yeni] Google Gezintisi: odadakilerle aynı tarayıcıda birlikte gezebilirsin. Windows uygulamasından başlatılır, herkes katılabilir; kontrolü yalnızca kendinde tutabilir veya herkese açabilirsin.
 - [Yeni] Fotoğrafı olmayanlar odada maskotla görünür: konuşunca ağzı dalgalanır, mikrofonu kapalıyken düz durur, kulaklığı kapalıyken gözlerini yumar.

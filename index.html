@@ -223,7 +223,7 @@
             <a href="#live-rooms" class="btn big">Açık odalara bak</a>
           </div>
           <p class="small soft">
-            Güncel sürüm <strong id="latestVersionText">v0.14.0</strong><span id="publishedDateText"></span>
+            Güncel sürüm <strong id="latestVersionText">v0.15.0</strong><span id="publishedDateText"></span>
             <br /><span id="detectedOsHint">Windows, Linux ve Android için.</span>
           </p>
         </div>
@@ -270,7 +270,7 @@
       <section id="patch-notes" class="block">
         <div class="wrap">
           <div class="block-head">
-            <h2>Yama notları <span id="patchVersionBadge" hidden>v0.14.0</span></h2>
+            <h2>Yama notları <span id="patchVersionBadge" hidden>v0.15.0</span></h2>
             <p id="patchHeadlineText" class="soft">Her sürümde ne değişti, en yenisi üstte.</p>
           </div>
           <div id="patchNotesContainer" class="empty-box">Yama notları yükleniyor...</div>
@@ -585,7 +585,7 @@
 
           manifest.platforms.android = manifest.platforms.android || ANDROID_TRIAL;
 
-          versionEl.textContent = 'v' + String(manifest.version || '0.14.0').replace(/^v/, '');
+          versionEl.textContent = 'v' + String(manifest.version || '0.15.0').replace(/^v/, '');
           renderPatchNotes(manifest);
           if (manifest.publishedAt) {
             const d = new Date(manifest.publishedAt);
