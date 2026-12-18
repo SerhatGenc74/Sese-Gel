@@ -1,3 +1,14 @@
+[v0.16.0] - 2026-12-18 | Arkadaşlar, Birebir Sohbet ve Tek Hesapta Birden Çok Cihaz
+- video: videos/sesegel-arkadas-sistemi-tanitim.mp4
+- [Yeni] Arkadaş kodu: herkesin AR- ile başlayan bir kodu var. Arkadaşını odadayken ya da koduyla ekleyebilirsin; istek sen onaylamadan kabul edilmez.
+- [Yeni] Salon'da arkadaş paneli: kimin çevrim içi olduğunu ve hangi arkadaşının açık bir odada olduğunu görür, tek tıkla yanına katılırsın.
+- [Yeni] Arkadaşlarınla oda kurmadan birebir, şifreli yazışabilirsin. Arkadaşın çevrim dışıysa mesajın bekler, ikiniz de çevrim içi olunca iletilir.
+- [Yeni] Oda görünürlüğü: odanı Gizli, Arkadaşlara açık veya Herkese açık kurabilirsin.
+- [Yeni] Hesaba cihaz bağlama: bilgisayarını ve telefonunu BG- koduyla aynı hesapta kullanabilirsin.
+- [Yeni] Kurtarma kodu: bütün cihazların kaybolursa hesabını ve arkadaş listeni geri alırsın. Ayarlar > Hesabım bölümünden oluşturup kaydet; kod yalnızca bir kez gösterilir.
+- [Tasarım] Arayüz ve bildirimler artık doğru Türkçe karakterlerle yazılıyor.
+- [Önemli] Arkadaş özellikleri için iki tarafın da güncel sürümde olması gerekir.
+
 [v0.15.0] - 2026-12-17 | Tek Motor, Yayına Katıl ve Daha Sağlam Bağlantı
 - [Yeni] Ekran yayını yalnızca "Yayına katıl" diyenlere gönderilir. İzlemeyenlerin interneti boşuna harcanmaz; yayıncı kaç kişinin izlediğini görür.
 - [Yeni] Yayın sürerken çözünürlük ve FPS değiştirilebilir; izleyenler yayından düşmez.
@@ -12,6 +23,7 @@
 - [Önemli] Mikrofonunu veya hoparlörünü klasik motorda seçtiysen seçim sistem varsayılanına döner; Ayarlar > Ses ve görüntü bölümünden yeniden seç.
 
 [v0.14.0] - 2026-12-16 | Yeni Maskot, Açılış Animasyonu ve Ortak Google Gezintisi
+- video: videos/sesegel-0.14.0-tanitim.mp4
 - [Yeni] Google Gezintisi: odadakilerle aynı tarayıcıda birlikte gezebilirsin. Windows uygulamasından başlatılır, herkes katılabilir; kontrolü yalnızca kendinde tutabilir veya herkese açabilirsin.
 - [Yeni] Fotoğrafı olmayanlar odada maskotla görünür: konuşunca ağzı dalgalanır, mikrofonu kapalıyken düz durur, kulaklığı kapalıyken gözlerini yumar.
 - [Yeni] Üç yeni tema: Zeytinlik, Gül Kurusu ve Safran Gecesi. Ayarlar > Görünüm bölümünden seçilir.

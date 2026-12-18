@@ -164,6 +164,7 @@
       .group.important { background: color-mix(in srgb, var(--warn) 11%, var(--bg)); border-radius: 18px; padding: 24px 28px; margin-inline: -28px; }
       .group.important h3 { color: var(--warn); }
       .more { margin-top: 24px; }
+      .release-video { width: 100%; max-width: 880px; aspect-ratio: 16 / 9; border-radius: 18px; background: var(--deep); display: block; }
 
       details.plain { margin-top: 24px; }
       details.plain > summary { cursor: pointer; font-weight: 600; padding-block: 10px; }
@@ -223,7 +224,7 @@
             <a href="#live-rooms" class="btn big">Açık odalara bak</a>
           </div>
           <p class="small soft">
-            Güncel sürüm <strong id="latestVersionText">v0.15.0</strong><span id="publishedDateText"></span>
+            Güncel sürüm <strong id="latestVersionText">v0.16.0</strong><span id="publishedDateText"></span>
             <br /><span id="detectedOsHint">Windows, Linux ve Android için.</span>
           </p>
         </div>
@@ -270,7 +271,7 @@
       <section id="patch-notes" class="block">
         <div class="wrap">
           <div class="block-head">
-            <h2>Yama notları <span id="patchVersionBadge" hidden>v0.15.0</span></h2>
+            <h2>Yama notları <span id="patchVersionBadge" hidden>v0.16.0</span></h2>
             <p id="patchHeadlineText" class="soft">Her sürümde ne değişti, en yenisi üstte.</p>
           </div>
           <div id="patchNotesContainer" class="empty-box">Yama notları yükleniyor...</div>
@@ -585,7 +586,7 @@
 
           manifest.platforms.android = manifest.platforms.android || ANDROID_TRIAL;
 
-          versionEl.textContent = 'v' + String(manifest.version || '0.15.0').replace(/^v/, '');
+          versionEl.textContent = 'v' + String(manifest.version || '0.16.0').replace(/^v/, '');
           renderPatchNotes(manifest);
           if (manifest.publishedAt) {
             const d = new Date(manifest.publishedAt);
@@ -670,6 +671,13 @@
             .join('');
         }
 
+        // Surumun tanitim videosu (varsa): yalnizca docs/ icindeki goreli yollar kabul edilir, tiklanmadan indirilmez.
+        function renderPatchVideo(patch) {
+          const src = String(patch.video || '');
+          if (!/^videos\/[\w.-]+\.mp4$/.test(src)) return '';
+          return '<video class="release-video" controls preload="none" playsinline src="./' + escapeHtml(src) + '#t=0.5"></video>';
+        }
+
         function renderRelease(patch, isOpen, isHidden) {
           const date = new Date(patch.date || '');
           const day = Number.isNaN(date.getTime()) ? '' : '<time datetime="' + escapeHtml(patch.date) + '">' + formatDay(date, 'UTC') + '</time>';
@@ -677,7 +685,7 @@
             '<details class="release" id="v' + escapeHtml(patch.version) + '"' + (isOpen ? ' open' : '') + (isHidden ? ' hidden' : '') + '>' +
             '<summary><span class="ver">v' + escapeHtml(patch.version) + '</span>' +
             '<span class="release-title">' + escapeHtml(patch.title || '') + '</span>' + (day || '<span></span>') + '</summary>' +
-            '<div class="release-body">' + renderPatchGroups(patch.items) + '</div></details>'
+            '<div class="release-body">' + renderPatchVideo(patch) + renderPatchGroups(patch.items) + '</div></details>'
           );
         }
 

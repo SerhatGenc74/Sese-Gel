@@ -1,9 +1,49 @@
 {
-  "version": "0.15.0",
-  "publishedAt": "2026-12-17T19:01:04.138Z",
-  "notes": "Tek Motor, Yayına Katıl ve Daha Sağlam Bağlantı\n• [Yeni] Ekran yayını yalnızca \"Yayına katıl\" diyenlere gönderilir. İzlemeyenlerin interneti boşuna harcanmaz; yayıncı kaç kişinin izlediğini görür.\n• [Yeni] Yayın sürerken çözünürlük ve FPS değiştirilebilir; izleyenler yayından düşmez.\n• [Yeni] Yayın üzerine çizimde silgi, kalem rengi seçimi ve kalem kısayolu (Ctrl+Shift+K) var.\n• [Yeni] Tam ekran yayında ve etkinlikte sohbet açılabilir; yandaki profillerde kamera görüntüsü de görünür.\n• [Yeni] Bir arkadaşının sesini kıstığında bu ayar, o çıkıp yeniden girse de hatırlanır. İkinizin de güncel sürümde olması gerekir.\n• [İyileştirme] Google Gezintisi daha akıcı ve daha net.\n• [İyileştirme] Biri konuşurken kartının boyutu değişmez; yalnızca yeşil \"Konuşuyor\" yazısı çıkar.\n• [Düzeltme] İnternet uzun süre kesilip gelince odaya kendiliğinden dönülür.\n• [Düzeltme] Tünele düşen görüşme, yol açılınca doğrudan bağlantıya geri döner.\n• [Önemli] Klasik motor, motor seçimi ve TURN ayarı kaldırıldı. Klasik motorla veya v0.10.0 öncesi sürümle kurulan odalara girilemez; oda sahibinin güncellemesi gerekir.\n• [Önemli] Mikrofonunu veya hoparlörünü klasik motorda seçtiysen seçim sistem varsayılanına döner; Ayarlar > Ses ve görüntü bölümünden yeniden seç.",
+  "version": "0.16.0",
+  "publishedAt": "2026-12-18T12:39:42.780Z",
+  "notes": "Arkadaşlar, Birebir Sohbet ve Tek Hesapta Birden Çok Cihaz\n• [Yeni] Arkadaş kodu: herkesin AR- ile başlayan bir kodu var. Arkadaşını odadayken ya da koduyla ekleyebilirsin; istek sen onaylamadan kabul edilmez.\n• [Yeni] Salon'da arkadaş paneli: kimin çevrim içi olduğunu ve hangi arkadaşının açık bir odada olduğunu görür, tek tıkla yanına katılırsın.\n• [Yeni] Arkadaşlarınla oda kurmadan birebir, şifreli yazışabilirsin. Arkadaşın çevrim dışıysa mesajın bekler, ikiniz de çevrim içi olunca iletilir.\n• [Yeni] Oda görünürlüğü: odanı Gizli, Arkadaşlara açık veya Herkese açık kurabilirsin.\n• [Yeni] Hesaba cihaz bağlama: bilgisayarını ve telefonunu BG- koduyla aynı hesapta kullanabilirsin.\n• [Yeni] Kurtarma kodu: bütün cihazların kaybolursa hesabını ve arkadaş listeni geri alırsın. Ayarlar > Hesabım bölümünden oluşturup kaydet; kod yalnızca bir kez gösterilir.\n• [Tasarım] Arayüz ve bildirimler artık doğru Türkçe karakterlerle yazılıyor.\n• [Önemli] Arkadaş özellikleri için iki tarafın da güncel sürümde olması gerekir.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
+    {
+      "version": "0.16.0",
+      "date": "2026-12-18",
+      "title": "Arkadaşlar, Birebir Sohbet ve Tek Hesapta Birden Çok Cihaz",
+      "items": [
+        {
+          "tag": "Yeni",
+          "text": "Arkadaş kodu: herkesin AR- ile başlayan bir kodu var. Arkadaşını odadayken ya da koduyla ekleyebilirsin; istek sen onaylamadan kabul edilmez."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Salon'da arkadaş paneli: kimin çevrim içi olduğunu ve hangi arkadaşının açık bir odada olduğunu görür, tek tıkla yanına katılırsın."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Arkadaşlarınla oda kurmadan birebir, şifreli yazışabilirsin. Arkadaşın çevrim dışıysa mesajın bekler, ikiniz de çevrim içi olunca iletilir."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Oda görünürlüğü: odanı Gizli, Arkadaşlara açık veya Herkese açık kurabilirsin."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Hesaba cihaz bağlama: bilgisayarını ve telefonunu BG- koduyla aynı hesapta kullanabilirsin."
+        },
+        {
+          "tag": "Yeni",
+          "text": "Kurtarma kodu: bütün cihazların kaybolursa hesabını ve arkadaş listeni geri alırsın. Ayarlar > Hesabım bölümünden oluşturup kaydet; kod yalnızca bir kez gösterilir."
+        },
+        {
+          "tag": "Tasarım",
+          "text": "Arayüz ve bildirimler artık doğru Türkçe karakterlerle yazılıyor."
+        },
+        {
+          "tag": "Önemli",
+          "text": "Arkadaş özellikleri için iki tarafın da güncel sürümde olması gerekir."
+        }
+      ],
+      "video": "videos/sesegel-arkadas-sistemi-tanitim.mp4"
+    },
     {
       "version": "0.15.0",
       "date": "2026-12-17",
@@ -88,7 +128,8 @@
           "tag": "Düzeltme",
           "text": "Görüşme süresi, pencere arka planda kalınca geri kalmıyor."
         }
-      ]
+      ],
+      "video": "videos/sesegel-0.14.0-tanitim.mp4"
     },
     {
       "version": "0.13.0",
@@ -608,40 +649,40 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.15.0_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.15.0/Sese-Gel_0.15.0_x64-setup.exe",
-      "sha256": "95c0084037bc20329c1b18e5cf735c5d50df98a49d2d440fa5a7352299f3f289",
-      "sizeBytes": 7150700
+      "fileName": "Sese-Gel_0.16.0_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.16.0/Sese-Gel_0.16.0_x64-setup.exe",
+      "sha256": "a512b5ef256f21ecaa137abfe67a906b6ff23de65b49eb8d2c82df0e507891b3",
+      "sizeBytes": 7255414
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.15.0_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.15.0/Sese-Gel_0.15.0_x64_en-US.msi",
-      "sha256": "3113b4718d08cebd24e1d1f629fbc4333bcb840a08eefc41020e57417a752443",
-      "sizeBytes": 9846784
+      "fileName": "Sese-Gel_0.16.0_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.16.0/Sese-Gel_0.16.0_x64_en-US.msi",
+      "sha256": "03074225217d8a228ba61ee340470ffa1d02ca6406a006ae5a79140ec1692a9d",
+      "sizeBytes": 9973760
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.15.0/sesli-sohbet-app.exe",
-      "sha256": "92aa79ce4ec48d163df710c35f537a59240f189823df9ebf9673c71c336cc111",
-      "sizeBytes": 24795648
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.16.0/sesli-sohbet-app.exe",
+      "sha256": "72c025857f572e5074870273620d2b0f354e680b80d31d60f9e76c4a4ea87801",
+      "sizeBytes": 25207296
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.15.0_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.15.0/Sese-Gel_0.15.0_amd64.AppImage",
-      "sha256": "195d8a5d075744b7572876371fd29547fe25f951e0e1f0dbea1cb7bb051caed3",
-      "sizeBytes": 156068344
+      "fileName": "Sese-Gel_0.16.0_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.16.0/Sese-Gel_0.16.0_amd64.AppImage",
+      "sha256": "e36757b56e9d3ffd7ae597d53e3f4463dd4132b943a800e5078f8f4ca1ae4fc6",
+      "sizeBytes": 156199416
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.15.0_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.15.0/Sese-Gel_0.15.0_amd64.deb",
-      "sha256": "6525078119ce3eec5b5839b69cb72f4712f535a72f45909f82c2a55ba7279f37",
-      "sizeBytes": 10295622
+      "fileName": "Sese-Gel_0.16.0_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.16.0/Sese-Gel_0.16.0_amd64.deb",
+      "sha256": "09dbb913c13617a8dd814d9b5f4c630f69fa9d93fa801e2c285fd557f3c9a1bf",
+      "sizeBytes": 10409290
     }
   },
-  "signedPayload": "eyJ2ZXJzaW9uIjoiMC4xNS4wIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTE3VDE5OjAxOjA0LjEzOFoiLCJub3RlcyI6IlRlayBNb3RvciwgWWF5xLFuYSBLYXTEsWwgdmUgRGFoYSBTYcSfbGFtIEJhxJ9sYW50xLFcbuKAoiBbWWVuaV0gRWtyYW4geWF5xLFuxLEgeWFsbsSxemNhIFwiWWF5xLFuYSBrYXTEsWxcIiBkaXllbmxlcmUgZ8O2bmRlcmlsaXIuIMSwemxlbWV5ZW5sZXJpbiBpbnRlcm5ldGkgYm/Fn3VuYSBoYXJjYW5tYXo7IHlhecSxbmPEsSBrYcOnIGtpxZ9pbmluIGl6bGVkacSfaW5pIGfDtnLDvHIuXG7igKIgW1llbmldIFlhecSxbiBzw7xyZXJrZW4gw6fDtnrDvG7DvHJsw7xrIHZlIEZQUyBkZcSfacWfdGlyaWxlYmlsaXI7IGl6bGV5ZW5sZXIgeWF5xLFuZGFuIGTDvMWfbWV6Llxu4oCiIFtZZW5pXSBZYXnEsW4gw7x6ZXJpbmUgw6dpemltZGUgc2lsZ2ksIGthbGVtIHJlbmdpIHNlw6dpbWkgdmUga2FsZW0ga8Sxc2F5b2x1IChDdHJsK1NoaWZ0K0spIHZhci5cbuKAoiBbWWVuaV0gVGFtIGVrcmFuIHlhecSxbmRhIHZlIGV0a2lubGlrdGUgc29oYmV0IGHDp8SxbGFiaWxpcjsgeWFuZGFraSBwcm9maWxsZXJkZSBrYW1lcmEgZ8O2csO8bnTDvHPDvCBkZSBnw7Zyw7xuw7xyLlxu4oCiIFtZZW5pXSBCaXIgYXJrYWRhxZ/EsW7EsW4gc2VzaW5pIGvEsXN0xLHEn8SxbmRhIGJ1IGF5YXIsIG8gw6fEsWvEsXAgeWVuaWRlbiBnaXJzZSBkZSBoYXTEsXJsYW7EsXIuIMSwa2luaXppbiBkZSBnw7xuY2VsIHPDvHLDvG1kZSBvbG1hc8SxIGdlcmVraXIuXG7igKIgW8SweWlsZcWfdGlybWVdIEdvb2dsZSBHZXppbnRpc2kgZGFoYSBha8SxY8SxIHZlIGRhaGEgbmV0Llxu4oCiIFvEsHlpbGXFn3Rpcm1lXSBCaXJpIGtvbnXFn3Vya2VuIGthcnTEsW7EsW4gYm95dXR1IGRlxJ9pxZ9tZXo7IHlhbG7EsXpjYSB5ZcWfaWwgXCJLb251xZ91eW9yXCIgeWF6xLFzxLEgw6fEsWthci5cbuKAoiBbRMO8emVsdG1lXSDEsG50ZXJuZXQgdXp1biBzw7xyZSBrZXNpbGlwIGdlbGluY2Ugb2RheWEga2VuZGlsacSfaW5kZW4gZMO2bsO8bMO8ci5cbuKAoiBbRMO8emVsdG1lXSBUw7xuZWxlIGTDvMWfZW4gZ8O2csO8xZ9tZSwgeW9sIGHDp8SxbMSxbmNhIGRvxJ9ydWRhbiBiYcSfbGFudMSxeWEgZ2VyaSBkw7ZuZXIuXG7igKIgW8OWbmVtbGldIEtsYXNpayBtb3RvciwgbW90b3Igc2XDp2ltaSB2ZSBUVVJOIGF5YXLEsSBrYWxkxLFyxLFsZMSxLiBLbGFzaWsgbW90b3JsYSB2ZXlhIHYwLjEwLjAgw7ZuY2VzaSBzw7xyw7xtbGUga3VydWxhbiBvZGFsYXJhIGdpcmlsZW1lejsgb2RhIHNhaGliaW5pbiBnw7xuY2VsbGVtZXNpIGdlcmVraXIuXG7igKIgW8OWbmVtbGldIE1pa3JvZm9udW51IHZleWEgaG9wYXJsw7Zyw7xuw7wga2xhc2lrIG1vdG9yZGEgc2XDp3RpeXNlbiBzZcOnaW0gc2lzdGVtIHZhcnNhecSxbGFuxLFuYSBkw7ZuZXI7IEF5YXJsYXIgPiBTZXMgdmUgZ8O2csO8bnTDvCBiw7Zsw7xtw7xuZGVuIHllbmlkZW4gc2XDpy4iLCJwbGF0Zm9ybXMiOnsid2luZG93cy14ODZfNjQiOnsiaW5zdGFsbGVyVHlwZSI6Im5zaXMiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTUuMF94NjQtc2V0dXAuZXhlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNS4wL1Nlc2UtR2VsXzAuMTUuMF94NjQtc2V0dXAuZXhlIiwic2hhMjU2IjoiOTVjMDA4NDAzN2JjMjAzMjljMWIxOGU1Y2Y3MzVjNWQ1MGRmOThhNDlkMmQ0NDBmYTVhNzM1MjI5OWYzZjI4OSIsInNpemVCeXRlcyI6NzE1MDcwMH0sIndpbmRvd3MtbXNpIjp7Imluc3RhbGxlclR5cGUiOiJtc2kiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTUuMF94NjRfZW4tVVMubXNpIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNS4wL1Nlc2UtR2VsXzAuMTUuMF94NjRfZW4tVVMubXNpIiwic2hhMjU2IjoiMzExM2I0NzE4ZDA4Y2ViZDI0ZTFkMWY2MjlmYmM0MzMzYmNiODQwYTA4ZWVmYzQxMDIwZTU3NDE3YTc1MjQ0MyIsInNpemVCeXRlcyI6OTg0Njc4NH0sIndpbmRvd3MtcG9ydGFibGUiOnsiaW5zdGFsbGVyVHlwZSI6InBvcnRhYmxlIiwiZmlsZU5hbWUiOiJzZXNsaS1zb2hiZXQtYXBwLmV4ZSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TZXJoYXRHZW5jNzQvU2VzZS1HZWwvcmVsZWFzZXMvZG93bmxvYWQvdjAuMTUuMC9zZXNsaS1zb2hiZXQtYXBwLmV4ZSIsInNoYTI1NiI6IjkyYWE3OWNlNGVjNDhkMTYzZGY3MTBjMzVmNTM3YTU5MjQwZjE4OTgyM2RmOWViZjk2NzNjNzFjMzM2Y2MxMTEiLCJzaXplQnl0ZXMiOjI0Nzk1NjQ4fSwibGludXgteDg2XzY0Ijp7Imluc3RhbGxlclR5cGUiOiJhcHBpbWFnZSIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xNS4wX2FtZDY0LkFwcEltYWdlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNS4wL1Nlc2UtR2VsXzAuMTUuMF9hbWQ2NC5BcHBJbWFnZSIsInNoYTI1NiI6IjE5NWQ4YTVkMDc1NzQ0Yjc1NzI4NzYzNzFmZDI5NTQ3ZmUyNWY5NTFlMGUxZjBkYmVhMWNiN2JiMDUxY2FlZDMiLCJzaXplQnl0ZXMiOjE1NjA2ODM0NH0sImxpbnV4LWRlYiI6eyJpbnN0YWxsZXJUeXBlIjoiZGViIiwiZmlsZU5hbWUiOiJTZXNlLUdlbF8wLjE1LjBfYW1kNjQuZGViIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNS4wL1Nlc2UtR2VsXzAuMTUuMF9hbWQ2NC5kZWIiLCJzaGEyNTYiOiI2NTI1MDc4MTE5Y2UzZWVjNWI1ODM5YjY5Y2I3MmY0NzEyZjUzNWE3MmY0NTkwOWY4MmMyYTU1YmE3Mjc5ZjM3Iiwic2l6ZUJ5dGVzIjoxMDI5NTYyMn19fQ==",
-  "signature": "UHSh2TPbKfrrcfdIGLgKLmAA3vS0bRUMS12T6qlcifKTGKlvJWzd0et7GJgWneagIh7ZSNili+WATHNcnvPxBg=="
+  "signedPayload": "eyJ2ZXJzaW9uIjoiMC4xNi4wIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTE4VDEyOjM5OjQyLjc4MFoiLCJub3RlcyI6IkFya2FkYcWfbGFyLCBCaXJlYmlyIFNvaGJldCB2ZSBUZWsgSGVzYXB0YSBCaXJkZW4gw4dvayBDaWhhelxu4oCiIFtZZW5pXSBBcmthZGHFnyBrb2R1OiBoZXJrZXNpbiBBUi0gaWxlIGJhxZ9sYXlhbiBiaXIga29kdSB2YXIuIEFya2FkYcWfxLFuxLEgb2RhZGF5a2VuIHlhIGRhIGtvZHV5bGEgZWtsZXllYmlsaXJzaW47IGlzdGVrIHNlbiBvbmF5bGFtYWRhbiBrYWJ1bCBlZGlsbWV6Llxu4oCiIFtZZW5pXSBTYWxvbidkYSBhcmthZGHFnyBwYW5lbGk6IGtpbWluIMOnZXZyaW0gacOnaSBvbGR1xJ91bnUgdmUgaGFuZ2kgYXJrYWRhxZ/EsW7EsW4gYcOnxLFrIGJpciBvZGFkYSBvbGR1xJ91bnUgZ8O2csO8ciwgdGVrIHTEsWtsYSB5YW7EsW5hIGthdMSxbMSxcnPEsW4uXG7igKIgW1llbmldIEFya2FkYcWfbGFyxLFubGEgb2RhIGt1cm1hZGFuIGJpcmViaXIsIMWfaWZyZWxpIHlhesSxxZ9hYmlsaXJzaW4uIEFya2FkYcWfxLFuIMOnZXZyaW0gZMSxxZ/EsXlzYSBtZXNhasSxbiBiZWtsZXIsIGlraW5peiBkZSDDp2V2cmltIGnDp2kgb2x1bmNhIGlsZXRpbGlyLlxu4oCiIFtZZW5pXSBPZGEgZ8O2csO8bsO8cmzDvMSfw7w6IG9kYW7EsSBHaXpsaSwgQXJrYWRhxZ9sYXJhIGHDp8SxayB2ZXlhIEhlcmtlc2UgYcOnxLFrIGt1cmFiaWxpcnNpbi5cbuKAoiBbWWVuaV0gSGVzYWJhIGNpaGF6IGJhxJ9sYW1hOiBiaWxnaXNheWFyxLFuxLEgdmUgdGVsZWZvbnVudSBCRy0ga29kdXlsYSBheW7EsSBoZXNhcHRhIGt1bGxhbmFiaWxpcnNpbi5cbuKAoiBbWWVuaV0gS3VydGFybWEga29kdTogYsO8dMO8biBjaWhhemxhcsSxbiBrYXlib2x1cnNhIGhlc2FixLFuxLEgdmUgYXJrYWRhxZ8gbGlzdGVuaSBnZXJpIGFsxLFyc8Sxbi4gQXlhcmxhciA+IEhlc2FixLFtIGLDtmzDvG3DvG5kZW4gb2x1xZ90dXJ1cCBrYXlkZXQ7IGtvZCB5YWxuxLF6Y2EgYmlyIGtleiBnw7ZzdGVyaWxpci5cbuKAoiBbVGFzYXLEsW1dIEFyYXnDvHogdmUgYmlsZGlyaW1sZXIgYXJ0xLFrIGRvxJ9ydSBUw7xya8OnZSBrYXJha3RlcmxlcmxlIHlhesSxbMSxeW9yLlxu4oCiIFvDlm5lbWxpXSBBcmthZGHFnyDDtnplbGxpa2xlcmkgacOnaW4gaWtpIHRhcmFmxLFuIGRhIGfDvG5jZWwgc8O8csO8bWRlIG9sbWFzxLEgZ2VyZWtpci4iLCJwbGF0Zm9ybXMiOnsid2luZG93cy14ODZfNjQiOnsiaW5zdGFsbGVyVHlwZSI6Im5zaXMiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTYuMF94NjQtc2V0dXAuZXhlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNi4wL1Nlc2UtR2VsXzAuMTYuMF94NjQtc2V0dXAuZXhlIiwic2hhMjU2IjoiYTUxMmI1ZWYyNTZmMjFlY2FhMTM3YWJmZTY3YTkwNmI2ZmYyM2RlNjViNDllYjhkMmM4MmRmMGU1MDc4OTFiMyIsInNpemVCeXRlcyI6NzI1NTQxNH0sIndpbmRvd3MtbXNpIjp7Imluc3RhbGxlclR5cGUiOiJtc2kiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTYuMF94NjRfZW4tVVMubXNpIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNi4wL1Nlc2UtR2VsXzAuMTYuMF94NjRfZW4tVVMubXNpIiwic2hhMjU2IjoiMDMwNzQyMjUyMTdkOGEyMjhiYTYxZWUzNDA0NzBmZmExZDAyY2E2NDA2YTAwNmFlNWE3OTE0MGVjMTY5MmE5ZCIsInNpemVCeXRlcyI6OTk3Mzc2MH0sIndpbmRvd3MtcG9ydGFibGUiOnsiaW5zdGFsbGVyVHlwZSI6InBvcnRhYmxlIiwiZmlsZU5hbWUiOiJzZXNsaS1zb2hiZXQtYXBwLmV4ZSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TZXJoYXRHZW5jNzQvU2VzZS1HZWwvcmVsZWFzZXMvZG93bmxvYWQvdjAuMTYuMC9zZXNsaS1zb2hiZXQtYXBwLmV4ZSIsInNoYTI1NiI6IjcyYzAyNTg1N2Y1NzJlNTA3NDg3MDI3MzYyMGQyYjBmMzU0ZTY4MGI4MGQzMWQ2MGY5ZTc2YzRhNGVhODc4MDEiLCJzaXplQnl0ZXMiOjI1MjA3Mjk2fSwibGludXgteDg2XzY0Ijp7Imluc3RhbGxlclR5cGUiOiJhcHBpbWFnZSIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xNi4wX2FtZDY0LkFwcEltYWdlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNi4wL1Nlc2UtR2VsXzAuMTYuMF9hbWQ2NC5BcHBJbWFnZSIsInNoYTI1NiI6ImUzNjc1N2I1NmU5ZDNmZmQ3YWU1OTdkNTNlM2Y0NDYzZGQ0MTMyYjk0M2E4MDBlNTA3OGY4ZjRjYTFhZTRmYzYiLCJzaXplQnl0ZXMiOjE1NjE5OTQxNn0sImxpbnV4LWRlYiI6eyJpbnN0YWxsZXJUeXBlIjoiZGViIiwiZmlsZU5hbWUiOiJTZXNlLUdlbF8wLjE2LjBfYW1kNjQuZGViIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNi4wL1Nlc2UtR2VsXzAuMTYuMF9hbWQ2NC5kZWIiLCJzaGEyNTYiOiIwOWRiYjkxM2MxMzYxN2E4ZGQ4MTRkOWI1ZjRjNjMwZjY5ZmE5ZDkzZmE4MDFlMmMyODVmZDU1N2YzYzlhMWJmIiwic2l6ZUJ5dGVzIjoxMDQwOTI5MH19fQ==",
+  "signature": "cOHcPmDqS1BIJYGGNjfpY9I/n6SzT2sEmmxzK3PJVM6wigBVzkK8fEq89qakTeUlTovzbRJUCsDbwW2tDJnkDQ=="
 }
