@@ -1,3 +1,24 @@
+[v0.17.0] - 2026-12-25 | Arkadaş Araması, Gruplara Bölünen Odalar ve Oyun Performans Modu
+- [Yeni] Arkadaşını sesli veya görüntülü arayabilir ya da birlikte etkinliğe çağırabilirsin. Kabul edince ikiniz de aynı odada buluşursunuz.
+- [Yeni] Odayı gruplara bölme: oda sahibi odadakileri gruplara ayırır, herkes yalnızca kendi grubunu duyar ve görür. Sohbet, dosyalar ve etkinlikler ortak kalır.
+- [Yeni] Odayı devret: oda sahibi odayı seçtiği kişiye bırakabilir. Oda kodu değişmez, eski sahip üye olarak kalır.
+- [Yeni] Oyun performans modu: Windows'ta tam ekran oyun açılınca görüntüler durur, yalnızca ses gidip gelir; oyunu kapatınca her şey geri açılır.
+- [Yeni] Dosyaları sürükleyip odaya bırakarak gönderebilirsin. Gelen dosyayı istediğin yere kaydeder, sonra tek tıkla klasöründe gösterirsin. Sohbetteki resimler tıklayınca büyür.
+- [Yeni] Ayarlar > Güncellemeler sekmesi: sürüm geçmişi ve tanıtım videoları burada. Güncellemeden sonra yenilikler bir kez gösterilir.
+- [Tasarım] Oyunlar tek bir Oyun Merkezi kartında toplandı.
+- [Tasarım] Hata bildirimleri artık ne olduğunu ve ne yapabileceğini açıkça yazıyor.
+- [İyileştirme] Yayın üzerine kalemle çizenin adı yayıncının ekranında da görünür.
+- [İyileştirme] Ses testi odadayken seni sağırlaştırır; test sırasında odadakileri duymazsın.
+- [İyileştirme] Birebir sohbet, hesabına bağlı cihazların arasında eşitlenir; mesajın ulaşıp ulaşmadığı görünür.
+- [Düzeltme] Bağlantı kopup geri gelince ses, kamera ve yayın görüntüsü kendiliğinden döner.
+- [Düzeltme] Oda sahibi odayı kapatınca oda herkes için kapanır.
+- [Düzeltme] Canlı odalardan katılırken çıkan "böyle bir kod yok" hatası giderildi.
+- [Düzeltme] Yeni eklenen arkadaş listede anında görünür.
+- [Düzeltme] Ekran paylaşımında takılma ve bozuk kare sorunları azaltıldı.
+- [Düzeltme] Dosyayı birden çok kişiye gönderirken biri alamadı diye aktarım başarısız görünmez.
+- [Önemli] Uygulama ilk açılışta kullanım koşullarını gösterir; devam etmek için kabul etmen gerekir.
+- [Önemli] Odayı bölme, devretme ve arkadaş araması için odadaki herkesin güncel sürümde olması gerekir.
+
 [v0.16.0] - 2026-12-18 | Arkadaşlar, Birebir Sohbet ve Tek Hesapta Birden Çok Cihaz
 - video: videos/sesegel-arkadas-sistemi-tanitim.mp4
 - [Yeni] Arkadaş kodu: herkesin AR- ile başlayan bir kodu var. Arkadaşını odadayken ya da koduyla ekleyebilirsin; istek sen onaylamadan kabul edilmez.
