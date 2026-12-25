@@ -1,3 +1,9 @@
+[v0.17.1] - 2026-12-25 | Kısık Ses ve Kamera Düzeltmeleri
+- [Düzeltme] Sesi tek kanaldan alan mikrofonlar (bazı ses kartları ve kulaklıklar) artık karşıya kısık gitmez.
+- [İyileştirme] Otomatik ses seviyesi artık açık geliyor ve kısık mikrofonun sesini yükseltiyor. Bu güncellemede herkeste bir kez açılır; istemezsen ses ayarlarından kapatabilirsin, seçimin korunur.
+- [Düzeltme] Kamera açılırken vazgeçip kapatırsan kamera arkada açık kalmaz.
+- [Önemli] Sesinin arkadaşlarına daha iyi gitmesi için senin güncellemen gerekir; onları daha iyi duyman için de onların.
+
 [v0.17.0] - 2026-12-25 | Arkadaş Araması, Gruplara Bölünen Odalar ve Oyun Performans Modu
 - [Yeni] Arkadaşını sesli veya görüntülü arayabilir ya da birlikte etkinliğe çağırabilirsin. Kabul edince ikiniz de aynı odada buluşursunuz.
 - [Yeni] Odayı gruplara bölme: oda sahibi odadakileri gruplara ayırır, herkes yalnızca kendi grubunu duyar ve görür. Sohbet, dosyalar ve etkinlikler ortak kalır.

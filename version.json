@@ -1,9 +1,32 @@
 {
-  "version": "0.17.0",
-  "publishedAt": "2026-12-24T23:18:50.567Z",
-  "notes": "Arkadaş Araması, Gruplara Bölünen Odalar ve Oyun Performans Modu\n• [Yeni] Arkadaşını sesli veya görüntülü arayabilir ya da birlikte etkinliğe çağırabilirsin. Kabul edince ikiniz de aynı odada buluşursunuz.\n• [Yeni] Odayı gruplara bölme: oda sahibi odadakileri gruplara ayırır, herkes yalnızca kendi grubunu duyar ve görür. Sohbet, dosyalar ve etkinlikler ortak kalır.\n• [Yeni] Odayı devret: oda sahibi odayı seçtiği kişiye bırakabilir. Oda kodu değişmez, eski sahip üye olarak kalır.\n• [Yeni] Oyun performans modu: Windows'ta tam ekran oyun açılınca görüntüler durur, yalnızca ses gidip gelir; oyunu kapatınca her şey geri açılır.\n• [Yeni] Dosyaları sürükleyip odaya bırakarak gönderebilirsin. Gelen dosyayı istediğin yere kaydeder, sonra tek tıkla klasöründe gösterirsin. Sohbetteki resimler tıklayınca büyür.\n• [Yeni] Ayarlar > Güncellemeler sekmesi: sürüm geçmişi ve tanıtım videoları burada. Güncellemeden sonra yenilikler bir kez gösterilir.\n• [Tasarım] Oyunlar tek bir Oyun Merkezi kartında toplandı.\n• [Tasarım] Hata bildirimleri artık ne olduğunu ve ne yapabileceğini açıkça yazıyor.\n• [İyileştirme] Yayın üzerine kalemle çizenin adı yayıncının ekranında da görünür.\n• [İyileştirme] Ses testi odadayken seni sağırlaştırır; test sırasında odadakileri duymazsın.\n• [İyileştirme] Birebir sohbet, hesabına bağlı cihazların arasında eşitlenir; mesajın ulaşıp ulaşmadığı görünür.\n• [Düzeltme] Bağlantı kopup geri gelince ses, kamera ve yayın görüntüsü kendiliğinden döner.\n• [Düzeltme] Oda sahibi odayı kapatınca oda herkes için kapanır.\n• [Düzeltme] Canlı odalardan katılırken çıkan \"böyle bir kod yok\" hatası giderildi.\n• [Düzeltme] Yeni eklenen arkadaş listede anında görünür.\n• [Düzeltme] Ekran paylaşımında takılma ve bozuk kare sorunları azaltıldı.\n• [Düzeltme] Dosyayı birden çok kişiye gönderirken biri alamadı diye aktarım başarısız görünmez.\n• [Önemli] Uygulama ilk açılışta kullanım koşullarını gösterir; devam etmek için kabul etmen gerekir.\n• [Önemli] Odayı bölme, devretme ve arkadaş araması için odadaki herkesin güncel sürümde olması gerekir.",
+  "version": "0.17.1",
+  "publishedAt": "2026-12-25T17:58:08.127Z",
+  "notes": "Kısık Ses ve Kamera Düzeltmeleri\n• [Düzeltme] Sesi tek kanaldan alan mikrofonlar (bazı ses kartları ve kulaklıklar) artık karşıya kısık gitmez.\n• [İyileştirme] Otomatik ses seviyesi artık açık geliyor ve kısık mikrofonun sesini yükseltiyor. Bu güncellemede herkeste bir kez açılır; istemezsen ses ayarlarından kapatabilirsin, seçimin korunur.\n• [Düzeltme] Kamera açılırken vazgeçip kapatırsan kamera arkada açık kalmaz.\n• [Önemli] Sesinin arkadaşlarına daha iyi gitmesi için senin güncellemen gerekir; onları daha iyi duyman için de onların.",
   "siteUrl": "https://serhatgenc74.github.io/Sese-Gel",
   "patches": [
+    {
+      "version": "0.17.1",
+      "date": "2026-12-25",
+      "title": "Kısık Ses ve Kamera Düzeltmeleri",
+      "items": [
+        {
+          "tag": "Düzeltme",
+          "text": "Sesi tek kanaldan alan mikrofonlar (bazı ses kartları ve kulaklıklar) artık karşıya kısık gitmez."
+        },
+        {
+          "tag": "İyileştirme",
+          "text": "Otomatik ses seviyesi artık açık geliyor ve kısık mikrofonun sesini yükseltiyor. Bu güncellemede herkeste bir kez açılır; istemezsen ses ayarlarından kapatabilirsin, seçimin korunur."
+        },
+        {
+          "tag": "Düzeltme",
+          "text": "Kamera açılırken vazgeçip kapatırsan kamera arkada açık kalmaz."
+        },
+        {
+          "tag": "Önemli",
+          "text": "Sesinin arkadaşlarına daha iyi gitmesi için senin güncellemen gerekir; onları daha iyi duyman için de onların."
+        }
+      ]
+    },
     {
       "version": "0.17.0",
       "date": "2026-12-25",
@@ -732,40 +755,40 @@
   "platforms": {
     "windows-x86_64": {
       "installerType": "nsis",
-      "fileName": "Sese-Gel_0.17.0_x64-setup.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.0/Sese-Gel_0.17.0_x64-setup.exe",
-      "sha256": "912dabfcd25b3d2da7bcac792e494e08f961dea202337791ffb4d1d85156dd2b",
-      "sizeBytes": 7193041
+      "fileName": "Sese-Gel_0.17.1_x64-setup.exe",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.1/Sese-Gel_0.17.1_x64-setup.exe",
+      "sha256": "91ca831bbf15d20243b5d178dce9a2360f16f769eba408a09c3f3d6649a1b8d0",
+      "sizeBytes": 7204609
     },
     "windows-msi": {
       "installerType": "msi",
-      "fileName": "Sese-Gel_0.17.0_x64_en-US.msi",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.0/Sese-Gel_0.17.0_x64_en-US.msi",
-      "sha256": "867da8aad67e84f32d870f74ed538e6358f4efb37943899555b147a369b82a39",
+      "fileName": "Sese-Gel_0.17.1_x64_en-US.msi",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.1/Sese-Gel_0.17.1_x64_en-US.msi",
+      "sha256": "c50427ad3e3bea2f8a7b62cc8ac628cfd84092876c25fad52d16aa927023bafd",
       "sizeBytes": 9908224
     },
     "windows-portable": {
       "installerType": "portable",
       "fileName": "sesli-sohbet-app.exe",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.0/sesli-sohbet-app.exe",
-      "sha256": "f472adac7818dfe27af0bc18cbb875d63a0997a8f3534fd378561eaf1100f941",
-      "sizeBytes": 25304064
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.1/sesli-sohbet-app.exe",
+      "sha256": "b4aa3c6977d5d27984fbc2ef19f0bb10c59067c7bc9396f07fe0471d660c94f8",
+      "sizeBytes": 25307136
     },
     "linux-x86_64": {
       "installerType": "appimage",
-      "fileName": "Sese-Gel_0.17.0_amd64.AppImage",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.0/Sese-Gel_0.17.0_amd64.AppImage",
-      "sha256": "828b47263e29a26e7d6112729d201abba9d9171c9152981e6c333d409b29ea5b",
-      "sizeBytes": 156092920
+      "fileName": "Sese-Gel_0.17.1_amd64.AppImage",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.1/Sese-Gel_0.17.1_amd64.AppImage",
+      "sha256": "933a8ccc037b0a973a469b879a18668c4d765cc705c27e73b9a2e34847fd8d40",
+      "sizeBytes": 156088824
     },
     "linux-deb": {
       "installerType": "deb",
-      "fileName": "Sese-Gel_0.17.0_amd64.deb",
-      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.0/Sese-Gel_0.17.0_amd64.deb",
-      "sha256": "7c4c9dde7babb9769358e7a43371849637de61cc9ff004817b228e1093113ca5",
-      "sizeBytes": 10340848
+      "fileName": "Sese-Gel_0.17.1_amd64.deb",
+      "url": "https://github.com/SerhatGenc74/Sese-Gel/releases/download/v0.17.1/Sese-Gel_0.17.1_amd64.deb",
+      "sha256": "65035ce2466aa215a397ed1daa80b687cc370cdd0288ea9679fad83de0038a6b",
+      "sizeBytes": 10342746
     }
   },
-  "signedPayload": "eyJ2ZXJzaW9uIjoiMC4xNy4wIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTI0VDIzOjE4OjUwLjU2N1oiLCJub3RlcyI6IkFya2FkYcWfIEFyYW1hc8SxLCBHcnVwbGFyYSBCw7Zsw7xuZW4gT2RhbGFyIHZlIE95dW4gUGVyZm9ybWFucyBNb2R1XG7igKIgW1llbmldIEFya2FkYcWfxLFuxLEgc2VzbGkgdmV5YSBnw7Zyw7xudMO8bMO8IGFyYXlhYmlsaXIgeWEgZGEgYmlybGlrdGUgZXRraW5sacSfZSDDp2HEn8SxcmFiaWxpcnNpbi4gS2FidWwgZWRpbmNlIGlraW5peiBkZSBheW7EsSBvZGFkYSBidWx1xZ91cnN1bnV6Llxu4oCiIFtZZW5pXSBPZGF5xLEgZ3J1cGxhcmEgYsO2bG1lOiBvZGEgc2FoaWJpIG9kYWRha2lsZXJpIGdydXBsYXJhIGF5xLFyxLFyLCBoZXJrZXMgeWFsbsSxemNhIGtlbmRpIGdydWJ1bnUgZHV5YXIgdmUgZ8O2csO8ci4gU29oYmV0LCBkb3N5YWxhciB2ZSBldGtpbmxpa2xlciBvcnRhayBrYWzEsXIuXG7igKIgW1llbmldIE9kYXnEsSBkZXZyZXQ6IG9kYSBzYWhpYmkgb2RhecSxIHNlw6d0acSfaSBracWfaXllIGLEsXJha2FiaWxpci4gT2RhIGtvZHUgZGXEn2nFn21leiwgZXNraSBzYWhpcCDDvHllIG9sYXJhayBrYWzEsXIuXG7igKIgW1llbmldIE95dW4gcGVyZm9ybWFucyBtb2R1OiBXaW5kb3dzJ3RhIHRhbSBla3JhbiBveXVuIGHDp8SxbMSxbmNhIGfDtnLDvG50w7xsZXIgZHVydXIsIHlhbG7EsXpjYSBzZXMgZ2lkaXAgZ2VsaXI7IG95dW51IGthcGF0xLFuY2EgaGVyIMWfZXkgZ2VyaSBhw6fEsWzEsXIuXG7igKIgW1llbmldIERvc3lhbGFyxLEgc8O8csO8a2xleWlwIG9kYXlhIGLEsXJha2FyYWsgZ8O2bmRlcmViaWxpcnNpbi4gR2VsZW4gZG9zeWF5xLEgaXN0ZWRpxJ9pbiB5ZXJlIGtheWRlZGVyLCBzb25yYSB0ZWsgdMSxa2xhIGtsYXPDtnLDvG5kZSBnw7ZzdGVyaXJzaW4uIFNvaGJldHRla2kgcmVzaW1sZXIgdMSxa2xhecSxbmNhIGLDvHnDvHIuXG7igKIgW1llbmldIEF5YXJsYXIgPiBHw7xuY2VsbGVtZWxlciBzZWttZXNpOiBzw7xyw7xtIGdlw6dtacWfaSB2ZSB0YW7EsXTEsW0gdmlkZW9sYXLEsSBidXJhZGEuIEfDvG5jZWxsZW1lZGVuIHNvbnJhIHllbmlsaWtsZXIgYmlyIGtleiBnw7ZzdGVyaWxpci5cbuKAoiBbVGFzYXLEsW1dIE95dW5sYXIgdGVrIGJpciBPeXVuIE1lcmtlemkga2FydMSxbmRhIHRvcGxhbmTEsS5cbuKAoiBbVGFzYXLEsW1dIEhhdGEgYmlsZGlyaW1sZXJpIGFydMSxayBuZSBvbGR1xJ91bnUgdmUgbmUgeWFwYWJpbGVjZcSfaW5pIGHDp8Sxa8OnYSB5YXrEsXlvci5cbuKAoiBbxLB5aWxlxZ90aXJtZV0gWWF5xLFuIMO8emVyaW5lIGthbGVtbGUgw6dpemVuaW4gYWTEsSB5YXnEsW5jxLFuxLFuIGVrcmFuxLFuZGEgZGEgZ8O2csO8bsO8ci5cbuKAoiBbxLB5aWxlxZ90aXJtZV0gU2VzIHRlc3RpIG9kYWRheWtlbiBzZW5pIHNhxJ/EsXJsYcWfdMSxcsSxcjsgdGVzdCBzxLFyYXPEsW5kYSBvZGFkYWtpbGVyaSBkdXltYXpzxLFuLlxu4oCiIFvEsHlpbGXFn3Rpcm1lXSBCaXJlYmlyIHNvaGJldCwgaGVzYWLEsW5hIGJhxJ9sxLEgY2loYXpsYXLEsW4gYXJhc8SxbmRhIGXFn2l0bGVuaXI7IG1lc2FqxLFuIHVsYcWfxLFwIHVsYcWfbWFkxLHEn8SxIGfDtnLDvG7DvHIuXG7igKIgW0TDvHplbHRtZV0gQmHEn2xhbnTEsSBrb3B1cCBnZXJpIGdlbGluY2Ugc2VzLCBrYW1lcmEgdmUgeWF5xLFuIGfDtnLDvG50w7xzw7wga2VuZGlsacSfaW5kZW4gZMO2bmVyLlxu4oCiIFtEw7x6ZWx0bWVdIE9kYSBzYWhpYmkgb2RhecSxIGthcGF0xLFuY2Egb2RhIGhlcmtlcyBpw6dpbiBrYXBhbsSxci5cbuKAoiBbRMO8emVsdG1lXSBDYW5sxLEgb2RhbGFyZGFuIGthdMSxbMSxcmtlbiDDp8Sxa2FuIFwiYsO2eWxlIGJpciBrb2QgeW9rXCIgaGF0YXPEsSBnaWRlcmlsZGkuXG7igKIgW0TDvHplbHRtZV0gWWVuaSBla2xlbmVuIGFya2FkYcWfIGxpc3RlZGUgYW7EsW5kYSBnw7Zyw7xuw7xyLlxu4oCiIFtEw7x6ZWx0bWVdIEVrcmFuIHBheWxhxZ/EsW3EsW5kYSB0YWvEsWxtYSB2ZSBib3p1ayBrYXJlIHNvcnVubGFyxLEgYXphbHTEsWxkxLEuXG7igKIgW0TDvHplbHRtZV0gRG9zeWF5xLEgYmlyZGVuIMOnb2sga2nFn2l5ZSBnw7ZuZGVyaXJrZW4gYmlyaSBhbGFtYWTEsSBkaXllIGFrdGFyxLFtIGJhxZ9hcsSxc8SxeiBnw7Zyw7xubWV6Llxu4oCiIFvDlm5lbWxpXSBVeWd1bGFtYSBpbGsgYcOnxLFsxLHFn3RhIGt1bGxhbsSxbSBrb8WfdWxsYXLEsW7EsSBnw7ZzdGVyaXI7IGRldmFtIGV0bWVrIGnDp2luIGthYnVsIGV0bWVuIGdlcmVraXIuXG7igKIgW8OWbmVtbGldIE9kYXnEsSBiw7ZsbWUsIGRldnJldG1lIHZlIGFya2FkYcWfIGFyYW1hc8SxIGnDp2luIG9kYWRha2kgaGVya2VzaW4gZ8O8bmNlbCBzw7xyw7xtZGUgb2xtYXPEsSBnZXJla2lyLiIsInBsYXRmb3JtcyI6eyJ3aW5kb3dzLXg4Nl82NCI6eyJpbnN0YWxsZXJUeXBlIjoibnNpcyIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xNy4wX3g2NC1zZXR1cC5leGUiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjE3LjAvU2VzZS1HZWxfMC4xNy4wX3g2NC1zZXR1cC5leGUiLCJzaGEyNTYiOiI5MTJkYWJmY2QyNWIzZDJkYTdiY2FjNzkyZTQ5NGUwOGY5NjFkZWEyMDIzMzc3OTFmZmI0ZDFkODUxNTZkZDJiIiwic2l6ZUJ5dGVzIjo3MTkzMDQxfSwid2luZG93cy1tc2kiOnsiaW5zdGFsbGVyVHlwZSI6Im1zaSIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xNy4wX3g2NF9lbi1VUy5tc2kiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjE3LjAvU2VzZS1HZWxfMC4xNy4wX3g2NF9lbi1VUy5tc2kiLCJzaGEyNTYiOiI4NjdkYThhYWQ2N2U4NGYzMmQ4NzBmNzRlZDUzOGU2MzU4ZjRlZmIzNzk0Mzg5OTU1NWIxNDdhMzY5YjgyYTM5Iiwic2l6ZUJ5dGVzIjo5OTA4MjI0fSwid2luZG93cy1wb3J0YWJsZSI6eyJpbnN0YWxsZXJUeXBlIjoicG9ydGFibGUiLCJmaWxlTmFtZSI6InNlc2xpLXNvaGJldC1hcHAuZXhlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNy4wL3Nlc2xpLXNvaGJldC1hcHAuZXhlIiwic2hhMjU2IjoiZjQ3MmFkYWM3ODE4ZGZlMjdhZjBiYzE4Y2JiODc1ZDYzYTA5OTdhOGYzNTM0ZmQzNzg1NjFlYWYxMTAwZjk0MSIsInNpemVCeXRlcyI6MjUzMDQwNjR9LCJsaW51eC14ODZfNjQiOnsiaW5zdGFsbGVyVHlwZSI6ImFwcGltYWdlIiwiZmlsZU5hbWUiOiJTZXNlLUdlbF8wLjE3LjBfYW1kNjQuQXBwSW1hZ2UiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjE3LjAvU2VzZS1HZWxfMC4xNy4wX2FtZDY0LkFwcEltYWdlIiwic2hhMjU2IjoiODI4YjQ3MjYzZTI5YTI2ZTdkNjExMjcyOWQyMDFhYmJhOWQ5MTcxYzkxNTI5ODFlNmMzMzNkNDA5YjI5ZWE1YiIsInNpemVCeXRlcyI6MTU2MDkyOTIwfSwibGludXgtZGViIjp7Imluc3RhbGxlclR5cGUiOiJkZWIiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTcuMF9hbWQ2NC5kZWIiLCJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vU2VyaGF0R2VuYzc0L1Nlc2UtR2VsL3JlbGVhc2VzL2Rvd25sb2FkL3YwLjE3LjAvU2VzZS1HZWxfMC4xNy4wX2FtZDY0LmRlYiIsInNoYTI1NiI6IjdjNGM5ZGRlN2JhYmI5NzY5MzU4ZTdhNDMzNzE4NDk2MzdkZTYxY2M5ZmYwMDQ4MTdiMjI4ZTEwOTMxMTNjYTUiLCJzaXplQnl0ZXMiOjEwMzQwODQ4fX19",
-  "signature": "BgGGwB+JgQUsLD3Wb/5L2tV9VysReM5vduJc55YMmXNVxS/KyKhJ3JvmUuXkzAP7Y2aZURwAsvGbZQuulvQLAg=="
+  "signedPayload": "eyJ2ZXJzaW9uIjoiMC4xNy4xIiwicHVibGlzaGVkQXQiOiIyMDI2LTEyLTI1VDE3OjU4OjA4LjEyN1oiLCJub3RlcyI6IkvEsXPEsWsgU2VzIHZlIEthbWVyYSBEw7x6ZWx0bWVsZXJpXG7igKIgW0TDvHplbHRtZV0gU2VzaSB0ZWsga2FuYWxkYW4gYWxhbiBtaWtyb2ZvbmxhciAoYmF6xLEgc2VzIGthcnRsYXLEsSB2ZSBrdWxha2zEsWtsYXIpIGFydMSxayBrYXLFn8SxeWEga8Sxc8SxayBnaXRtZXouXG7igKIgW8SweWlsZcWfdGlybWVdIE90b21hdGlrIHNlcyBzZXZpeWVzaSBhcnTEsWsgYcOnxLFrIGdlbGl5b3IgdmUga8Sxc8SxayBtaWtyb2ZvbnVuIHNlc2luaSB5w7xrc2VsdGl5b3IuIEJ1IGfDvG5jZWxsZW1lZGUgaGVya2VzdGUgYmlyIGtleiBhw6fEsWzEsXI7IGlzdGVtZXpzZW4gc2VzIGF5YXJsYXLEsW5kYW4ga2FwYXRhYmlsaXJzaW4sIHNlw6dpbWluIGtvcnVudXIuXG7igKIgW0TDvHplbHRtZV0gS2FtZXJhIGHDp8SxbMSxcmtlbiB2YXpnZcOnaXAga2FwYXTEsXJzYW4ga2FtZXJhIGFya2FkYSBhw6fEsWsga2FsbWF6Llxu4oCiIFvDlm5lbWxpXSBTZXNpbmluIGFya2FkYcWfbGFyxLFuYSBkYWhhIGl5aSBnaXRtZXNpIGnDp2luIHNlbmluIGfDvG5jZWxsZW1lbiBnZXJla2lyOyBvbmxhcsSxIGRhaGEgaXlpIGR1eW1hbiBpw6dpbiBkZSBvbmxhcsSxbi4iLCJwbGF0Zm9ybXMiOnsid2luZG93cy14ODZfNjQiOnsiaW5zdGFsbGVyVHlwZSI6Im5zaXMiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTcuMV94NjQtc2V0dXAuZXhlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNy4xL1Nlc2UtR2VsXzAuMTcuMV94NjQtc2V0dXAuZXhlIiwic2hhMjU2IjoiOTFjYTgzMWJiZjE1ZDIwMjQzYjVkMTc4ZGNlOWEyMzYwZjE2Zjc2OWViYTQwOGEwOWMzZjNkNjY0OWExYjhkMCIsInNpemVCeXRlcyI6NzIwNDYwOX0sIndpbmRvd3MtbXNpIjp7Imluc3RhbGxlclR5cGUiOiJtc2kiLCJmaWxlTmFtZSI6IlNlc2UtR2VsXzAuMTcuMV94NjRfZW4tVVMubXNpIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNy4xL1Nlc2UtR2VsXzAuMTcuMV94NjRfZW4tVVMubXNpIiwic2hhMjU2IjoiYzUwNDI3YWQzZTNiZWEyZjhhN2I2MmNjOGFjNjI4Y2ZkODQwOTI4NzZjMjVmYWQ1MmQxNmFhOTI3MDIzYmFmZCIsInNpemVCeXRlcyI6OTkwODIyNH0sIndpbmRvd3MtcG9ydGFibGUiOnsiaW5zdGFsbGVyVHlwZSI6InBvcnRhYmxlIiwiZmlsZU5hbWUiOiJzZXNsaS1zb2hiZXQtYXBwLmV4ZSIsInVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9TZXJoYXRHZW5jNzQvU2VzZS1HZWwvcmVsZWFzZXMvZG93bmxvYWQvdjAuMTcuMS9zZXNsaS1zb2hiZXQtYXBwLmV4ZSIsInNoYTI1NiI6ImI0YWEzYzY5NzdkNWQyNzk4NGZiYzJlZjE5ZjBiYjEwYzU5MDY3YzdiYzkzOTZmMDdmZTA0NzFkNjYwYzk0ZjgiLCJzaXplQnl0ZXMiOjI1MzA3MTM2fSwibGludXgteDg2XzY0Ijp7Imluc3RhbGxlclR5cGUiOiJhcHBpbWFnZSIsImZpbGVOYW1lIjoiU2VzZS1HZWxfMC4xNy4xX2FtZDY0LkFwcEltYWdlIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNy4xL1Nlc2UtR2VsXzAuMTcuMV9hbWQ2NC5BcHBJbWFnZSIsInNoYTI1NiI6IjkzM2E4Y2NjMDM3YjBhOTczYTQ2OWI4NzlhMTg2NjhjNGQ3NjVjYzcwNWMyN2U3M2I5YTJlMzQ4NDdmZDhkNDAiLCJzaXplQnl0ZXMiOjE1NjA4ODgyNH0sImxpbnV4LWRlYiI6eyJpbnN0YWxsZXJUeXBlIjoiZGViIiwiZmlsZU5hbWUiOiJTZXNlLUdlbF8wLjE3LjFfYW1kNjQuZGViIiwidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1NlcmhhdEdlbmM3NC9TZXNlLUdlbC9yZWxlYXNlcy9kb3dubG9hZC92MC4xNy4xL1Nlc2UtR2VsXzAuMTcuMV9hbWQ2NC5kZWIiLCJzaGEyNTYiOiI2NTAzNWNlMjQ2NmFhMjE1YTM5N2VkMWRhYTgwYjY4N2NjMzcwY2RkMDI4OGVhOTY3OWZhZDgzZGUwMDM4YTZiIiwic2l6ZUJ5dGVzIjoxMDM0Mjc0Nn19fQ==",
+  "signature": "3Zk+yECps92FyA2jAVJuJmKuY/rz3YcP39GWz0L9y/iAaNyp2rfAz9n5AdIGP020voiAlA6LYPPYqPLiFlQ7CA=="
 }
