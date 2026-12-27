@@ -1,3 +1,8 @@
+[v0.17.2] - 2026-12-27 | Yankı Düzeltmesi
+- [Düzeltme] Yankı engelleme artık bilgisayarda da açık geliyor: hoparlör kullananların odasındakiler kendi seslerini geri duymaz. Bu güncellemede bilgisayarlarda bir kez açılır; istemezsen ses ayarlarından kapatabilirsin, seçimin korunur.
+- [Düzeltme] Mikrofon yeniden başladığında yankı engelleme açık göründüğü hâlde devre dışı kalmaz.
+- [Önemli] Yankıyı duyan değil, hoparlör kullanan kişinin güncellemesi gerekir. En iyisi odadaki herkesin güncellemesi.
+
 [v0.17.1] - 2026-12-25 | Kısık Ses ve Kamera Düzeltmeleri
 - [Düzeltme] Sesi tek kanaldan alan mikrofonlar (bazı ses kartları ve kulaklıklar) artık karşıya kısık gitmez.
 - [İyileştirme] Otomatik ses seviyesi artık açık geliyor ve kısık mikrofonun sesini yükseltiyor. Bu güncellemede herkeste bir kez açılır; istemezsen ses ayarlarından kapatabilirsin, seçimin korunur.
